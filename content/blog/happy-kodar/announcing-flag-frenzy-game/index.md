@@ -1,6 +1,6 @@
 ---
 title: "Announcing Flag Frenzy: A New Unity Game"
-description: change me
+description: "Announcing Flag Frenzy, a small Unity button masher about hoisting flags to win Flag-Ann's heart, made for One Game a Month."
 date: 2014-07-16
 tags:
   - Game Development

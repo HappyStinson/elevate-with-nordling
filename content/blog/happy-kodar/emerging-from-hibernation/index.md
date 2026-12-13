@@ -1,6 +1,6 @@
 ---
 title: Emerging from Hibernation
-description: change me
+description: "Back from a blogging break with a new blog name, time spent learning Vim, and a first CMake toolchain file for cross-compiling."
 date: 2013-04-17
 tags:
   - CMake

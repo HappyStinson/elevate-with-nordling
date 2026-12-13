@@ -1,6 +1,6 @@
 ---
 title: Nordic Game Jam 2016 Post-mortem
-description: change me
+description: "A post-mortem of Nordic Game Jam 2016 in Copenhagen, where our team made Champions Leek, a Chromecast party racing game with leeks."
 date: 2016-04-20
 tags:
   - Game Development

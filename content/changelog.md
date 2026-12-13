@@ -9,7 +9,11 @@ I thought about using Semantic Versioning but since I'm the sole maintainer I'd 
 
 Inspired by [Robb Knight](https://rknight.me/log/).
 
-## 2026-11-08
+## 2026-12-13
+
+- Added real descriptions to all older posts from [Happy kodar](/blog/#happy-kodar) that still had placeholder text
+
+### 2026-11-08
 
 - Refactored and updated the site using changes from the upstream Eleventy Base Blog
   - Updated Eleventy and related dependencies

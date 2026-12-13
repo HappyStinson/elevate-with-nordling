@@ -1,6 +1,6 @@
 ---
 title: Wondrous Bughouse
-description: change me
+description: "A late-night update with Youth Lagoon's Wondrous Bughouse on repeat, an old indie game idea about floating on a cloud, and the itch to start coding."
 date: 2013-03-07
 tags:
   - Game Development
