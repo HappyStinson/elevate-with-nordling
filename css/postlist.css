@@ -59,6 +59,6 @@
 }
 
 /* The happy kodar section of the archive already says where these posts come from */
-#happy-kodar .hk-badge {
+.hk-archive .hk-badge {
 	display: none;
 }

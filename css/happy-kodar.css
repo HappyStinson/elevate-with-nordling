@@ -41,7 +41,16 @@
 }
 .hk-banner-name {
 	font-size: 2.5rem;
+	font-weight: normal;
 	line-height: 1.1;
+}
+h2.hk-banner-name {
+	position: relative;
+	z-index: 1;
+	margin: 0;
+	max-width: 70%;
+	color: #fff;
+	text-shadow: 1px 2px 3px rgba(40, 90, 130, .45);
 }
 .hk-banner-name a[href] {
 	color: #fff;
@@ -140,6 +149,22 @@
 .hk-soil a[href],
 .hk-soil a[href]:visited {
 	color: #f6d98a;
+}
+
+/* The happy kodar section of the blog archive */
+.hk-archive {
+	margin-top: 2.5rem;
+}
+.hk-archive .postlist {
+	margin: 0;
+	--color-gray-90: var(--hk-muted);
+}
+.hk-archive .postlist-link {
+	font-weight: normal;
+	text-decoration: none;
+}
+.hk-archive .postlist-link:hover {
+	text-decoration: underline;
 }
 
 @media (max-width: 30em) {
