@@ -40,11 +40,12 @@ Every new feature or user-visible change updates the public changelog in the sam
 - Front matter: `title`, `description`, `date` (`YYYY-MM-DD`) and `tags`. Every post needs a real `description` (one or two sentences; it becomes the page's meta description, which search engines and link previews show). Never leave a placeholder like `change me`.
 - Use `draft: true` to keep a post out of production builds. It still shows locally with "(draft)" added to the title.
 - Embeds are handled by plugins: paste a bare YouTube, Spotify or Instagram URL on its own line.
+- itch.io games use the `itch` shortcode: `{% itch "<game id>", "<game name>" %}`. It adds the iframe's `title` for screen readers. Don't paste raw itch.io iframes.
 
 ## Style conventions
 
 - **Happy kodar posts** have their own look. `content/blog/happy-kodar/happy-kodar.11tydata.js` sets `happyKodar: true` and the `layouts/happy.njk` layout. `layouts/post.njk`, `postslist.njk` and `blog.njk` check that flag and add `css/happy-kodar.css` plus the banner, badge and footer from `_includes/happy-kodar/`. New happy kodar posts just go in that folder. Keep the style scoped to `.hk-*` classes so the rest of the site is untouched, and keep its colors light in dark mode on purpose.
-- **Embeds:** iframes are 16:9 by default (`css/index.css`). Spotify is the exception: it uses the compact 152px player, set both in `eleventy.config.js` (`height: "152"`) and in `css/index.css`. A 16:9 box makes Spotify show the compact player with an empty gap below it.
+- **Embeds:** iframes are 16:9 by default (`css/index.css`). Spotify is the exception: it uses the compact 152px player, set both in `eleventy.config.js` (`height: "152"`) and in `css/index.css`. A 16:9 box makes Spotify show the compact player with an empty gap below it. The itch.io widget is also an exception: `.itch-embed iframe` keeps its fixed 167px height and fills the content width.
 - **Third-party assets:** don't copy themes, images, icons or other assets from other sites or templates (including the old Blogger theme). Recreate the feel with our own CSS and SVGs.
 - Formatting follows `.editorconfig`: tabs, LF, final newline, UTF-8.
 

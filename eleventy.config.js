@@ -138,6 +138,13 @@ export default async function(eleventyConfig) {
 		// selector: "h1,h2,h3,h4,h5,h6", // default
 	});
 
+	// itch.io game widget: {% itch "52605", "Downhill Willy" %}
+	// The title names the iframe for screen readers. Sized in css/index.css.
+	eleventyConfig.addShortcode("itch", (id, title) => {
+		const escape = (value) => String(value).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+		return `<div class="itch-embed"><iframe src="https://itch.io/embed/${encodeURIComponent(id)}" title="${escape(title)} on itch.io" width="552" height="167" loading="lazy"></iframe></div>`;
+	});
+
 	eleventyConfig.addShortcode("currentBuildDate", () => {
 		return (new Date()).toISOString();
 	});
