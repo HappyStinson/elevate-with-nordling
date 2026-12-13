@@ -16,6 +16,7 @@ Inspired by [Robb Knight](https://rknight.me/log/).
   - Marked happy kodar posts with a badge in the blog archive
 - Fixed embedded Spotify players by using the compact player without the empty gap below it
 - Added notes for how the site is built and maintained, including that every new feature gets a changelog entry
+- Added real descriptions to all older posts from [Happy kodar](/blog/#happy-kodar) that still had placeholder text
 
 ### 2026-11-08
 

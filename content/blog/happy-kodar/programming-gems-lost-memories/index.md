@@ -1,6 +1,6 @@
 ---
 title: "Programming Gems & LOST Memories: My Portfolio Journey"
-description: change me
+description: "Dusting off my old programming portfolio, watching LOST in chronological order, and a later look at broken links and a LOST chat that made the paper."
 date: 2013-05-07
 tags:
   - Music

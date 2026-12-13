@@ -1,6 +1,6 @@
 ---
 title: "Flag Frenzy Development Update: Roadmap for Success"
-description: change me
+description: "My day-by-day plan for finishing Flag Frenzy: deeper game mechanics, win and lose endings, graphics and sound, and a main menu."
 date: 2014-07-21
 tags:
   - Game Development
