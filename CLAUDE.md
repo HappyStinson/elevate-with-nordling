@@ -37,7 +37,7 @@ Every new feature or user-visible change updates the public changelog in the sam
 
 ## Writing posts
 
-- Front matter: `title`, `description`, `date` (`YYYY-MM-DD`) and `tags`. Every post needs a real `description` (one or two sentences, used in the post list, feed and link previews). Never leave a placeholder like `change me`.
+- Front matter: `title`, `description`, `date` (`YYYY-MM-DD`) and `tags`. Every post needs a real `description` (one or two sentences; it becomes the page's meta description, which search engines and link previews show). Never leave a placeholder like `change me`.
 - Use `draft: true` to keep a post out of production builds. It still shows locally with "(draft)" added to the title.
 - Embeds are handled by plugins: paste a bare YouTube, Spotify or Instagram URL on its own line.
 
