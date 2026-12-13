@@ -91,6 +91,13 @@ iframe {
 iframe {
   aspect-ratio: 16/9;
 }
+/* Spotify picks its player layout from the iframe's height. Squeezed to 16:9 it
+   switches to the compact player but keeps the box tall, leaving an empty gap.
+   Use the compact player's own height instead (set in eleventy.config.js too). */
+.eleventy-plugin-embed-spotify iframe {
+  aspect-ratio: auto;
+  height: 152px;
+}
 
 p:last-child {
 	margin-bottom: 0;
