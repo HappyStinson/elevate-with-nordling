@@ -19,18 +19,24 @@
 	--text-color-link-visited: var(--hk-rust-dark);
 	--text-color-link-active: var(--hk-soil);
 
-	margin: 0 -1rem 1.5rem;
+	/* Stretch from edge to edge of the window, while the text keeps the site's reading width */
+	--hk-gutter: max(1.5rem, (100% - 40rem) / 2);
+	width: 100vw;
+	margin: 0 0 1.5rem calc(50% - 50vw);
 	background-color: var(--hk-grass);
 	color: var(--hk-ink);
 	font-family: var(--hk-serif);
-	border-radius: 4px;
 	overflow: hidden;
+}
+/* 100vw counts the scrollbar on some systems; don't let that make the page scroll sideways */
+html {
+	overflow-x: clip;
 }
 
 /* Sky, dandelions and grass */
 .hk-banner {
 	position: relative;
-	padding: 1.5rem 1.5rem 4.5rem;
+	padding: 2rem var(--hk-gutter) 5rem;
 	background: linear-gradient(var(--hk-sky-top), var(--hk-sky-bottom));
 }
 .hk-banner p {
@@ -43,6 +49,11 @@
 	font-size: 2.5rem;
 	font-weight: normal;
 	line-height: 1.1;
+}
+.hk-banner-name .ha-placeholder,
+.hk-banner-name a[href^="#"] {
+	color: rgba(255, 255, 255, .6);
+	text-shadow: none;
 }
 h2.hk-banner-name {
 	position: relative;
@@ -64,9 +75,9 @@ h2.hk-banner-name {
 }
 .hk-dandelions {
 	position: absolute;
-	right: .5rem;
-	bottom: 1rem;
-	width: 14rem;
+	right: max(.5rem, var(--hk-gutter) - 12rem);
+	bottom: 1.5rem;
+	width: 16rem;
 	height: auto;
 	max-width: 40%;
 }
@@ -75,20 +86,20 @@ h2.hk-banner-name {
 	left: 0;
 	bottom: -1px;
 	width: 100%;
-	height: 4rem;
+	height: 5rem;
 }
 
 /* Date above the card */
 .hk-date {
-	margin: 0 1rem;
-	padding: .75rem .25rem .5rem;
+	margin: 0 var(--hk-gutter);
+	padding: .75rem 0 .5rem;
 	color: var(--hk-date);
 	font-size: 1.25em;
 }
 
 /* The post itself, on a light-green card */
 .hk-card {
-	margin: 0 1rem 1rem;
+	margin: 0 var(--hk-gutter) 2rem;
 	padding: 1.25rem 1.5rem 1.5rem;
 	background-color: var(--hk-card);
 	border-radius: 2px;
@@ -141,7 +152,7 @@ h2.hk-banner-name {
 /* A strip of soil under the grass */
 .hk-soil {
 	margin: 0 !important;
-	padding: .75rem 1.5rem;
+	padding: 1.25rem var(--hk-gutter);
 	background-color: var(--hk-soil);
 	color: #f3eadf;
 	font-size: .9375em;
@@ -169,18 +180,13 @@ h2.hk-banner-name {
 
 @media (max-width: 30em) {
 	.hk-post {
-		margin-left: -1rem;
-		margin-right: -1rem;
-		border-radius: 0;
+		--hk-gutter: 1rem;
 	}
 	.hk-banner-name {
 		font-size: 2rem;
 	}
 	.hk-card {
-		margin: 0 .5rem .5rem;
+		margin: 0 .5rem 1rem;
 		padding: 1rem;
-	}
-	.hk-soil {
-		padding: .75rem 1rem;
 	}
 }
