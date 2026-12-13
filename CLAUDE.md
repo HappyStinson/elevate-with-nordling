@@ -37,7 +37,7 @@ Every new feature or user-visible change updates the public changelog in the sam
 
 ## Writing posts
 
-- Front matter: `title`, `description`, `date` (`YYYY-MM-DD`) and `tags`. Fill in a real `description`; some old posts still say `change me`.
+- Front matter: `title`, `description`, `date` (`YYYY-MM-DD`) and `tags`. Every post needs a real `description` (one or two sentences, used in the post list, feed and link previews). Never leave a placeholder like `change me`.
 - Use `draft: true` to keep a post out of production builds. It still shows locally with "(draft)" added to the title.
 - Embeds are handled by plugins: paste a bare YouTube, Spotify or Instagram URL on its own line.
 
@@ -53,7 +53,10 @@ Every new feature or user-visible change updates the public changelog in the sam
 - Node 24 (`.nvmrc`), pnpm (`pnpm-lock.yaml`).
 - `pnpm install`, then `pnpm start` for a local server, or `pnpm build` to build into `_site/`.
 - Netlify runs `npm run build` and publishes `_site` (`netlify.toml`).
-- There are no tests. Run a build before opening a PR, and check the deploy preview for visual changes.
+- No test framework on purpose: it is a small static site with one maintainer. The build is the check.
+- Before opening a PR, run `pnpm build` and make sure it passes without errors or new warnings.
+- Netlify builds a deploy preview for every PR. For visual changes, open the affected pages there (light and dark mode, and a narrow mobile width) before asking Ras to merge.
+- If a mistake slips through more than once, prefer a small build-time check in Eleventy (e.g. a data schema in `_data/eleventyDataSchema.js`) over adding a test framework.
 
 ## Upstream
 
