@@ -1,0 +1,197 @@
+/* happy kodar: posts from the old dev blog (2012-2016).
+   Echoes the old blog's sky, grass and dandelions without changing the rest of the site.
+   The colors stay light in dark mode on purpose: it is a window into the old blog. */
+.hk-post {
+	--hk-sky-top: #a9d6f0;
+	--hk-sky-bottom: #d4ecf8;
+	--hk-grass: #97cc6a;
+	--hk-card: #cbe7b0;
+	--hk-ink: #2b2b22;
+	--hk-muted: #6b5a43;
+	--hk-date: #3d5f1f;
+	--hk-rust: #c0401a;
+	--hk-rust-dark: #8f2d10;
+	--hk-soil: #4f3427;
+	--hk-serif: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
+
+	--text-color: var(--hk-ink);
+	--text-color-link: var(--hk-rust);
+	--text-color-link-visited: var(--hk-rust-dark);
+	--text-color-link-active: var(--hk-soil);
+
+	/* Stretch from edge to edge of the window, while the text keeps the site's reading width */
+	--hk-gutter: max(1.5rem, (100% - 40rem) / 2);
+	width: 100vw;
+	margin: 0 0 1.5rem calc(50% - 50vw);
+	background-color: var(--hk-grass);
+	color: var(--hk-ink);
+	font-family: var(--hk-serif);
+	overflow: hidden;
+}
+/* 100vw counts the scrollbar on some systems; don't let that make the page scroll sideways */
+html {
+	overflow-x: clip;
+}
+
+/* Sky, dandelions and grass */
+.hk-banner {
+	position: relative;
+	padding: 2rem var(--hk-gutter) 5rem;
+	background: linear-gradient(var(--hk-sky-top), var(--hk-sky-bottom));
+}
+.hk-banner p {
+	position: relative;
+	z-index: 1;
+	margin: 0;
+	max-width: 70%;
+}
+.hk-banner-name {
+	font-size: 2.5rem;
+	font-weight: normal;
+	line-height: 1.1;
+}
+/* The heading anchor link is placed after the heading, so lift it above the
+   banner's text, which sits on its own layer above the grass */
+.hk-banner .ha {
+	z-index: 2;
+}
+.hk-banner .ha,
+.hk-banner .ha-placeholder {
+	color: #fff;
+	text-shadow: none;
+}
+h2.hk-banner-name {
+	position: relative;
+	z-index: 1;
+	margin: 0;
+	max-width: 70%;
+	color: #fff;
+	text-shadow: 1px 2px 3px rgba(40, 90, 130, .45);
+}
+.hk-banner-name a[href] {
+	color: #fff;
+	text-decoration: none;
+	text-shadow: 1px 2px 3px rgba(40, 90, 130, .45);
+}
+.hk-banner-tagline {
+	margin-top: .5rem !important;
+	color: #4f6f8a;
+	line-height: 1.4;
+}
+.hk-dandelions {
+	position: absolute;
+	right: max(.5rem, var(--hk-gutter) - 12rem);
+	bottom: 1.5rem;
+	width: 16rem;
+	height: auto;
+	max-width: 40%;
+}
+.hk-grass {
+	position: absolute;
+	left: 0;
+	bottom: -1px;
+	width: 100%;
+	height: 5rem;
+}
+
+/* Date above the card */
+.hk-date {
+	margin: 0 var(--hk-gutter);
+	padding: .75rem 0 .5rem;
+	color: var(--hk-date);
+	font-size: 1.25em;
+}
+
+/* The post itself, on a light-green card */
+.hk-card {
+	margin: 0 var(--hk-gutter) 2rem;
+	padding: 1.25rem 1.5rem 1.5rem;
+	background-color: var(--hk-card);
+	border-radius: 2px;
+}
+.hk-card a[href] {
+	text-decoration: none;
+}
+.hk-card a[href]:hover {
+	text-decoration: underline;
+}
+.hk-card h1 {
+	color: #333;
+	font-weight: normal;
+	line-height: 1.2;
+}
+.hk-card h2,
+.hk-card h3 {
+	color: var(--hk-date);
+	font-weight: normal;
+}
+.hk-card .post-metadata {
+	color: var(--hk-muted);
+	margin-bottom: 1em;
+}
+.hk-card p,
+.hk-card li {
+	line-height: 1.6;
+}
+
+/* Photos like little prints */
+.hk-card img {
+	display: block;
+	margin: 1.5em auto;
+	padding: .5em;
+	background-color: #fff;
+	box-shadow: 1px 2px 6px rgba(0, 0, 0, .3);
+}
+
+/* Dashed line, then who posted it and the labels, like the old blog */
+.hk-post-footer {
+	margin-top: 2em;
+	padding: 1em 0 0;
+	border-top: 1px dashed var(--hk-muted);
+	color: var(--hk-muted);
+}
+.hk-post-footer p {
+	margin: 0 0 .25em;
+}
+
+/* A strip of soil under the grass */
+.hk-soil {
+	margin: 0 !important;
+	padding: 1.25rem var(--hk-gutter);
+	background-color: var(--hk-soil);
+	color: #f3eadf;
+	font-size: .9375em;
+}
+.hk-soil a[href],
+.hk-soil a[href]:visited {
+	color: #f6d98a;
+}
+
+/* The happy kodar section of the blog archive */
+.hk-archive {
+	margin-top: 2.5rem;
+}
+.hk-archive .postlist {
+	margin: 0;
+	--color-gray-90: var(--hk-muted);
+}
+.hk-archive .postlist-link {
+	font-weight: normal;
+	text-decoration: none;
+}
+.hk-archive .postlist-link:hover {
+	text-decoration: underline;
+}
+
+@media (max-width: 30em) {
+	.hk-post {
+		--hk-gutter: 1rem;
+	}
+	.hk-banner-name {
+		font-size: 2rem;
+	}
+	.hk-card {
+		margin: 0 .5rem 1rem;
+		padding: 1rem;
+	}
+}

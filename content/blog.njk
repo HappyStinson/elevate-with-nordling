@@ -15,11 +15,18 @@ eleventyNavigation:
 		{% include "postslist.njk" %}
 </section>
 
-<section>
-    <h2>happy kodar</h2>
-    <p>Welcome to the dev blog of Happy Stinson, a programmer from Stockholm who is dedicated to the craft of making games.</p>
-    <span>2012 - 2016</span>
-
+<style>{% include "css/happy-kodar.css" %}</style>
+<section class="hk-post hk-archive">
+	<div class="hk-banner">
+		<h2 class="hk-banner-name">happy kodar</h2>
+		<p class="hk-banner-tagline">Welcome to the dev blog of Happy Stinson, a programmer from Stockholm who is dedicated to the craft of making games.</p>
+		{% include "happy-kodar/dandelions.svg" %}
+		{% include "happy-kodar/grass.svg" %}
+	</div>
+	<p class="hk-date">2012 &ndash; 2016</p>
+	<div class="hk-card">
 		{% set postslist = collections.happy %}
 		{% include "postslist.njk" %}
+	</div>
+	<p class="hk-soil">These posts were first published on <a href="https://happykodar.blogspot.com/">happy kodar</a> and now live here.</p>
 </section>

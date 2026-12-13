@@ -2,8 +2,17 @@
 layout: layouts/post.njk
 ---
 <style>{% include "css/message-box.css" %}</style>
-<div class="message-box">
-	<p>This post was originally published on <a href="https://happykodar.blogspot.com/">happy kodar</a>.</p>
-</div>
 
-{{ content | safe}}
+{{ content | safe }}
+
+<footer class="hk-post-footer">
+	<p>Posted by Happy</p>
+	{%- set hkTags = tags | filterTagList %}
+	{%- if hkTags.length %}
+	<p>Labels:
+		{%- for tag in hkTags %}
+		<a href="/tags/{{ tag | slugify }}/">{{ tag }}</a>{%- if not loop.last %},{% endif %}
+		{%- endfor %}
+	</p>
+	{%- endif %}
+</footer>
