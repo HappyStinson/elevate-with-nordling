@@ -42,9 +42,7 @@ https://www.youtube.com/watch?v=TyWreu4zX1c
 
 You can download the game and play it on Windows, macOS, and Linux.
 
-**ITCH EMBED** eller det er okej? title for accesibility kanske.
-
-<iframe frameborder="0" src="https://itch.io/embed/52605" width="552" height="167"></iframe>
+{% itch "52605", "Downhill Willy" %}
 
 ## Other Entries
 

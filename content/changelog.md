@@ -9,7 +9,12 @@ I thought about using Semantic Versioning but since I'm the sole maintainer I'd 
 
 Inspired by [Robb Knight](https://rknight.me/log/).
 
-## 2026-11-08
+## 2026-12-13
+
+- Fixed the itch.io download widget in [Downhill Willy](/blog/announcing-downhill-willy-game/) so it keeps its size and has a title for screen readers
+  - Removed a leftover note from the post
+
+### 2026-11-08
 
 - Refactored and updated the site using changes from the upstream Eleventy Base Blog
   - Updated Eleventy and related dependencies

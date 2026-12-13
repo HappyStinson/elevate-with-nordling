@@ -99,6 +99,14 @@ iframe {
   height: 152px;
 }
 
+/* The itch.io widget has a fixed height, so it can't scale like a video. */
+.itch-embed iframe {
+  aspect-ratio: auto;
+  max-width: 552px;
+  height: 167px;
+  border: 0;
+}
+
 p:last-child {
 	margin-bottom: 0;
 }
