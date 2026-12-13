@@ -1,6 +1,6 @@
 ---
 title: Mac-Fever.now
-description: change me
+description: "Daydreaming about a Mac, an ergonomic office and a machine for every OS, and a plan to rewrite old C++ assignments to be cross-platform."
 date: 2013-04-07
 tags:
   - C++

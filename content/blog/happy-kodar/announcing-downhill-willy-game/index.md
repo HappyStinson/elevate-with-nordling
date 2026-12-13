@@ -1,6 +1,6 @@
 ---
 title: "Recap of BOSSJam: Developing a LÖVE Game in 48 Hours"
-description: change me
+description: "A recap of BOSSJam, where we built Downhill Willy in 48 hours: a LÖVE game in Lua about a skiing whale dodging obstacles down a hill."
 date: 2014-07-15
 tags:
   - Game Development

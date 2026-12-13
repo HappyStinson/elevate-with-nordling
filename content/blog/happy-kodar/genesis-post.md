@@ -1,6 +1,6 @@
 ---
 title: Starting a Development Blog
-description: hello layout
+description: "Kicking off a development blog to document Dansk Mask - reLoaded, a game mixing Snake and Achtung, die Kurve!, plus a look back years later."
 date: 2012-03-07
 tags:
   - Game Development

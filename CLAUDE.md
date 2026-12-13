@@ -1,0 +1,64 @@
+# CLAUDE.md
+
+Working notes for Claude (and anyone else) making changes to this repo. The site is
+[nordling.xyz](https://nordling.xyz), Rasmus "Ras" Nordling's personal blog, built with
+Eleventy 3 on top of the Eleventy Base Blog starter.
+
+## Working with Ras
+
+- Reply to Ras in Swedish. Code, commit messages, PR titles and descriptions, and site content stay in English.
+- Never push to `main`. Netlify deploys `main` straight to production.
+- Work on a feature branch and open a pull request. Netlify builds a deploy preview for every PR, so link it when a change is visual.
+- Ras reviews and merges PRs themselves, using **squash and merge**. Don't merge, and write the PR title as the commit message you'd want on `main` (short, imperative, e.g. "Use the compact Spotify player without the gap").
+- Keep one goal per PR.
+
+## Changelog (required)
+
+Every new feature or user-visible change updates the public changelog in the same PR.
+
+- The file is `content/changelog.md`, published at `/changelog`. It is a page on the site, so write for readers, not for developers.
+- Entries are grouped by date (`YYYY-MM-DD`), newest first. Use the date the change is expected to go live.
+- The newest date uses an `##` heading. When you add a new date, demote the previous newest one to `###` so it matches the older entries.
+- If the newest date is already today, add your bullets to it instead of making a new heading.
+- Bullets start with a past-tense verb: Added, Changed, Updated, Fixed, Removed, Refactored, Bumped, Upgraded. Nest sub-bullets two spaces in for details.
+- Link to the relevant page on the site when it helps (e.g. `[Happy kodar](/blog/#happy-kodar)`).
+- No semantic versioning. Dates are enough.
+- Dependency bumps from Dependabot and pure typo fixes in posts don't need an entry. Upgrades worth telling readers about (a new Eleventy major or minor, a new Node LTS) do.
+
+## Project layout
+
+- `content/` is the Eleventy input folder. `_includes/`, `_data/` and `_config/` sit one level up (see `config.dir` in `eleventy.config.js`).
+- `content/blog/elevate-with-nordling/` holds the current blog. Collection: `elevate`.
+- `content/blog/happy-kodar/` holds posts imported from the old dev blog happy kodar (2012 to 2016). Collection: `happy`.
+- Posts get the `posts` tag and the `layouts/post.njk` layout from `content/blog/blog.11tydata.js`. Permalinks are `/blog/<file-slug>/` for both folders.
+- A post is either `my-post.md` or `my-post/index.md` with its images next to it. Images are optimized by `eleventy-img` (avif, webp, original).
+- `css/` holds stylesheets that layouts inline with `<style>{% include "css/…" %}</style>`, which feeds Eleventy's CSS bundle. `public/` is copied as is to the site root (including `_redirects` for Netlify redirects).
+- `_data/metadata.js` holds the site title, URL, language and author.
+
+## Writing posts
+
+- Front matter: `title`, `description`, `date` (`YYYY-MM-DD`) and `tags`. Every post needs a real `description` (one or two sentences; it becomes the page's meta description, which search engines and link previews show). Never leave a placeholder like `change me`.
+- Use `draft: true` to keep a post out of production builds. It still shows locally with "(draft)" added to the title.
+- Embeds are handled by plugins: paste a bare YouTube, Spotify or Instagram URL on its own line.
+- itch.io games use the `itch` shortcode: `{% itch "<game id>", "<game name>" %}`. It adds the iframe's `title` for screen readers. Don't paste raw itch.io iframes.
+
+## Style conventions
+
+- **Happy kodar posts** have their own look. `content/blog/happy-kodar/happy-kodar.11tydata.js` sets `happyKodar: true` and the `layouts/happy.njk` layout. `layouts/post.njk`, `postslist.njk` and `blog.njk` check that flag and add `css/happy-kodar.css` plus the banner, badge and footer from `_includes/happy-kodar/`. New happy kodar posts just go in that folder. Keep the style scoped to `.hk-*` classes so the rest of the site is untouched, and keep its colors light in dark mode on purpose.
+- **Embeds:** iframes are 16:9 by default (`css/index.css`). Spotify is the exception: it uses the compact 152px player, set both in `eleventy.config.js` (`height: "152"`) and in `css/index.css`. A 16:9 box makes Spotify show the compact player with an empty gap below it. The itch.io widget is also an exception: `.itch-embed iframe` keeps its fixed 167px height and fills the content width.
+- **Third-party assets:** don't copy themes, images, icons or other assets from other sites or templates (including the old Blogger theme). Recreate the feel with our own CSS and SVGs.
+- Formatting follows `.editorconfig`: tabs, LF, final newline, UTF-8.
+
+## Running and building
+
+- Node 24 (`.nvmrc`), pnpm (`pnpm-lock.yaml`).
+- `pnpm install`, then `pnpm start` for a local server, or `pnpm build` to build into `_site/`.
+- Netlify runs `npm run build` and publishes `_site` (`netlify.toml`).
+- No test framework on purpose: it is a small static site with one maintainer. The build is the check.
+- Before opening a PR, run `pnpm build` and make sure it passes without errors or new warnings.
+- Netlify builds a deploy preview for every PR. For visual changes, open the affected pages there (light and dark mode, and a narrow mobile width) before asking Ras to merge.
+- If a mistake slips through more than once, prefer a small build-time check in Eleventy (e.g. a data schema in `_data/eleventyDataSchema.js`) over adding a test framework.
+
+## Upstream
+
+The site follows the Eleventy Base Blog starter. When syncing upstream changes, keep our plugins, collections and happy kodar styling, and add a changelog entry that summarizes what came in.
