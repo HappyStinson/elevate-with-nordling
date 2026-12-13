@@ -1,0 +1,161 @@
+/* happy kodar: posts from the old dev blog (2012-2016).
+   Echoes the old blog's sky, grass and dandelions without changing the rest of the site.
+   The colors stay light in dark mode on purpose: it is a window into the old blog. */
+.hk-post {
+	--hk-sky-top: #a9d6f0;
+	--hk-sky-bottom: #d4ecf8;
+	--hk-grass: #97cc6a;
+	--hk-card: #cbe7b0;
+	--hk-ink: #2b2b22;
+	--hk-muted: #6b5a43;
+	--hk-date: #3d5f1f;
+	--hk-rust: #c0401a;
+	--hk-rust-dark: #8f2d10;
+	--hk-soil: #4f3427;
+	--hk-serif: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
+
+	--text-color: var(--hk-ink);
+	--text-color-link: var(--hk-rust);
+	--text-color-link-visited: var(--hk-rust-dark);
+	--text-color-link-active: var(--hk-soil);
+
+	margin: 0 -1rem 1.5rem;
+	background-color: var(--hk-grass);
+	color: var(--hk-ink);
+	font-family: var(--hk-serif);
+	border-radius: 4px;
+	overflow: hidden;
+}
+
+/* Sky, dandelions and grass */
+.hk-banner {
+	position: relative;
+	padding: 1.5rem 1.5rem 4.5rem;
+	background: linear-gradient(var(--hk-sky-top), var(--hk-sky-bottom));
+}
+.hk-banner p {
+	position: relative;
+	z-index: 1;
+	margin: 0;
+	max-width: 70%;
+}
+.hk-banner-name {
+	font-size: 2.5rem;
+	line-height: 1.1;
+}
+.hk-banner-name a[href] {
+	color: #fff;
+	text-decoration: none;
+	text-shadow: 1px 2px 3px rgba(40, 90, 130, .45);
+}
+.hk-banner-tagline {
+	margin-top: .5rem !important;
+	color: #4f6f8a;
+	line-height: 1.4;
+}
+.hk-dandelions {
+	position: absolute;
+	right: .5rem;
+	bottom: 1rem;
+	width: 14rem;
+	height: auto;
+	max-width: 40%;
+}
+.hk-grass {
+	position: absolute;
+	left: 0;
+	bottom: -1px;
+	width: 100%;
+	height: 4rem;
+}
+
+/* Date above the card */
+.hk-date {
+	margin: 0 1rem;
+	padding: .75rem .25rem .5rem;
+	color: var(--hk-date);
+	font-size: 1.25em;
+}
+
+/* The post itself, on a light-green card */
+.hk-card {
+	margin: 0 1rem 1rem;
+	padding: 1.25rem 1.5rem 1.5rem;
+	background-color: var(--hk-card);
+	border-radius: 2px;
+}
+.hk-card a[href] {
+	text-decoration: none;
+}
+.hk-card a[href]:hover {
+	text-decoration: underline;
+}
+.hk-card h1 {
+	color: #333;
+	font-weight: normal;
+	line-height: 1.2;
+}
+.hk-card h2,
+.hk-card h3 {
+	color: var(--hk-date);
+	font-weight: normal;
+}
+.hk-card .post-metadata {
+	color: var(--hk-muted);
+	margin-bottom: 1em;
+}
+.hk-card p,
+.hk-card li {
+	line-height: 1.6;
+}
+
+/* Photos like little prints */
+.hk-card img {
+	display: block;
+	margin: 1.5em auto;
+	padding: .5em;
+	background-color: #fff;
+	box-shadow: 1px 2px 6px rgba(0, 0, 0, .3);
+}
+
+/* Dashed line, then who posted it and the labels, like the old blog */
+.hk-post-footer {
+	margin-top: 2em;
+	padding: 1em 0 0;
+	border-top: 1px dashed var(--hk-muted);
+	color: var(--hk-muted);
+}
+.hk-post-footer p {
+	margin: 0 0 .25em;
+}
+
+/* A strip of soil under the grass */
+.hk-soil {
+	margin: 0 !important;
+	padding: .75rem 1.5rem;
+	background-color: var(--hk-soil);
+	color: #f3eadf;
+	font-size: .9375em;
+}
+.hk-soil a[href],
+.hk-soil a[href]:visited {
+	color: #f6d98a;
+}
+
+@media (max-width: 30em) {
+	.hk-post {
+		margin-left: -1rem;
+		margin-right: -1rem;
+		border-radius: 0;
+	}
+	.hk-banner-name {
+		font-size: 2rem;
+	}
+	.hk-card {
+		margin: 0 .5rem .5rem;
+		padding: 1rem;
+	}
+	.hk-soil {
+		padding: .75rem 1rem;
+	}
+}

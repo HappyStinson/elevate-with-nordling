@@ -4,19 +4,39 @@ layout: layouts/base.njk
 <style>{% include "css/post.css" %}</style>
 <style>{% include "node_modules/prismjs/themes/prism-okaidia.css" %}</style>
 <style>{% include "css/prism-diff.css" %}</style>
+{%- if happyKodar %}
+<style>{% include "css/happy-kodar.css" %}</style>
+{%- endif %}
+
+<article class="post{% if happyKodar %} hk-post{% endif %}">
+{%- if happyKodar %}
+{% include "happy-kodar/banner.njk" %}
+<p class="hk-date"><time datetime="{{ page.date | htmlDateString }}">{{ page.date | readableDate("cccc, LLLL d, yyyy") }}</time></p>
+<div class="hk-card">
+{%- endif %}
 
 <h1>{{ title }}</h1>
 
 <ul class="post-metadata">
+	{%- if not happyKodar %}
 	<li><time datetime="{{ page.date | htmlDateString }}">{{ page.date | readableDate }}</time></li>
+	{%- endif %}
 	<li>About {{ content | timeToRead }} to read</li>
+	{%- if not happyKodar %}
 	{%- for tag in tags | filterTagList %}
 	{%- set tagUrl %}/tags/{{ tag | slugify }}/{% endset %}
 	<li><a href="{{ tagUrl }}" class="post-tag">{{ tag }}</a>{%- if not loop.last %}, {% endif %}</li>
 	{%- endfor %}
+	{%- endif %}
 </ul>
 
 {{ content | safe }}
+
+{%- if happyKodar %}
+</div>
+<p class="hk-soil">Originally published on <a href="https://happykodar.blogspot.com/">happy kodar</a>, the old dev blog of Happy Stinson.</p>
+{%- endif %}
+</article>
 
 {% readerBar %}
 

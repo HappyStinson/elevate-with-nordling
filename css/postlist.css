@@ -37,3 +37,28 @@
 .postlist-item-active .postlist-link {
 	font-weight: bold;
 }
+
+/* Marks posts from the old happy kodar blog */
+.hk-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: .25em;
+	margin-right: .75em;
+	padding: 0 .5em;
+	border-radius: 1em;
+	background-color: #cbe7b0;
+	color: #3d5f1f;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: .8125em;
+	line-height: 1.6;
+	white-space: nowrap;
+}
+.hk-badge svg {
+	width: 1em;
+	height: 1em;
+}
+
+/* The happy kodar section of the archive already says where these posts come from */
+#happy-kodar .hk-badge {
+	display: none;
+}
