@@ -50,9 +50,14 @@ html {
 	font-weight: normal;
 	line-height: 1.1;
 }
-.hk-banner-name .ha-placeholder,
-.hk-banner-name a[href^="#"] {
-	color: rgba(255, 255, 255, .6);
+/* The heading anchor link is placed after the heading, so lift it above the
+   banner's text, which sits on its own layer above the grass */
+.hk-banner .ha {
+	z-index: 2;
+}
+.hk-banner .ha,
+.hk-banner .ha-placeholder {
+	color: #fff;
 	text-shadow: none;
 }
 h2.hk-banner-name {
