@@ -120,7 +120,10 @@ export default async function(eleventyConfig) {
 	});
 
 	eleventyConfig.addPlugin(embedInstagram);
-	eleventyConfig.addPlugin(embedSpotify);
+	eleventyConfig.addPlugin(embedSpotify, {
+		// Spotify's compact player, see css/index.css
+		height: "152",
+	});
 
 	eleventyConfig.addPlugin(emoji);
 	eleventyConfig.addPlugin(readerBar);
