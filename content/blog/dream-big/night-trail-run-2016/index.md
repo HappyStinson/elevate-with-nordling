@@ -23,11 +23,11 @@ I managed to keep the tempo and pulse quite steady at 175-180 BPM and in some p
 
 Image found on [nighttrailrun.se](http://nighttrailrun.se)
 
-Result
+**Result**
 
-Distance | Time | Behind (category = male 10 km) | Average Pace (min/km) | Place (category = male 10 km)
----------|------|--------------------------------|----------------------------------------------------
-10 km (6.2 miles) | 1:16:58 | +36:47 | 7:41 | 244/267
+| Distance | Time | Behind (category = male 10 km) | Average pace (min/km) | Place (category = male 10 km) |
+|----------|------|--------------------------------|-----------------------|-------------------------------|
+| 10 km (6.2 miles) | 1:16:58 | +36:47 | 7:41 | 244/267 |
 
 Afterwards I had two hot dogs and the mandatory [Kexchoklad](http://www.cloetta.se/varumarken-och-produkter/kexchoklad/) 😉
 
