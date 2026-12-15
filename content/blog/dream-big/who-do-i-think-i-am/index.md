@@ -13,6 +13,7 @@ The Private-Eye Game is all about snooping around your own house or room as if y
 
 I took some pictures, thought hard about it and then answered the questions below.
 
+{% gallery %}
 ![Tickler File](./tickler-file.jpg)
 ![Video Games](./video-games.jpg)
 ![Wardrobe](./wardrobe.jpg)
@@ -26,6 +27,7 @@ I took some pictures, thought hard about it and then answered the questions belo
 ![Wall Decorations](./wall-decorations.jpg)
 ![CD Collection](./cd-collection.jpg)
 ![Bookshelf](./bookshelf.jpg)
+{% endgallery %}
 
 _Would you say that the person who lives here is organized or scatterbrained?_
 

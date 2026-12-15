@@ -1,0 +1,114 @@
+/* Image gallery: {% gallery %} … {% endgallery %} around a run of images.
+   Shows them as a grid of thumbnails; a click opens the photo large (see gallery.js). */
+.gallery {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(10rem, 100%), 1fr));
+	gap: .5rem;
+	margin: 1.5em 0;
+}
+.gallery > p {
+	display: contents;
+}
+.gallery picture,
+.gallery a {
+	display: block;
+}
+.gallery img,
+.post .gallery img {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 4 / 3;
+	object-fit: cover;
+	margin: 0;
+	padding: 0;
+	box-shadow: none;
+	border-radius: 2px;
+	cursor: zoom-in;
+}
+.gallery a img {
+	cursor: pointer;
+}
+.gallery img:hover {
+	filter: brightness(1.08);
+}
+
+/* The large view */
+.gallery-dialog {
+	max-width: 100vw;
+	max-height: 100vh;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: #fff;
+}
+.gallery-dialog::backdrop {
+	background: rgba(0, 0, 0, .88);
+}
+.gallery-dialog figure {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: .75rem;
+	height: 100%;
+	margin: 0;
+	padding: 3rem 4rem;
+	box-sizing: border-box;
+}
+.gallery-dialog img {
+	max-width: 100%;
+	max-height: calc(100% - 3rem);
+	object-fit: contain;
+	cursor: zoom-out;
+}
+.gallery-dialog figcaption {
+	font-size: .9375rem;
+	text-align: center;
+}
+.gallery-dialog button {
+	position: absolute;
+	padding: .25rem .75rem;
+	border: 0;
+	background: none;
+	color: #fff;
+	font: inherit;
+	font-size: 2rem;
+	line-height: 1;
+	cursor: pointer;
+	opacity: .8;
+}
+.gallery-dialog button:hover,
+.gallery-dialog button:focus-visible {
+	opacity: 1;
+}
+.gallery-dialog .gallery-close {
+	top: .5rem;
+	right: .5rem;
+}
+.gallery-dialog .gallery-prev,
+.gallery-dialog .gallery-next {
+	top: 50%;
+	transform: translateY(-50%);
+	font-size: 3rem;
+}
+.gallery-dialog .gallery-prev {
+	left: .25rem;
+}
+.gallery-dialog .gallery-next {
+	right: .25rem;
+}
+@media (max-width: 30em) {
+	.gallery-dialog figure {
+		padding: 3rem .5rem;
+	}
+	.gallery-dialog .gallery-prev,
+	.gallery-dialog .gallery-next {
+		top: auto;
+		bottom: .5rem;
+		transform: none;
+	}
+}

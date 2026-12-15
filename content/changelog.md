@@ -15,6 +15,8 @@ Inspired by [Robb Knight](https://rknight.me/log/).
   - Gave them their own look, inspired by the old blog's clean header, thin headings and blue links
   - Marked Dream BIG posts with a badge in post lists
   - Left out the five happy kodar translations, which are already in the archive
+- Added photo galleries to posts with many photos in a row, like [Who Do I Think I Am?](/blog/who-do-i-think-i-am/)
+  - Click a photo to see it large, and use the arrow keys to flip through
 
 ### 2026-12-13
 

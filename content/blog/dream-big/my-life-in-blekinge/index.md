@@ -22,25 +22,29 @@ Back in early 2010 I lived in Ronneby, Blekinge and studied Game Programming at 
 
 This was my first time living by myself and away from the family. I didn't bring a computer, which my neighbor Christopher thought was funny since we were going to study programming. He lent me one of his desktop computers and taught me the basics in Linux.
 
+{% gallery %}
 ![Rasmus apartment in Ronneby 2010](./ronneby-desk.jpg)
 ![Rasmus apartment in Ronneby 2010](./ronneby-bed.jpg)
 ![Rasmus apartment in Ronneby 2010](./ronneby-kitchen.jpg)
 ![Rasmus apartment in Ronneby 2010](./ronneby-bathroom.jpg)
+{% endgallery %}
 
 Since the Ronneby Campus was closing, me, my friends, and girlfriend at the time moved to the Minerva apartments in Karlskrona.
 When the campus in Ronneby closed, the two organisations 6& (Ronneby [Sexmästeri](https://sv.wikipedia.org/wiki/Sexm%C3%A4steri)) and 6:- (Carlskrona Sexmästeri) would merge and a group of sixteen handpicked students were assigned the task to form a new organisation. Myself along with my fifteen friends came up with the name [Sexistenz](http://sexistenz.bthstudent.se/). It's one of the groups responsible for organizing events for the fellow students.  
 We voted on a new outfit and kept the best traditions, along with making new ones. We all had different skillsets and I was SpexMästare, which I guess meant my skillset included being creative, spontaneous, and make people have a good time. In reality I helped the others with all kinds of work and managed to get some sponsorship from local companies.  
 The most important mission of the year (my opinion) is the Introduction Week for new students. I believe all of us planning the introduction in 2010 were ’80s and ’90s kids so our anthems became [Narcotic](https://www.youtube.com/watch?v=PJ7E40Ec5ec) and [Electric](https://www.youtube.com/watch?v=Jl_5NHTvDAI), which we listened to on repeat the whole week while doing all sorts of fun and crazy stuff.
 
+{% gallery %}
 ![Rasmus with Sexistenz in 2010](./sexistenz-2010.jpg)
-
 ![Rasmus with Sexistenz in 2010](./sexistenz-2-2010.jpg)
+{% endgallery %}
 
 After handing down the responsibilities to the next generation of Sexistenz, I was able to join other groups and got approached by the "quasi" (in lack of a better word) [Kååtha Kamrater](https://kaatha-kamrater.se/). I really enjoyed their company and got inducted along with "Molle", "Smulan" and "Lill-Rauken", all from Sexistenz, to get my own camo vest. We have many good memories together. Some nights were even to good to be remembered.
 
+{% gallery %}
 ![Rasmus in 2011](./rasmus-kk-2011.jpg)
-
 ![Chili, Ms Big, Jesus Fistus and Lill-Rauken from Kååtha Kamrater](./kk.jpg)
+{% endgallery %}
 Chili, Ms Big, Jesus Fistus and Lill-Rauken from Kååtha Kamrater.
 
 When we weren't in Blekinge we would take trips to other Swedish cities such as Kalmar (SPIIK Bandy), Halmstad (Hjärtslaget) and Visby (Absolut Gotland). I was also in Denmark's capital Copenhagen a couple of times to visit the the Carlsberg museum (Øhlreise).
