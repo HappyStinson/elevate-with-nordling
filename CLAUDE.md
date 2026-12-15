@@ -60,6 +60,7 @@ Every new feature or user-visible change updates the public changelog in the sam
 - No test framework on purpose: it is a small static site with one maintainer. The build is the check.
 - Before opening a PR, run `pnpm build` and make sure it passes without errors or new warnings.
 - Netlify builds a deploy preview for every PR. For visual changes, open the affected pages there (light and dark mode, and a narrow mobile width) before asking Ras to merge.
+- **Dead links:** when a PR adds or changes content, check the links in the Markdown files that PR touched (`git diff --name-only origin/main...HEAD -- 'content/**/*.md'`), not the whole site. Check external links with a quick request (follow redirects; a 404, 410 or a dead domain counts as dead, a 403 or 429 from a bot block doesn't) and internal links against `_site/` after `pnpm build`. Fix dead links, or point them to the Wayback Machine (`https://web.archive.org/web/<year>/<url>`) when the page is gone, and list what you changed in the PR description. Don't add a link checker to the build: checking every link on every build is slow and flaky.
 - If a mistake slips through more than once, prefer a small build-time check in Eleventy (e.g. a data schema in `_data/eleventyDataSchema.js`) over adding a test framework.
 
 ## Upstream

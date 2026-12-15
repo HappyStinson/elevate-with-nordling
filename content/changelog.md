@@ -17,6 +17,7 @@ Inspired by [Robb Knight](https://rknight.me/log/).
   - Left out the five happy kodar translations, which are already in the archive
 - Added photo galleries to posts with many photos in a row, like [Who Do I Think I Am?](/blog/who-do-i-think-i-am/)
   - Click a photo to see it large, and use the arrow keys to flip through
+- Fixed embedded Instagram posts so they show at their full height with their frame, instead of squeezed into a 16:9 box
 
 ### 2026-12-13
 

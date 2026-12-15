@@ -125,6 +125,35 @@ h2.db-site-title {
 	margin: 1.5em 0;
 }
 
+/* Tables with light borders and a grey header row */
+.db-post table {
+	width: 100%;
+	margin: 1em 0 1.5em;
+	border-collapse: collapse;
+	border: 1px solid var(--db-rule);
+	font-size: .9375rem;
+	text-align: left;
+}
+.db-post th,
+.db-post td {
+	padding: .5em .75em;
+	border: 1px solid var(--db-rule);
+	vertical-align: top;
+}
+.db-post th {
+	background-color: #f0f0f0;
+	font-weight: 600;
+}
+.db-post tbody tr:nth-child(even) {
+	background-color: #f9f9f9;
+}
+@media (max-width: 30em) {
+	.db-post table {
+		display: block;
+		overflow-x: auto;
+	}
+}
+
 /* Footer with a hairline above it, like the old site's footer */
 .db-footer {
 	margin: 2.5rem calc(-1 * var(--db-gutter)) 0;
