@@ -1,0 +1,176 @@
+/* Dream BIG: posts from my personal blog (2016-2020).
+   Echoes the old blog's clean look (a dark top rule, light thin headings,
+   blue links on white) without changing the rest of the site.
+   The colors stay light in dark mode on purpose, like the happy kodar posts. */
+.db-post {
+	--db-ink: #111;
+	--db-heading: #424242;
+	--db-grey: #828282;
+	--db-rule: #e8e8e8;
+	--db-blue: #2a7ae2;
+	--db-blue-dark: #1756a9;
+	--db-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+	--text-color: var(--db-ink);
+	--text-color-link: var(--db-blue);
+	--text-color-link-visited: var(--db-blue-dark);
+	--text-color-link-active: var(--db-heading);
+	--color-gray-90: var(--db-grey);
+
+	/* Stretch from edge to edge of the window, while the text keeps the site's reading width */
+	--db-gutter: max(1.5rem, (100vw - 40rem) / 2);
+	width: 100vw;
+	margin: 0 0 1.5rem calc(50% - 50vw);
+	padding: 0 var(--db-gutter) 1px;
+	background-color: #fff;
+	color: var(--db-ink);
+	font-family: var(--db-sans);
+	border-top: 5px solid var(--db-heading);
+	overflow: hidden;
+}
+/* 100vw counts the scrollbar on some systems; don't let that make the page scroll sideways */
+html {
+	overflow-x: clip;
+}
+
+/* The old site header: the name in thin type and a hairline under it */
+.db-header {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 0 1.5rem;
+	margin: 0 calc(-1 * var(--db-gutter)) 2rem;
+	padding: .75rem var(--db-gutter);
+	border-bottom: 1px solid var(--db-rule);
+}
+.db-header p {
+	margin: 0;
+}
+.db-site-title,
+h2.db-site-title {
+	margin: 0;
+	font-size: 1.625rem;
+	font-weight: 300;
+	letter-spacing: -1px;
+	line-height: 1.6;
+}
+.db-site-title a[href],
+.db-site-title a[href]:visited {
+	color: var(--db-heading);
+	text-decoration: none;
+}
+.db-site-tagline {
+	color: var(--db-grey);
+	font-size: .875rem;
+}
+
+/* The post */
+.db-post a[href] {
+	text-decoration: none;
+}
+.db-post a[href]:hover {
+	text-decoration: underline;
+}
+.db-post h1 {
+	margin-bottom: .25rem;
+	font-size: 2.625rem;
+	font-weight: 400;
+	letter-spacing: -1px;
+	line-height: 1.1;
+}
+.db-post h2 {
+	font-size: 2rem;
+	font-weight: 400;
+	letter-spacing: -.5px;
+}
+.db-post h3 {
+	font-size: 1.625rem;
+	font-weight: 400;
+}
+.db-post h4 {
+	font-size: 1.25rem;
+	font-weight: 400;
+}
+.db-post .post-metadata {
+	margin-bottom: 2rem;
+	color: var(--db-grey);
+	font-size: .875rem;
+}
+.db-post .post-metadata li + li::before {
+	content: "•";
+	margin-right: .5em;
+}
+.db-post .post-metadata time {
+	margin-right: 0;
+}
+.db-post p,
+.db-post li {
+	line-height: 1.5;
+}
+.db-post blockquote {
+	margin-left: 0;
+	padding-left: 1rem;
+	border-left: 4px solid var(--db-rule);
+	color: var(--db-grey);
+	font-size: 1.125rem;
+	font-style: italic;
+	letter-spacing: -.5px;
+}
+.db-post blockquote > :last-child {
+	margin-bottom: 0;
+}
+.db-post img {
+	display: block;
+	margin: 1.5em 0;
+}
+
+/* Footer with a hairline above it, like the old site's footer */
+.db-footer {
+	margin: 2.5rem calc(-1 * var(--db-gutter)) 0;
+	padding: 1.25rem var(--db-gutter) 1.5rem;
+	border-top: 1px solid var(--db-rule);
+	color: var(--db-grey);
+	font-size: .9375rem;
+}
+.db-footer p {
+	margin: 0 0 .25em;
+}
+.db-footer-name {
+	color: var(--db-heading);
+	font-size: 1.125rem;
+}
+
+/* The Dream BIG section of the blog archive */
+.db-archive {
+	margin-top: 2.5rem;
+}
+.db-archive .db-header {
+	margin-bottom: 1.5rem;
+}
+.db-archive .db-intro {
+	margin: 0 0 1.25rem;
+	color: var(--db-grey);
+}
+.db-archive .postlist {
+	margin: 0;
+}
+.db-archive .postlist-link {
+	font-weight: 400;
+	letter-spacing: -.25px;
+}
+.db-archive .db-footer {
+	margin-top: 1rem;
+}
+
+@media (max-width: 30em) {
+	.db-post {
+		--db-gutter: 1rem;
+	}
+	.db-post h1 {
+		font-size: 2.25rem;
+	}
+	.db-post h2 {
+		font-size: 1.75rem;
+	}
+}

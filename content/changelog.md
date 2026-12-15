@@ -9,7 +9,14 @@ I thought about using Semantic Versioning but since I'm the sole maintainer I'd 
 
 Inspired by [Robb Knight](https://rknight.me/log/).
 
-## 2026-12-13
+## 2026-12-16
+
+- Added the posts from my old personal blog Dream BIG (2016 to 2020) to the [blog archive](/blog/#dream-big)
+  - Gave them their own look, inspired by the old blog's clean header, thin headings and blue links
+  - Marked Dream BIG posts with a badge in post lists
+  - Left out the five happy kodar translations, which are already in the archive
+
+### 2026-12-13
 
 - Gave posts from [Happy kodar](/blog/#happy-kodar) their own look, inspired by the old blog's sky, grass and dandelions
   - Added a happy kodar banner and footer to those posts

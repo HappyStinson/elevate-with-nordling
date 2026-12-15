@@ -15,6 +15,18 @@ eleventyNavigation:
 		{% include "postslist.njk" %}
 </section>
 
+<style>{% include "css/dream-big.css" %}</style>
+<section class="db-post db-archive">
+	<div class="db-header">
+		<h2 class="db-site-title">Dream BIG</h2>
+		<p class="db-site-tagline">Personal blog for Rasmus Nordling, 2016&ndash;2020</p>
+	</div>
+	<p class="db-intro">Latest stuff I wrote about dreams, running and personal development.</p>
+	{% set postslist = collections.dreambig %}
+	{% include "postslist.njk" %}
+	<p class="db-footer">These posts were first published on <a href="https://rasmus-nordling.netlify.app/">Dream BIG</a> and now live here.</p>
+</section>
+
 <style>{% include "css/happy-kodar.css" %}</style>
 <section class="hk-post hk-archive">
 	<div class="hk-banner">

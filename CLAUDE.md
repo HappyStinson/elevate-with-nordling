@@ -29,6 +29,7 @@ Every new feature or user-visible change updates the public changelog in the sam
 
 - `content/` is the Eleventy input folder. `_includes/`, `_data/` and `_config/` sit one level up (see `config.dir` in `eleventy.config.js`).
 - `content/blog/elevate-with-nordling/` holds the current blog. Collection: `elevate`.
+- `content/blog/dream-big/` holds posts imported from the old personal blog Dream BIG (2016 to 2020, a Jekyll site at rasmus-nordling.netlify.app). Collection: `dreambig`.
 - `content/blog/happy-kodar/` holds posts imported from the old dev blog happy kodar (2012 to 2016). Collection: `happy`.
 - Posts get the `posts` tag and the `layouts/post.njk` layout from `content/blog/blog.11tydata.js`. Permalinks are `/blog/<file-slug>/` for both folders.
 - A post is either `my-post.md` or `my-post/index.md` with its images next to it. Images are optimized by `eleventy-img` (avif, webp, original).
@@ -45,6 +46,7 @@ Every new feature or user-visible change updates the public changelog in the sam
 ## Style conventions
 
 - **Happy kodar posts** have their own look. `content/blog/happy-kodar/happy-kodar.11tydata.js` sets `happyKodar: true` and the `layouts/happy.njk` layout. `layouts/post.njk`, `postslist.njk` and `blog.njk` check that flag and add `css/happy-kodar.css` plus the banner, badge and footer from `_includes/happy-kodar/`. New happy kodar posts just go in that folder. Keep the style scoped to `.hk-*` classes so the rest of the site is untouched, and keep its colors light in dark mode on purpose.
+- **Dream BIG posts** have their own look too. `content/blog/dream-big/dream-big.11tydata.js` sets `dreamBig: true`. `layouts/post.njk`, `postslist.njk` and `blog.njk` check that flag and add `css/dream-big.css` plus the header and badge from `_includes/dream-big/`. Keep the style scoped to `.db-*` classes, and keep it light in dark mode like happy kodar.
 - **Embeds:** iframes are 16:9 by default (`css/index.css`). Spotify is the exception: it uses the compact 152px player, set both in `eleventy.config.js` (`height: "152"`) and in `css/index.css`. A 16:9 box makes Spotify show the compact player with an empty gap below it. The itch.io widget is also an exception: `.itch-embed iframe` keeps its fixed 167px height and fills the content width.
 - **Third-party assets:** don't copy themes, images, icons or other assets from other sites or templates (including the old Blogger theme). Recreate the feel with our own CSS and SVGs.
 - Formatting follows `.editorconfig`: tabs, LF, final newline, UTF-8.

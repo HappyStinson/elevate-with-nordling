@@ -2,9 +2,10 @@
 
 <ol reversed class="postlist" style="--postlist-index: {{ (postslistCounter or postslist.length) + 1 }}">
 {%- for post in postslist | reverse %}
-	<li class="postlist-item{% if post.url == url %} postlist-item-active{% endif %}{% if post.data.happyKodar %} postlist-item-happy{% endif %}">
+	<li class="postlist-item{% if post.url == url %} postlist-item-active{% endif %}{% if post.data.happyKodar %} postlist-item-happy{% endif %}{% if post.data.dreamBig %} postlist-item-dream-big{% endif %}">
 		<a href="{{ post.url }}" class="postlist-link">{% if post.data.title %}{{ post.data.title }}{% else %}<code>{{ post.url }}</code>{% endif %}</a>
 		{%- if post.data.happyKodar %}{% include "happy-kodar/badge.njk" %}{% endif %}
+		{%- if post.data.dreamBig %}{% include "dream-big/badge.njk" %}{% endif %}
 		<time class="postlist-date" datetime="{{ post.date | htmlDateString }}">{{ post.date | readableDate("LLLL yyyy") }}</time>
 	</li>
 {%- endfor %}

@@ -153,6 +153,10 @@ export default async function(eleventyConfig) {
 		return collectionApi.getFilteredByGlob("content/blog/elevate-with-nordling/{,**/}*.md");
 	});
 
+	eleventyConfig.addCollection("dreambig", (collectionApi) => {
+		return collectionApi.getFilteredByGlob("content/blog/dream-big/{,**/}*.md");
+	});
+
 	eleventyConfig.addCollection("happy", (collectionApi) => {
 		return collectionApi.getFilteredByGlob("content/blog/happy-kodar/{,**/}*.md");
 	});
