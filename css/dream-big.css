@@ -125,6 +125,12 @@ h2.db-site-title {
 	margin: 1.5em 0;
 }
 
+/* Abbreviations with an explanation on hover */
+.db-post abbr[title] {
+	text-decoration: underline dotted var(--db-grey);
+	cursor: help;
+}
+
 /* Tables with light borders and a grey header row */
 .db-post table {
 	width: 100%;

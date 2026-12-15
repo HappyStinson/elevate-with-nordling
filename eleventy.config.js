@@ -3,6 +3,7 @@ import { feedPlugin } from "@11ty/eleventy-plugin-rss";
 import pluginSyntaxHighlight from "@11ty/eleventy-plugin-syntaxhighlight";
 import pluginNavigation from "@11ty/eleventy-navigation";
 import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
+import markdownItAbbr from "markdown-it-abbr";
 
 import pluginFilters from "./_config/filters.js";
 import metadata from "./_data/metadata.js";
@@ -59,6 +60,10 @@ export default async function(eleventyConfig) {
 		// supported selectors: https://www.npmjs.com/package/posthtml-match-helper
 		bundleHtmlContentFromSelector: "script",
 	});
+
+	// Abbreviations: a line like `*[TSM]: Team Stockholm Marathon` anywhere in a post
+	// wraps every "TSM" in that post in <abbr title="Team Stockholm Marathon">.
+	eleventyConfig.amendLibrary("md", (mdLib) => mdLib.use(markdownItAbbr));
 
 	// Official plugins
 	eleventyConfig.addPlugin(pluginSyntaxHighlight, {
