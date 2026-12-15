@@ -41,6 +41,7 @@ Every new feature or user-visible change updates the public changelog in the sam
 - Front matter: `title`, `description`, `date` (`YYYY-MM-DD`) and `tags`. Every post needs a real `description` (one or two sentences; it becomes the page's meta description, which search engines and link previews show). Never leave a placeholder like `change me`.
 - Use `draft: true` to keep a post out of production builds. It still shows locally with "(draft)" added to the title.
 - Embeds are handled by plugins: paste a bare YouTube, Spotify or Instagram URL on its own line.
+- Abbreviations: add a line like `*[TSM]: Team Stockholm Marathon` (usually at the end of the post). Every TSM in that post then gets the explanation as a tooltip (`markdown-it-abbr`), and the line itself isn't shown.
 - itch.io games use the `itch` shortcode: `{% itch "<game id>", "<game name>" %}`. It adds the iframe's `title` for screen readers. Don't paste raw itch.io iframes.
 
 ## Style conventions
