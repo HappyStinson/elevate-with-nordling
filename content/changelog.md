@@ -21,6 +21,8 @@ Inspired by [Robb Knight](https://rknight.me/log/).
 - Fixed embedded Instagram posts so they show at their full height with their frame, instead of squeezed into a 16:9 box
   - Centered them and added the post's caption
 - Sorted the movies and series in [2020 Year End Review](/blog/2020-year-end-review/) alphabetically and removed the IMDb links
+- Added real captions under photos in all posts, so the text that belongs to a photo sits right under it and screen readers know they go together
+  - Rewrote the descriptions of photos for screen readers so they describe what the photo shows instead of repeating the caption
 
 ### 2026-12-13
 

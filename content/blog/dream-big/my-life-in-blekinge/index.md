@@ -49,17 +49,14 @@ Chili, Ms Big, Jesus Fistus and Lill-Rauken from Kååtha Kamrater.
 
 When we weren't in Blekinge we would take trips to other Swedish cities such as Kalmar (SPIIK Bandy), Halmstad (Hjärtslaget) and Visby (Absolut Gotland). I was also in Denmark's capital Copenhagen a couple of times to visit the the Carlsberg museum (Øhlreise).
 
-![Rasmus in May 2011](./rasmus-may-2011.jpg)
-Rasmus at Absolut Gotland in May 2011.
+![Rasmus with a red mohawk and blue sunglasses, wearing a camo vest with an I Rock badge](./rasmus-may-2011.jpg "Rasmus at Absolut Gotland in May 2011.")
 
 After Minerva I moved to Annebo with Christopher and Mikael Sundström, both classmates of mine. When they both got employed in Stockholm, I moved in with my best friend Robin instead.
 After a while he moved out and I lived by myself until March 2016 when I moved back to Stockholm.
 
-![Rasmus with Christopher and Robin in 2011](./rasmus-christopher-robin-2011-01-16b.jpg)
-Rasmus with Christopher and Robin in January 2011.
+![Three young men smiling at a table, two of them with green and red dyed hair](./rasmus-christopher-robin-2011-01-16b.jpg "Rasmus with Christopher and Robin in January 2011.")
 
-![Rasmus with Christopher and Robin in 2011](./rasmus-rotundan.jpg)
-Rasmus at Rotundan holding the pin "I'm So HAPPY I Could Shit", probably a Sexistenz reunion.
+![Rasmus in a blazer holding up a pink badge in a round room with big windows](./rasmus-rotundan.jpg "Rasmus at Rotundan holding the pin 'I'm So HAPPY I Could Shit', probably a Sexistenz reunion.")
 
 During all this time I was a full-time student until 2012 when the expected graduation would have been. This was the whole reason I moved to Blekinge in the first place. I still had a couple of courses and exams to pass before I could get my degree. I swapped one of the courses for an online based course in web development taught by Mikael Roos (also at BTH). The assignments we did are probably available on some FTP somewhere.  
 I also worked part-time at Student IT Helpdesk at BTH between 2011 and 2013 until I got my job at Wise IT.
@@ -77,31 +74,27 @@ I got my degree in 2015 and then started looking for other opportunities in Stoc
 
 In the summer of 2010 I was back home visiting my family in Stockholm and met a funny photographer/musician named Mathias Andersson. We shared a couple of drinks and he was kind enough to take pictures of me.
 You can see more of his photos on [his Facebook page](https://www.facebook.com/MathiasAPhotography/).
+
 ![Rasmus in 2010](./rasmus-2010.jpg)
 
 In October 2010 I turned 20 and took my first of many trips to the liquor store, Systembolaget.
 
-![Rasmus in September 2011](./rasmus-sept-2011.jpg)
-Rasmus at a party in September 2011 🎸.
+![Rasmus playing an acoustic guitar on a sofa](./rasmus-sept-2011.jpg "Rasmus at a party in September 2011 🎸.")
 
 In 2012 I travelled to USA 🇺🇸 with my friend Emil A to visit New York, Washington, D.C., and the [Orion Music + More](https://en.wikipedia.org/wiki/Orion_Music_%2B_More) festival in Atlantic City. We also went in to a casino, flew helicopter, went on a speed boat, drank beers and ate at [White Castle](https://en.wikipedia.org/wiki/White_Castle_(restaurant)). Just normal stuff young guys do I suppose 😉🍺.
 
-[![Rasmus in March 2013](./rasmus-march-2013.jpg)](https://www.instagram.com/p/XN0mDwp_ZM/?igshid=4v34yg6fdmw7)
-Back in 2013 I had long hair that I don't even remember having 😂.
+[![Rasmus with long hair in an Uncle Sam I Want You T-shirt](./rasmus-march-2013.jpg "Back in 2013 I had long hair that I don't even remember having 😂.")](https://www.instagram.com/p/XN0mDwp_ZM/?igshid=4v34yg6fdmw7)
 
 I ran in to Emil S at BTH and later Rotundan, a guy I recognized from a previous school in Stockholm. We quickly became friends and shared many beers and laughs together during the years we both stayed in Karlskrona.
 
 I did manage to work on some games as well. Feel free to visit [my itch.io site](https://rasmusnordling.itch.io/) where you can see and download my games. I plan to upload more of my old stuff at some point.
 Downhill Willy, which I did together with "Micke" from Sexistenz, is probably the most popular one we did. See [my post about Downhill Willy](/blog/announcing-downhill-willy-game/).
 
-![Rasmus in Alanya 2014](./rasmus-alanya-2014.jpg)
-During the summer of 2014. Me and Robin went on an all-inclusive holiday to Alanya, Turkey! 🇹🇷
+![Rasmus sitting cross-legged on a boat in front of rocky cliffs](./rasmus-alanya-2014.jpg "During the summer of 2014. Me and Robin went on an all-inclusive holiday to Alanya, Turkey! 🇹🇷")
 
-![Rasmus in 2014](./rasmus-spex-2014.jpg)
-Rasmus in 2014.
+![Rasmus with a buzz cut and a pink feather boa](./rasmus-spex-2014.jpg "Rasmus in 2014.")
 
-![Rasmus Zingo Collection in 2016](./zingo-cans-2016.jpg)
-For some reason I collected Zingo cans 🤔🥤.
+![Dozens of Zingo cans stacked into a wall on the floor](./zingo-cans-2016.jpg "For some reason I collected Zingo cans 🤔🥤.")
 
 Regards to my personal development I tried becoming a vegetarian, a meditation practice, and skipping alcohol. I managed to stick with it for about 12 weeks before I broke the habit. I approached one habit at a time to increase my odds but maybe I wasn't motivated enough. I did come back to meditation later in the decade though...
 

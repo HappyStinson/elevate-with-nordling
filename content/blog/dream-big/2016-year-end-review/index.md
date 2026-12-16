@@ -19,8 +19,7 @@ One of my many inspirational people is Leo Babauta who among other things got me
 - **Fun in Eskilstuna:** Drove a Buggy with my sister and we got drenched in mud 😮. Afterwards the family went to Eskilstuna zoo.
 - **Cinema:** Went to see [*Inferno*](https://www.imdb.com/title/tt3062096/) and [*Fantastic Beasts and Where to Find Them*](https://www.imdb.com/title/tt3183660/).
 
-![Me and Sofie in a buggy](./buggy.jpg)
-Me and Sofie in a buggy
+![Rasmus and his sister in helmets and overalls, sitting in a muddy off-road buggy](./buggy.jpg "Me and Sofie in a buggy")
 
 ## Fun & Recreation
 
@@ -32,8 +31,7 @@ Me and Sofie in a buggy
 - **New diet:** In December me and my sister went to a lecture with the Swedish athlete Jonas Colting. He spoke about how to be in fitness and in health. So the last few weeks I have been eating low carb and ketogenic food.
 - **Ergonomically aware:** Purchased a height adjustable desk to reap the health benefits of working vertical at home.
 
-![Lidingöloppet](./lidingo-2016.jpg)
-Lidingöloppet
+![Rasmus with a race bib and a medal around his neck, making peace signs with both hands](./lidingo-2016.jpg "Lidingöloppet")
 
 ## Personal Development
 

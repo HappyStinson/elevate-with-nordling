@@ -124,6 +124,13 @@ h2.db-site-title {
 	display: block;
 	margin: 1.5em 0;
 }
+.db-post figure img {
+	margin: 0;
+}
+.db-post figcaption {
+	color: var(--db-grey);
+	opacity: 1;
+}
 
 /* Abbreviations with an explanation on hover */
 .db-post abbr[title] {

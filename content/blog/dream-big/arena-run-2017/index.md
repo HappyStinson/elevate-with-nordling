@@ -37,17 +37,11 @@ I will keep this positive feeling of accomplishment and bring it to _Stockholm T
 
 Oh and BTW I didn't got picked for the ASICS FrontRunner team but at the same time I got a nice hat from TSM for attending every training session in January so I'm still happy that I at least applied. You win some and you lose some. 🙂
 
-![siblings-with-medals](./siblings-with-medals.jpg)
+![Rasmus and his sister holding up their Arena Run medals and race bibs](./siblings-with-medals.jpg "This year's first medal and the biggest one to date.")
 
-This year's first medal and the biggest one to date.
+![The race course laid out on the floor of an indoor stadium, seen from the stands](./arena-run.jpg "Friends Arena in Stockholm.")
 
-![arena](./arena-run.jpg)
-
-Friends Arena in Stockholm.
-
-![Gift from TSM](./gift-from-tsm.jpg)
-
-Gift from TSM 👌
+![A turquoise ASICS Stockholm Marathon beanie on a letter from TSM Running](./gift-from-tsm.jpg "Gift from TSM 👌")
 
 Take care! 🙂
 
