@@ -43,6 +43,7 @@ Every new feature or user-visible change updates the public changelog in the sam
 - Embeds are handled by plugins: paste a bare YouTube, Spotify or Instagram URL on its own line.
 - Abbreviations: add a line like `*[TSM]: Team Stockholm Marathon` (usually at the end of the post). Every TSM in that post then gets the explanation as a tooltip (`markdown-it-abbr`), and the line itself isn't shown.
 - itch.io games use the `itch` shortcode: `{% itch "<game id>", "<game name>" %}`. It adds the iframe's `title` for screen readers. Don't paste raw itch.io iframes.
+- Images: write `![What the photo shows](./photo.jpg "Caption")` on a line of its own, with a blank line before and after. `markdown-it-image-figures` turns it into `<figure>` with the title as `<figcaption>`. The alt text describes the image for screen readers and the caption adds context for everyone, so don't repeat one in the other. Leave the title out when there's no caption. Never put the caption as plain text on the line under the image (it ends up in the same paragraph, not as a caption) and don't hand-write `<figure>` HTML. Images on consecutive lines (one paragraph) stay plain images without a figure.
 
 ## Style conventions
 

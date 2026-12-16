@@ -40,8 +40,7 @@ I collaborated with producer [9/10](https://open.spotify.com/artist/01rj0l4H7V9L
 
 > Although I admit, at times I woke up just in time to join the lecture.
 
-![Whiteboard with chords from Ensemble II](./ensemble-tri2.jpg)
-For Ensemble in trimester 2 me and Sarah rearranged popular songs into disco style.
+![Whiteboard with chords and song structure for Supermassive Black Hole, under the heading Ensemble II 1970s Disco](./ensemble-tri2.jpg "For Ensemble in trimester 2 me and Sarah rearranged popular songs into disco style.")
 
 ![Screenshot of iOS music apps](./music-apps.png)
 
@@ -80,8 +79,7 @@ Outside of regular assessments, RedStone took on several collaboration projects 
 Although I managed to pull through, there were some doubts in the beginning of tri 3 whether I should keep going, drop some subjects or just defer for some time. I then had a remote session with Sydney counsellor Rochelle and the rest is (music) history...
 I've mostly struggled with Ear Training and Guitar Performance this year and underestimated the workload of assessments.
 
-![Screenshot of Musition software that has expired](./musition-procrastination.png)
-A reminder that I should keep on top of my music studies.
+![Musition screen saying the licence expired 12 days ago](./musition-procrastination.png "A reminder that I should keep on top of my music studies.")
 
 
 https://open.spotify.com/track/04UqowHBcNRsEB1KQVVzS2
@@ -134,7 +132,7 @@ I also meditated 4 hours with the app Oak.
 
 I have been mostly healthy and managed to stay safe from the virus. I did take a test once and spent time isolated to be on the safe side when I felt warm one morning.
 
-![Inspirational quote](./oak-quote.png)
+![Quote by Rumi: Yesterday I was clever so I wanted to change the world. Today I am wise so I am changing myself.](./oak-quote.png)
 
 The outcome with my **Financial Goals** is to have my money work for me and utilize the [8th Wonder of the World, compound interest](https://www.listenmoneymatters.com/compound-interest/).
 
@@ -147,11 +145,9 @@ I did take some action by doing a budget but I sort of got stuck in a Catch 22 w
 
 I wanted to move out of the share house in Fairfield and after doing some research, I applied to [Raymont Residential College](https://raymont.com.au/) in Auchenflower. Turned out to be a really good choice that has improved my life this year. It's an all inclusive college with a wonderful community. I think it beats living by your self and even with your parents. 😉
 
-![Rasmus bedroom in Fairfield](./bedroom-fairfield.jpg)
-This was my bedroom in Fairfield where I lived between October 2019 - February 2020.
+![A bedroom with a double bed, an electric guitar on the bed and an acoustic guitar against the wall](./bedroom-fairfield.jpg "This was my bedroom in Fairfield where I lived between October 2019 - February 2020.")
 
-![Rasmus bedroom door at Raymont College](./raymont-43.jpg)
-My door in Unit 4 at Raymont, themed *Decades*.
+![Door number 43 with a name sign reading Rasmus Nordling and a 1950s poster](./raymont-43.jpg "My door in Unit 4 at Raymont, themed Decades.")
 
 I also opened an Australian bank account at Bankwest to transfer SEK --> AUD with [TransferWise](https://transferwise.com/invite/u/rasmusn39) (invite that gives you a free international transfer of up to A$1000).
 
@@ -265,8 +261,7 @@ I have been to a couple of new **Meetups** this year:
 - Performed at Tiger Eye Open Mic with Lee
 - ~~So, What's Your Story? "From 1940 to 2020 - A Live Retrospective."~~ didn't happen, or did it?
 
-![Rasmus and Lee with acoustic guitar at South Bank](./ras-lee.jpg)
-Rasmus and Lee with acoustic guitar at South Bank.
+![Selfie of Rasmus and Lee holding an acoustic guitar by the river, with the Brisbane skyline behind them](./ras-lee.jpg "Rasmus and Lee with acoustic guitar at South Bank.")
 
 ## How am I different?
 
@@ -417,7 +412,7 @@ Here's another 80+ songs that became the *soundtrack of my life* in 2020.
 https://open.spotify.com/playlist/5ncrgupvC12lqegW5s2cGA
 
 
-![Meme](./siri-meme.jpg)
+![Meme of a grey-bearded man in a suit: I don't always ask Siri for favours, but when I do...](./siri-meme.jpg)
 
 ![iPhone screenshot of Ghost song Ritual playing](./siri-ritual.jpg)
 
