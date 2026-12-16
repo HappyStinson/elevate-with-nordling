@@ -1,17 +1,32 @@
 /* happy kodar: posts from the old dev blog (2012-2016).
    Echoes the old blog's sky, grass and dandelions without changing the rest of the site.
-   The colors stay light in dark mode on purpose: it is a window into the old blog. */
+   In dark mode it is the same meadow at night: a starry sky, a full moon,
+   moonlit dandelions, fireflies in the grass and lantern-orange links.
+   Colors are light-dark(day, night). */
 .hk-post {
-	--hk-sky-top: #a9d6f0;
-	--hk-sky-bottom: #d4ecf8;
-	--hk-grass: #97cc6a;
-	--hk-card: #cbe7b0;
-	--hk-ink: #2b2b22;
-	--hk-muted: #6b5a43;
-	--hk-date: #3d5f1f;
-	--hk-rust: #c0401a;
-	--hk-rust-dark: #8f2d10;
-	--hk-soil: #4f3427;
+	--hk-sky-top: light-dark(#4589c2, #0b1530);
+	/* By day the sky is a deeper blue behind the title and lightens toward the grass,
+	   so the white title keeps at least 3:1 and the tagline 4.5:1 (WCAG AA) */
+	--hk-sky-middle: light-dark(#5394c8, #1a2b4f);
+	--hk-sky-light: light-dark(#a9d6f0, #22375f);
+	--hk-sky-bottom: light-dark(#d4ecf8, #29406b);
+	--hk-grass-back: light-dark(#b5dc8e, #2c4d2a);
+	--hk-grass: light-dark(#97cc6a, #1f3a1f);
+	--hk-card: light-dark(#cbe7b0, #14261a);
+	--hk-ink: light-dark(#2b2b22, #e2ead6);
+	--hk-heading: light-dark(#333, #f4f7ec);
+	--hk-muted: light-dark(#6b5a43, #c2b08f);
+	--hk-date: light-dark(#345420, #b5da8a);
+	--hk-rust: light-dark(#a83510, #ffa15c);
+	--hk-rust-dark: light-dark(#8f2d10, #f3c08a);
+	--hk-soil: light-dark(#4f3427, #241710);
+	--hk-tagline: light-dark(#10263c, #a7bcdc);
+	--hk-title-shadow: light-dark(rgba(40, 90, 130, .45), rgba(255, 244, 200, .35));
+	--hk-star: light-dark(transparent, #fff);
+	--hk-moon: light-dark(transparent, #fbf4d6);
+	--hk-moon-glow: light-dark(transparent, rgba(251, 244, 214, .14));
+	--hk-firefly: light-dark(transparent, #fff3a0);
+	--hk-glow: light-dark(transparent, rgba(255, 252, 230, .55));
 	--hk-serif: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
 
 	--text-color: var(--hk-ink);
@@ -37,7 +52,53 @@ html {
 .hk-banner {
 	position: relative;
 	padding: 2rem var(--hk-gutter) 5rem;
-	background: linear-gradient(var(--hk-sky-top), var(--hk-sky-bottom));
+	/* Moon and stars, which are see-through by day */
+	background:
+		radial-gradient(circle at calc(100% - var(--hk-gutter) - 1rem) 2.75rem, var(--hk-moon) 1.4rem, var(--hk-moon-glow) 1.5rem 2.6rem, transparent 4rem),
+		radial-gradient(1.5px 1.5px at 8% 22%, var(--hk-star), transparent),
+		radial-gradient(1px 1px at 17% 64%, var(--hk-star), transparent),
+		radial-gradient(1.5px 1.5px at 29% 12%, var(--hk-star), transparent),
+		radial-gradient(1px 1px at 38% 48%, var(--hk-star), transparent),
+		radial-gradient(2px 2px at 47% 20%, var(--hk-star), transparent),
+		radial-gradient(1px 1px at 55% 70%, var(--hk-star), transparent),
+		radial-gradient(1.5px 1.5px at 63% 36%, var(--hk-star), transparent),
+		radial-gradient(1px 1px at 71% 9%, var(--hk-star), transparent),
+		radial-gradient(1px 1px at 79% 56%, var(--hk-star), transparent),
+		radial-gradient(1.5px 1.5px at 92% 66%, var(--hk-star), transparent),
+		radial-gradient(1px 1px at 96% 14%, var(--hk-star), transparent),
+		linear-gradient(var(--hk-sky-top), var(--hk-sky-middle) 4.8rem, var(--hk-sky-light) 8.5rem, var(--hk-sky-bottom));
+}
+/* Fireflies drifting over the grass at night */
+.hk-banner::after {
+	content: "";
+	position: absolute;
+	inset: auto 0 0;
+	height: 5rem;
+	z-index: 1;
+	pointer-events: none;
+	background:
+		radial-gradient(3px 3px at 12% 40%, var(--hk-firefly), transparent),
+		radial-gradient(2.5px 2.5px at 27% 70%, var(--hk-firefly), transparent),
+		radial-gradient(3px 3px at 44% 30%, var(--hk-firefly), transparent),
+		radial-gradient(2.5px 2.5px at 61% 62%, var(--hk-firefly), transparent),
+		radial-gradient(3px 3px at 83% 45%, var(--hk-firefly), transparent);
+	filter: drop-shadow(0 0 3px var(--hk-firefly));
+	animation: hk-fireflies 4s ease-in-out infinite alternate;
+}
+@keyframes hk-fireflies {
+	from {
+		opacity: .25;
+		transform: translateY(4px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(-4px);
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	.hk-banner::after {
+		animation: none;
+	}
 }
 .hk-banner p {
 	position: relative;
@@ -57,7 +118,7 @@ html {
 }
 .hk-banner .ha,
 .hk-banner .ha-placeholder {
-	color: #fff;
+	color: light-dark(#fff, #fbf4d6);
 	text-shadow: none;
 }
 h2.hk-banner-name {
@@ -65,17 +126,17 @@ h2.hk-banner-name {
 	z-index: 1;
 	margin: 0;
 	max-width: 70%;
-	color: #fff;
-	text-shadow: 1px 2px 3px rgba(40, 90, 130, .45);
+	color: light-dark(#fff, #fbf4d6);
+	text-shadow: 1px 2px 3px var(--hk-title-shadow);
 }
 .hk-banner-name a[href] {
-	color: #fff;
+	color: light-dark(#fff, #fbf4d6);
 	text-decoration: none;
-	text-shadow: 1px 2px 3px rgba(40, 90, 130, .45);
+	text-shadow: 1px 2px 3px var(--hk-title-shadow);
 }
 .hk-banner-tagline {
 	margin-top: .5rem !important;
-	color: #4f6f8a;
+	color: var(--hk-tagline);
 	line-height: 1.4;
 }
 .hk-dandelions {
@@ -85,6 +146,8 @@ h2.hk-banner-name {
 	width: 16rem;
 	height: auto;
 	max-width: 40%;
+	/* Moonlight on the seeds; nothing by day */
+	filter: drop-shadow(0 0 4px var(--hk-glow));
 }
 .hk-grass {
 	position: absolute;
@@ -92,6 +155,12 @@ h2.hk-banner-name {
 	bottom: -1px;
 	width: 100%;
 	height: 5rem;
+}
+.hk-grass path:first-child {
+	fill: var(--hk-grass-back);
+}
+.hk-grass path:last-child {
+	fill: var(--hk-grass);
 }
 
 /* Date above the card */
@@ -112,11 +181,19 @@ h2.hk-banner-name {
 .hk-card a[href] {
 	text-decoration: none;
 }
+/* Links in running text keep a thin underline, so they don't rely on color alone (WCAG 1.4.1) */
+.hk-card :is(p, li, td, blockquote) a[href]:not(.postlist-link),
+.hk-soil a[href] {
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: .2em;
+}
 .hk-card a[href]:hover {
 	text-decoration: underline;
+	text-decoration-thickness: 2px;
 }
 .hk-card h1 {
-	color: #333;
+	color: var(--hk-heading);
 	font-weight: normal;
 	line-height: 1.2;
 }
@@ -139,8 +216,8 @@ h2.hk-banner-name {
 	display: block;
 	margin: 1.5em auto;
 	padding: .5em;
-	background-color: #fff;
-	box-shadow: 1px 2px 6px rgba(0, 0, 0, .3);
+	background-color: light-dark(#fff, #e8e2d0);
+	box-shadow: 1px 2px 6px light-dark(rgba(0, 0, 0, .3), rgba(0, 0, 0, .6));
 }
 
 /* Dashed line, then who posted it and the labels, like the old blog */
@@ -159,7 +236,7 @@ h2.hk-banner-name {
 	margin: 0 !important;
 	padding: 1.25rem var(--hk-gutter);
 	background-color: var(--hk-soil);
-	color: #f3eadf;
+	color: light-dark(#f3eadf, #d9cbb8);
 	font-size: .9375em;
 }
 .hk-soil a[href],
