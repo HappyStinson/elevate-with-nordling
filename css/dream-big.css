@@ -1,14 +1,21 @@
 /* Dream BIG: posts from my personal blog (2016-2020).
    Echoes the old blog's clean look (a dark top rule, light thin headings,
    blue links on white) without changing the rest of the site.
-   The colors stay light in dark mode on purpose, like the happy kodar posts. */
+   In dark mode it turns into the same page after dark: ink-black paper, soft
+   white type, a sky-blue top rule and links, and a faint glow on the title.
+   Colors are light-dark(day, night). */
 .db-post {
-	--db-ink: #111;
-	--db-heading: #424242;
-	--db-grey: #828282;
-	--db-rule: #e8e8e8;
-	--db-blue: #2a7ae2;
-	--db-blue-dark: #1756a9;
+	--db-paper: light-dark(#fff, #121418);
+	--db-ink: light-dark(#111, #e6e6e6);
+	--db-heading: light-dark(#424242, #d6d6d6);
+	--db-grey: light-dark(#828282, #9a9ca3);
+	--db-rule: light-dark(#e8e8e8, #2a2d34);
+	--db-blue: light-dark(#2a7ae2, #6aa9ff);
+	--db-blue-dark: light-dark(#1756a9, #a3c8ff);
+	--db-top-rule: light-dark(#424242, #6aa9ff);
+	--db-th: light-dark(#f0f0f0, #20232a);
+	--db-stripe: light-dark(#f9f9f9, #181b20);
+	--db-title-glow: light-dark(transparent, rgba(106, 169, 255, .3));
 	--db-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 
 	--text-color: var(--db-ink);
@@ -22,10 +29,10 @@
 	width: 100vw;
 	margin: 0 0 1.5rem calc(50% - 50vw);
 	padding: 0 var(--db-gutter) 1px;
-	background-color: #fff;
+	background-color: var(--db-paper);
 	color: var(--db-ink);
 	font-family: var(--db-sans);
-	border-top: 5px solid var(--db-heading);
+	border-top: 5px solid var(--db-top-rule);
 	overflow: hidden;
 }
 /* 100vw counts the scrollbar on some systems; don't let that make the page scroll sideways */
@@ -55,10 +62,12 @@ h2.db-site-title {
 	letter-spacing: -1px;
 	line-height: 1.6;
 }
+.db-site-title,
 .db-site-title a[href],
 .db-site-title a[href]:visited {
 	color: var(--db-heading);
 	text-decoration: none;
+	text-shadow: 0 0 .6em var(--db-title-glow);
 }
 .db-site-tagline {
 	color: var(--db-grey);
@@ -147,11 +156,11 @@ h2.db-site-title {
 	vertical-align: top;
 }
 .db-post th {
-	background-color: #f0f0f0;
+	background-color: var(--db-th);
 	font-weight: 600;
 }
 .db-post tbody tr:nth-child(even) {
-	background-color: #f9f9f9;
+	background-color: var(--db-stripe);
 }
 @media (max-width: 30em) {
 	.db-post table {

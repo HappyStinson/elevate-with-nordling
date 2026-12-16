@@ -21,6 +21,11 @@ Inspired by [Robb Knight](https://rknight.me/log/).
 - Fixed embedded Instagram posts so they show at their full height with their frame, instead of squeezed into a 16:9 box
   - Centered them and added the post's caption
 - Sorted the movies and series in [2020 Year End Review](/blog/2020-year-end-review/) alphabetically and removed the IMDb links
+- Added a theme toggle in the header, so you can pick light or dark mode or follow your device's setting
+  - The new theme grows out of the toggle in a circle when you switch
+- Added dark versions of the old blogs' looks
+  - [Happy kodar](/blog/#happy-kodar) turns into the same meadow at night, with stars, a full moon, moonlit dandelions and fireflies
+  - [Dream BIG](/blog/#dream-big) gets dark paper, soft white type and sky-blue links
 
 ### 2026-12-13
 
