@@ -13,7 +13,7 @@ I have decided to go public with my first 30 day challenge of the year. And as i
 
 For thirty straight days I won't be biting on my fingernails! I have tried this several times before but got to a point where the impatience got me in the end.
 
-This time it's *different*.<!--more-->
+This time it's *different*.
 
 How will I do it?
 

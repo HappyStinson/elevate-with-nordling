@@ -62,14 +62,15 @@ export default async function(eleventyConfig) {
 		bundleHtmlContentFromSelector: "script",
 	});
 
-	// Abbreviations: a line like `*[TSM]: Team Stockholm Marathon` anywhere in a post
-	// wraps every "TSM" in that post in <abbr title="Team Stockholm Marathon">.
-	eleventyConfig.amendLibrary("md", (mdLib) => mdLib.use(markdownItAbbr));
-
-	// Figures: an image on its own line becomes <figure>, and its Markdown title becomes
-	// the <figcaption>: ![What the photo shows](./photo.jpg "Caption under the photo").
-	// The image transform below still optimizes the <img> inside the figure.
-	eleventyConfig.amendLibrary("md", (mdLib) => mdLib.use(markdownItImageFigures, { figcaption: "title" }));
+	// Markdown plugins
+	// - Abbreviations: a line like `*[TSM]: Team Stockholm Marathon` anywhere in a post
+	//   wraps every "TSM" in that post in <abbr title="Team Stockholm Marathon">.
+	// - Figures: an image on its own line becomes <figure>, and its Markdown title becomes
+	//   the <figcaption>: ![What the photo shows](./photo.jpg "Caption under the photo").
+	//   The image transform below still optimizes the <img> inside the figure.
+	eleventyConfig.amendLibrary("md", (mdLib) => mdLib
+		.use(markdownItAbbr)
+		.use(markdownItImageFigures, { figcaption: "title" }));
 
 	// Official plugins
 	eleventyConfig.addPlugin(pluginSyntaxHighlight, {

@@ -8,7 +8,7 @@ tags:
 ---
 
 Hello from a warm Brisbane! We are about to enter another year but also a new decade. I would like to take this opportunity and review my past ten years and share some of it in this post. This decade has been very fun and varied, yet demanding at the same time.  
-In this first part I will take you through the first half of 2010s where I spent most my time in Blekinge.<!--more-->
+In this first part I will take you through the first half of 2010s where I spent most my time in Blekinge.
 
 If you don't know me that well or want to know what my latest adventure is, you can check out the page [about Dream BIG and Rasmus](https://rasmus-nordling.netlify.app/about/).
 
@@ -23,10 +23,10 @@ Back in early 2010 I lived in Ronneby, Blekinge and studied Game Programming at 
 This was my first time living by myself and away from the family. I didn't bring a computer, which my neighbor Christopher thought was funny since we were going to study programming. He lent me one of his desktop computers and taught me the basics in Linux.
 
 {% gallery %}
-![Rasmus apartment in Ronneby 2010](./ronneby-desk.jpg)
-![Rasmus apartment in Ronneby 2010](./ronneby-bed.jpg)
-![Rasmus apartment in Ronneby 2010](./ronneby-kitchen.jpg)
-![Rasmus apartment in Ronneby 2010](./ronneby-bathroom.jpg)
+![A desk with a stereo, a lamp and an office chair in a small student room](./ronneby-desk.jpg)
+![A narrow bed with a patterned cover and an amplifier beside it](./ronneby-bed.jpg)
+![A small kitchenette with a sink, two hotplates and a fridge](./ronneby-kitchen.jpg)
+![A small bathroom with a shower curtain, a sink and a toilet](./ronneby-bathroom.jpg)
 {% endgallery %}
 
 Since the Ronneby Campus was closing, me, my friends, and girlfriend at the time moved to the Minerva apartments in Karlskrona.
@@ -35,17 +35,15 @@ We voted on a new outfit and kept the best traditions, along with making new one
 The most important mission of the year (my opinion) is the Introduction Week for new students. I believe all of us planning the introduction in 2010 were ’80s and ’90s kids so our anthems became [Narcotic](https://www.youtube.com/watch?v=PJ7E40Ec5ec) and [Electric](https://www.youtube.com/watch?v=Jl_5NHTvDAI), which we listened to on repeat the whole week while doing all sorts of fun and crazy stuff.
 
 {% gallery %}
-![Rasmus with Sexistenz in 2010](./sexistenz-2010.jpg)
-![Rasmus with Sexistenz in 2010](./sexistenz-2-2010.jpg)
+![Students in green vests and patched overalls, some with blue mohawks, lined up by a wall at night](./sexistenz-2010.jpg)
+![Rasmus with a blue mohawk and a soaked green Sexistenz vest, laughing by the water](./sexistenz-2-2010.jpg)
 {% endgallery %}
 
 After handing down the responsibilities to the next generation of Sexistenz, I was able to join other groups and got approached by the "quasi" (in lack of a better word) [Kååtha Kamrater](https://kaatha-kamrater.se/). I really enjoyed their company and got inducted along with "Molle", "Smulan" and "Lill-Rauken", all from Sexistenz, to get my own camo vest. We have many good memories together. Some nights were even to good to be remembered.
 
-{% gallery %}
-![Rasmus in 2011](./rasmus-kk-2011.jpg)
-![Chili, Ms Big, Jesus Fistus and Lill-Rauken from Kååtha Kamrater](./kk.jpg)
-{% endgallery %}
-Chili, Ms Big, Jesus Fistus and Lill-Rauken from Kååtha Kamrater.
+![Rasmus with green hair and a camo vest with a Kååtha Kamrater patch, mouth wide open](./rasmus-kk-2011.jpg)
+
+![Four friends in winter jackets and camo vests posing with rock hands in a bar](./kk.jpg "Chili, Ms Big, Jesus Fistus and Lill-Rauken from Kååtha Kamrater.")
 
 When we weren't in Blekinge we would take trips to other Swedish cities such as Kalmar (SPIIK Bandy), Halmstad (Hjärtslaget) and Visby (Absolut Gotland). I was also in Denmark's capital Copenhagen a couple of times to visit the the Carlsberg museum (Øhlreise).
 
