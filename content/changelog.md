@@ -17,6 +17,7 @@ Inspired by [Robb Knight](https://rknight.me/log/).
   - Left out the five happy kodar translations, which are already in the archive
 - Added explanations to abbreviations, shown when you hover them, like TSM in [2016 Year End Review](/blog/2016-year-end-review/)
 - Fixed embedded Instagram posts so they show at their full height with their frame, instead of squeezed into a 16:9 box
+  - Centered them and added the post's caption
 
 ### 2026-12-13
 
