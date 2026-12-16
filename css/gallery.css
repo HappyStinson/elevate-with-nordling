@@ -1,4 +1,4 @@
-/* Image gallery: {% gallery %} … {% endgallery %} around a run of images.
+/* Image gallery: the "gallery" paired shortcode (see eleventy.config.js) around a run of images.
    Shows them as a grid of thumbnails; a click opens the photo large (see gallery.js). */
 .gallery {
 	display: grid;
