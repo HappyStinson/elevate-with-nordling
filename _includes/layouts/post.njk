@@ -4,6 +4,10 @@ layout: layouts/base.njk
 <style>{% include "css/post.css" %}</style>
 <style>{% include "node_modules/prismjs/themes/prism-okaidia.css" %}</style>
 <style>{% include "css/prism-diff.css" %}</style>
+{%- if "class=\"gallery\"" in content %}
+<style>{% include "css/gallery.css" %}</style>
+<script>{% include "gallery/gallery.js" %}</script>
+{%- endif %}
 {%- if happyKodar %}
 <style>{% include "css/happy-kodar.css" %}</style>
 {%- endif %}

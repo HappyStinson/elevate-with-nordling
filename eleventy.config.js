@@ -165,6 +165,12 @@ export default async function(eleventyConfig) {
 		return `<div class="itch-embed"><iframe src="https://itch.io/embed/${encodeURIComponent(id)}" title="${escape(title)} on itch.io" width="552" height="167" loading="lazy"></iframe></div>`;
 	});
 
+	// Image gallery: wrap a run of Markdown images in {% gallery %} … {% endgallery %}.
+	// The blank lines let Markdown still turn the images inside into <img>. See css/gallery.css.
+	eleventyConfig.addPairedShortcode("gallery", (content) => {
+		return `<div class="gallery">\n\n${content.trim()}\n\n</div>`;
+	});
+
 	eleventyConfig.addShortcode("currentBuildDate", () => {
 		return (new Date()).toISOString();
 	});
