@@ -97,6 +97,12 @@ iframe:not(.instagram-media) {
 iframe.instagram-media {
   max-width: 100%;
 }
+/* Center Instagram posts in the content column. Instagram's script sets its own
+   inline margins on the iframe, so this needs !important. */
+.instagram-media {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
 /* Spotify picks its player layout from the iframe's height. Squeezed to 16:9 it
    switches to the compact player but keeps the box tall, leaving an empty gap.
    Use the compact player's own height instead (set in eleventy.config.js too). */

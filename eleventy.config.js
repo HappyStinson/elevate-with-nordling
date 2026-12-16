@@ -125,6 +125,14 @@ export default async function(eleventyConfig) {
 	});
 
 	eleventyConfig.addPlugin(embedInstagram);
+	// Show each Instagram post's caption in the embed. Added as a plugin right after the
+	// Instagram plugin so this transform runs after it has written the blockquote.
+	eleventyConfig.addPlugin((config) => {
+		config.addTransform("instagramCaptions", (content, outputPath) => {
+			if (!outputPath || !outputPath.endsWith(".html")) return content;
+			return content.replaceAll('class="eleventy-plugin-embed-instagram instagram-media"', 'class="eleventy-plugin-embed-instagram instagram-media" data-instgrm-captioned');
+		});
+	});
 	eleventyConfig.addPlugin(embedSpotify, {
 		// Spotify's compact player, see css/index.css
 		height: "152",
