@@ -327,27 +327,40 @@ YouTube seems to be my biggest source for video content. I have listed some high
 
 These are the only movies and shows that I saw in 2020.
 
-- Batman Begins
-- Finding Joe
-- Peaceful Warrior ([IMDb](https://www.imdb.com/title/tt0438315/)) (also see Dan Millman's TED Talk below)
-- [A Year and a Half in the Life Of Metallica](https://youtu.be/42_ZT-xx9vQ) ([IMDb](https://www.imdb.com/title/tt0181173/)) 🤘
-- ABBA: Secrets of Their Greatest Hits
-- Hangover II
-- [Eurovision Song Contest: The Story of Fire Saga](https://youtu.be/PlBUH8zMZng) ([IMDb](https://www.imdb.com/title/tt8580274/))
-- The Help
-- Batman Returns (Catwoman fan edit from IFDb)
-- Back to the Future trilogy (back to back)
-- Ford v Ferrari
-- The Departed ([IMDb](https://www.imdb.com/title/tt0407887/)) 🎸🎹
-- Role Models
-- Project Power
-- NERVE ([IMDb](https://www.imdb.com/title/tt3531824/)) (I've got ENG Sub if anyone wants to have a movie night...) 😂 🇸🇪
+### Movies
 
-- Housos S01
-- Hannibal two episodes with G-Man
+- ABBA: Secrets of Their Greatest Hits
+- Back to the Future trilogy (back to back)
+- The Barkley Marathons: The Race That Eats Its Young
+- Batman Begins
+- Batman Returns (Catwoman fan edit from IFDb)
+- Begin Again
+- The Christmas Chronicles: Part Two
+- Christmas with the Kranks 🎅
+- The Departed
+- [Eurovision Song Contest: The Story of Fire Saga](https://youtu.be/PlBUH8zMZng)
+- Finding Joe
+- Ford v Ferrari
+- Hangover II
+- The Help
+- NERVE
+- [Once](https://youtu.be/k8mtXwtapX4) 🎸🎹
+- Peaceful Warrior (also see Dan Millman's TED Talk below)
+- Project Power
+- Role Models
+- Snowed-Inn Christmas
+- [A Year and a Half in the Life Of Metallica](https://youtu.be/42_ZT-xx9vQ) 🤘
+- Yrrol - en kolossalt genomtänkt film (I've got ENG Sub if anyone wants to have a movie night...) 😂 🇸🇪
+
+### Series
+
 - The Boys (Pilot)
-- Nail Salon Paris, K-drama with Stasia from Raymont 🇷🇺🐼
 - [Eurovision - Australia Decides](https://youtu.be/1xrCocjmv7w)
+- Hannibal two episodes with G-Man
+- Housos S01
+- Nail Salon Paris, K-drama with Stasia from Raymont 🇷🇺🐼
+
+### YouTube highlights
 
 - Music Videos ❤️
   - [Sakuran Zensen - TAXIMAN](https://youtu.be/u0JSFkmWqsM)
