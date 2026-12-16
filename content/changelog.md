@@ -26,6 +26,8 @@ Inspired by [Robb Knight](https://rknight.me/log/).
 - Added dark versions of the old blogs' looks
   - [Happy kodar](/blog/#happy-kodar) turns into the same meadow at night, with stars, a full moon, moonlit dandelions and fireflies
   - [Dream BIG](/blog/#dream-big) gets dark paper, soft white type and sky-blue links
+- Fixed text and links in the Happy kodar and Dream BIG looks that were too faint to read comfortably
+  - Links in those posts are now underlined, so they don't rely on color alone
 
 ### 2026-12-13
 

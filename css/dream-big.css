@@ -8,9 +8,9 @@
 	--db-paper: light-dark(#fff, #121418);
 	--db-ink: light-dark(#111, #e6e6e6);
 	--db-heading: light-dark(#424242, #d6d6d6);
-	--db-grey: light-dark(#828282, #9a9ca3);
+	--db-grey: light-dark(#6e6e6e, #9a9ca3);
 	--db-rule: light-dark(#e8e8e8, #2a2d34);
-	--db-blue: light-dark(#2a7ae2, #6aa9ff);
+	--db-blue: light-dark(#1f6fd6, #6aa9ff);
 	--db-blue-dark: light-dark(#1756a9, #a3c8ff);
 	--db-top-rule: light-dark(#424242, #6aa9ff);
 	--db-th: light-dark(#f0f0f0, #20232a);
@@ -78,8 +78,15 @@ h2.db-site-title {
 .db-post a[href] {
 	text-decoration: none;
 }
+/* Links in running text keep a thin underline, so they don't rely on color alone (WCAG 1.4.1) */
+.db-post :is(p, li, td, blockquote) a[href]:not(.postlist-link) {
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: .2em;
+}
 .db-post a[href]:hover {
 	text-decoration: underline;
+	text-decoration-thickness: 2px;
 }
 .db-post h1 {
 	margin-bottom: .25rem;

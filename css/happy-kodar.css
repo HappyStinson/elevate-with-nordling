@@ -12,11 +12,11 @@
 	--hk-ink: light-dark(#2b2b22, #e2ead6);
 	--hk-heading: light-dark(#333, #f4f7ec);
 	--hk-muted: light-dark(#6b5a43, #c2b08f);
-	--hk-date: light-dark(#3d5f1f, #b5da8a);
-	--hk-rust: light-dark(#c0401a, #ffa15c);
+	--hk-date: light-dark(#345420, #b5da8a);
+	--hk-rust: light-dark(#a83510, #ffa15c);
 	--hk-rust-dark: light-dark(#8f2d10, #f3c08a);
 	--hk-soil: light-dark(#4f3427, #241710);
-	--hk-tagline: light-dark(#4f6f8a, #a7bcdc);
+	--hk-tagline: light-dark(#3f5d77, #a7bcdc);
 	--hk-title-shadow: light-dark(rgba(40, 90, 130, .45), rgba(255, 244, 200, .35));
 	--hk-star: light-dark(transparent, #fff);
 	--hk-moon: light-dark(transparent, #fbf4d6);
@@ -177,8 +177,16 @@ h2.hk-banner-name {
 .hk-card a[href] {
 	text-decoration: none;
 }
+/* Links in running text keep a thin underline, so they don't rely on color alone (WCAG 1.4.1) */
+.hk-card :is(p, li, td, blockquote) a[href]:not(.postlist-link),
+.hk-soil a[href] {
+	text-decoration: underline;
+	text-decoration-thickness: 1px;
+	text-underline-offset: .2em;
+}
 .hk-card a[href]:hover {
 	text-decoration: underline;
+	text-decoration-thickness: 2px;
 }
 .hk-card h1 {
 	color: var(--hk-heading);
