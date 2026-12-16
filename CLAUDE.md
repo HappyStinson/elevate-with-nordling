@@ -46,6 +46,7 @@ Every new feature or user-visible change updates the public changelog in the sam
 - Images: write `![What the photo shows](./photo.jpg "Caption")` on a line of its own, with a blank line before and after. `markdown-it-image-figures` turns it into `<figure>` with the title as `<figcaption>`. The alt text describes the image for screen readers and the caption adds context for everyone, so don't repeat one in the other. Leave the title out when there's no caption. Never put the caption as plain text on the line under the image (it ends up in the same paragraph, not as a caption) and don't hand-write `<figure>` HTML. Images on consecutive lines (one paragraph) stay plain images without a figure.
 - Every image's alt text is unique on the whole site, also in a row of similar photos: describe what sets this one apart.
 - Emphasis: `*italic*` and `**bold**`, never underscores. It's the style most posts already use, and asterisks also work inside a word.
+- Swedish in English text: write å, ä and ö as they are (the site is UTF-8). Wrap Swedish words, phrases and titles of Swedish works in `<span lang="sv">…</span>` so screen readers pronounce them in Swedish, e.g. `<span lang="sv">*Håll Sverige Rent*</span>`. Markdown inside the span still works. Names of people, places, clubs and races don't need it.
 
 ## Style conventions
 
