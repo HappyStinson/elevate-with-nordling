@@ -20,7 +20,7 @@ Inspired by [Robb Knight](https://rknight.me/log/).
   - Centered them and added the post's caption
 - Sorted the movies and series in [2020 Year End Review](/blog/2020-year-end-review/) alphabetically and removed the IMDb links
 - Added real captions under photos in all posts, so the text that belongs to a photo sits right under it and screen readers know they go together
-  - Rewrote the descriptions of photos for screen readers so they describe what the photo shows instead of repeating the caption
+  - Rewrote the descriptions of photos for screen readers so every photo has its own description of what it shows, instead of repeating the caption or sharing one with other photos
 
 ### 2026-12-13
 

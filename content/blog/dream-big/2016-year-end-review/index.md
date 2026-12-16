@@ -8,7 +8,7 @@ tags:
 ---
 
 Once again we enter a new year and in this post I reflect on the changes that happened in my life 2016, both good and bad.
-One of my many inspirational people is Leo Babauta who among other things got me interested in meditation and Getting Things Done. As a good habit I will do my annual review and post it on this blog. If you're interested in doing the same thing I highly recommend you read this [post](https://zenhabits.net/yearend/) by Leo.<!--more-->
+One of my many inspirational people is Leo Babauta who among other things got me interested in meditation and Getting Things Done. As a good habit I will do my annual review and post it on this blog. If you're interested in doing the same thing I highly recommend you read this [post](https://zenhabits.net/yearend/) by Leo.
 
 ## Business/Career
 
@@ -27,7 +27,7 @@ One of my many inspirational people is Leo Babauta who among other things got me
 
 ## Health & Fitness
 
-- **Became a _runner_:** I have previously been running on and off but when I joined TSM Running back in June a spark if you will got lit and I realized how much good comes from running. Since then I have raced several times and the best day was when I ran Lidingöloppet 15 km.
+- **Became a *runner*:** I have previously been running on and off but when I joined TSM Running back in June a spark if you will got lit and I realized how much good comes from running. Since then I have raced several times and the best day was when I ran Lidingöloppet 15 km.
 - **New diet:** In December me and my sister went to a lecture with the Swedish athlete Jonas Colting. He spoke about how to be in fitness and in health. So the last few weeks I have been eating low carb and ketogenic food.
 - **Ergonomically aware:** Purchased a height adjustable desk to reap the health benefits of working vertical at home.
 
@@ -35,9 +35,9 @@ One of my many inspirational people is Leo Babauta who among other things got me
 
 ## Personal Development
 
-- **Awaken the procrastinator:** A great frustration has been not getting things done and on time. By realizing this is a psychological behavior and doing some therapy exercises found in the book _Dance on deadline_, I am on my way to break this behavior and getting the right things done ahead of the deadline.
+- **Awaken the procrastinator:** A great frustration has been not getting things done and on time. By realizing this is a psychological behavior and doing some therapy exercises found in the book *Dance on deadline*, I am on my way to break this behavior and getting the right things done ahead of the deadline.
 - **Less fixed mindset:** Among all the lectures I attended this year some gave me insights on finances, choosing your friends, realizing your potential and be successful in general.
-- **Realization:** Society is not Black nor White. By reading the book _Netocracy: The New Power Elite and Life After Capitalism_ I got more knowledge and understanding of the modern society and the politics and classes in it.
+- **Realization:** Society is not Black nor White. By reading the book *Netocracy: The New Power Elite and Life After Capitalism* I got more knowledge and understanding of the modern society and the politics and classes in it.
 - **New blog:** This blog is all about my goals tied to my values. In 2017 I will get the following goals done:
   - Produce a music album with cover or original music
   - Run ASICS Stockholm Marathon on June 3
@@ -55,7 +55,7 @@ One of my many inspirational people is Leo Babauta who among other things got me
 
 - **Meetups and events:** I found the great site for [meetups](https://www.meetup.com/) and have among others attended meetups for GTD, Arduino development, Code Nights, Lounge Hacks, Indie Game Dungeon. Here's my [post-mortem from Nordic Game Jam](/fun-recreation/2016/04/20/nordic-game-jam-2016-post-mortem.html).
 - **Red Hot Chili Peppers:** The only concert I went to this year and I went from "not liking them that much" to really appreciate their work. It was fun spending some time with my friends Wesku, Dennis, Robin and Steffen. More concerts to come in 2017.
-- **Lyric workshop:** Went to a 3 part workshop hosted by [Jonelle Vette](https://www.vettemusic.com/). I got into object writing and have some samples that might turn into great songs. I really focused on writing and playing guitar during these weeks. I should get that mood and productivity back. _FAWM_ is only a month away.
+- **Lyric workshop:** Went to a 3 part workshop hosted by [Jonelle Vette](https://www.vettemusic.com/). I got into object writing and have some samples that might turn into great songs. I really focused on writing and playing guitar during these weeks. I should get that mood and productivity back. *FAWM* is only a month away.
 - **Escape Room:** One of my favorite shows is Prison Break and for an hour I got to be Michael Scofield. Thanks to my boss at Emric who brought us to an escape room puzzle after work. They had several puzzles and I definitely will return in 2017 for more escaping menace.
 - **Trampoline:** Everybody likes bouncing on the trampoline and I spent 2 hours at [BOUNCE](https://www.youtube.com/watch?v=5x2b5-Esf5Q) in Stockholm. It's a different kind of workout and I will be back with more friends for some bouncing joy!
 - **Photoshoot:** Spent a day with Mathias as his model for some shots. [More photos by Mathias](https://www.facebook.com/MathiasAPhotography/).
@@ -69,7 +69,7 @@ One of my many inspirational people is Leo Babauta who among other things got me
 - **Burning Dinner:** Went to the Node in Stockholm for a Spanish tapas dinner with sangria.
 - **Giving money to those who deserve it:** I became a patron to [Angry Foreigner](https://www.patreon.com/EABT) for all his liberating videos. Other organizations that got my money and support was WWF, VISIR, A Non Smoking Generation and Skiftet (The Shift).
 - **Tobacco Endgame:** I have been somewhat active spreading information about Tobacco Endgame and the dangers with tobacco on Facebook, through email and a letter to the editor that got published in Metro. It's a good cause and I will continue to help the organizations and the Swedish government to reach the target of a non smoking Sweden by the year 2025. I became a member of VISIR and helping them realize their goals.
-- **Keep Sweden Clean:** I have been randomly picking litter as I took my walks around Stockholm. I encourage more people to care for the environment and to support _Håll Sverige Rent_.
+- **Keep Sweden Clean:** I have been randomly picking litter as I took my walks around Stockholm. I encourage more people to care for the environment and to support *Håll Sverige Rent*.
 - **TTIP:** Went to my first demonstration which was against TTIP and CETA.
 
 December was all about finishing on a high and to bring momentum to the new year.

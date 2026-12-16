@@ -10,13 +10,13 @@ Hi,
 
 I know it's been a long time. I haven't been at my best these last couple of months and had to prioritize the things that's more important.
 
-Anyway the aim with this blog is to challenge the world and myself, go outside of my comfort zone and achieve those big life goals that I have (and you hopefully have yours).<!--more-->
+Anyway the aim with this blog is to challenge the world and myself, go outside of my comfort zone and achieve those big life goals that I have (and you hopefully have yours).
 
 ## Week 20 May 15 - 18
 
 ### Travel
 
-I spent the weekend in Berlin on my very first Knowabunga with [tretton37](https://tretton37.com/). It was nice to get together and meet colleges from the other offices. Before we flew back to Sweden I took the U-Bahn to Alexanderplatz and went up the [_Fernsehturm_](https://en.wikipedia.org/wiki/Fernsehturm_Berlin) to get a 360 view of the city. 🙂
+I spent the weekend in Berlin on my very first Knowabunga with [tretton37](https://tretton37.com/). It was nice to get together and meet colleges from the other offices. Before we flew back to Sweden I took the U-Bahn to Alexanderplatz and went up the [*Fernsehturm*](https://en.wikipedia.org/wiki/Fernsehturm_Berlin) to get a 360 view of the city. 🙂
 
 ![The Fernsehturm TV tower rising between two office buildings at Alexanderplatz](./fernsehturm-1.jpg "Berlin Fernsehturm")
 

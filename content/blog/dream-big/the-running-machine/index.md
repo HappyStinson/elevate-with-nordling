@@ -11,7 +11,7 @@ tags:
 
 While reading the book [*Born to Run*](https://www.chrismcdougall.com/born-to-run/) I pictured myself as Caballo Blanco (the white horse). A true limitless inspiration, yet made of flesh and bone like everyone else.
 
-My big fitness goal/challenge this year is to complete my very first marathon. I expect it to (and of course it will) be the best day of my life so far.<!--more-->
+My big fitness goal/challenge this year is to complete my very first marathon. I expect it to (and of course it will) be the best day of my life so far.
 
 It's still over 100 days left of PPP (practice, preparation, protein).
 

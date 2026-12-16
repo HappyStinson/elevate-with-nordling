@@ -8,7 +8,7 @@ tags:
 ---
 
 Another year has come to an end and 2020 has been challenging for a lot of people all over the planet.
-In this post I reflect on my progress this year and am looking forward to reach new outcomes in the coming year.<!--more-->
+In this post I reflect on my progress this year and am looking forward to reach new outcomes in the coming year.
 
 I struggle to consistently do weekly and monthly reviews (especially during a hectic trimester) but at the end of every year I take some time to reflect on where I want to take my life next. It's an opportunity to share a slice of my life and hopefully it gives value to someone out there. 🙂
 
