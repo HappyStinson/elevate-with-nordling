@@ -9,7 +9,21 @@ I thought about using Semantic Versioning but since I'm the sole maintainer I'd 
 
 Inspired by [Robb Knight](https://rknight.me/log/).
 
-## 2026-12-13
+## 2026-12-16
+
+- Added the posts from my old personal blog Dream BIG (2016 to 2020) to the [blog archive](/blog/#dream-big)
+  - Gave them their own look, inspired by the old blog's clean header, thin headings and blue links
+  - Marked Dream BIG posts with a badge in post lists
+  - Left out the five happy kodar translations, which are already in the archive
+- Added explanations to abbreviations, shown when you hover them, like TSM in [2016 Year End Review](/blog/2016-year-end-review/)
+- Fixed embedded Instagram posts so they show at their full height with their frame, instead of squeezed into a 16:9 box
+  - Centered them and added the post's caption
+- Sorted the movies and series in [2020 Year End Review](/blog/2020-year-end-review/) alphabetically and removed the IMDb links
+- Marked Swedish words and titles in the English posts as Swedish, so screen readers pronounce them in Swedish
+- Added real captions under photos in all posts, so the text that belongs to a photo sits right under it and screen readers know they go together
+  - Rewrote the descriptions of photos for screen readers so every photo has its own description of what it shows, instead of repeating the caption or sharing one with other photos
+
+### 2026-12-13
 
 - Gave posts from [Happy kodar](/blog/#happy-kodar) their own look, inspired by the old blog's sky, grass and dandelions
   - Added a happy kodar banner and footer to those posts

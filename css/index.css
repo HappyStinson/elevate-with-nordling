@@ -84,12 +84,24 @@ img[src$=".svg"] {
   max-width: none;
 }
 video,
-iframe {
+iframe:not(.instagram-media) {
   width: 100%;
   height: auto;
 }
-iframe {
+iframe:not(.instagram-media) {
   aspect-ratio: 16/9;
+}
+/* Instagram's embed script replaces the post with an iframe and sets its full
+   height in the iframe's height attribute. Leave it alone, so the whole post
+   and its frame show instead of a squeezed 16:9 box. */
+iframe.instagram-media {
+  max-width: 100%;
+}
+/* Center Instagram posts in the content column. Instagram's script sets its own
+   inline margins on the iframe, so this needs !important. */
+.instagram-media {
+  margin-left: auto !important;
+  margin-right: auto !important;
 }
 /* Spotify picks its player layout from the iframe's height. Squeezed to 16:9 it
    switches to the compact player but keeps the box tall, leaving an empty gap.

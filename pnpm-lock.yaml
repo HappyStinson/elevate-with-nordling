@@ -29,6 +29,9 @@ importers:
       eleventy-plugin-youtube-embed:
         specifier: ^1.13.2
         version: 1.13.2
+      markdown-it-image-figures:
+        specifier: ^2.1.1
+        version: 2.1.1(markdown-it@14.3.3)
     devDependencies:
       '@11ty/eleventy':
         specifier: ^3.1.8
@@ -51,6 +54,9 @@ importers:
       luxon:
         specifier: ^3.7.2
         version: 3.7.2
+      markdown-it-abbr:
+        specifier: ^2.0.0
+        version: 2.0.0
       prismjs:
         specifier: ^1.30.0
         version: 1.30.0
@@ -601,6 +607,15 @@ packages:
   luxon@3.7.2:
     resolution: {integrity: sha512-vtEhXh/gNjI9Yg1u4jX/0YVPMvxzHuGgCm6tC5kZyb08yjGWGnqAjGJvcXbqQR2P3MyMEFnRbpcdFS6PBcLqew==}
     engines: {node: '>=12'}
+
+  markdown-it-abbr@2.0.0:
+    resolution: {integrity: sha512-of7C8pXSjXjDojW4neNP+jD7inUYH/DO0Ca+K/4FUEccg0oHAEX/nfscw0jfz66PJbYWOAT9U8mjO21X5p6aAw==}
+
+  markdown-it-image-figures@2.1.1:
+    resolution: {integrity: sha512-mwXSQ2nPeVUzCMIE3HlLvjRioopiqyJLNph0pyx38yf9mpqFDhNGnMpAXF9/A2Xv0oiF2cVyg9xwfF0HNAz05g==}
+    engines: {node: '>=12.0.0'}
+    peerDependencies:
+      markdown-it: '*'
 
   markdown-it@14.3.3:
     resolution: {integrity: sha512-L//tDAkjTjJCU6pBUSBTgs3Kg4InVaZuUZog/b6V12UKhcDQ7S78877ibbCanRExwPuYP1CZD7Gd2dxSy1GXRg==}
@@ -1361,6 +1376,12 @@ snapshots:
   lite-youtube-embed@0.3.5: {}
 
   luxon@3.7.2: {}
+
+  markdown-it-abbr@2.0.0: {}
+
+  markdown-it-image-figures@2.1.1(markdown-it@14.3.3):
+    dependencies:
+      markdown-it: 14.3.3
 
   markdown-it@14.3.3:
     dependencies:

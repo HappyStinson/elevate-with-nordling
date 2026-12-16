@@ -44,11 +44,7 @@ The theme for the jam was "Leak", leading many participants to incorporate leeks
 
 I discovered the coolness of Denmark and learned the importance of caution when version controlling Unity projects.
 
-<figure>
-
-  ![Flying Leek](./champions-leek.png)
-  <figcaption>Mr. Leek is happy to be flying in the game</figcaption>
-</figure>
+![A cartoon leek with a smiling face flying over a purple city skyline](./champions-leek.png "Mr. Leek is happy to be flying in the game")
 
 Now, I'm eager to play some of the [jam games](https://itch.io/jam/ngj16/entries) and continue coding.
 

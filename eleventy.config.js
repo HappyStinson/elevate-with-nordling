@@ -3,6 +3,8 @@ import { feedPlugin } from "@11ty/eleventy-plugin-rss";
 import pluginSyntaxHighlight from "@11ty/eleventy-plugin-syntaxhighlight";
 import pluginNavigation from "@11ty/eleventy-navigation";
 import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
+import markdownItAbbr from "markdown-it-abbr";
+import markdownItImageFigures from "markdown-it-image-figures";
 
 import pluginFilters from "./_config/filters.js";
 import metadata from "./_data/metadata.js";
@@ -59,6 +61,16 @@ export default async function(eleventyConfig) {
 		// supported selectors: https://www.npmjs.com/package/posthtml-match-helper
 		bundleHtmlContentFromSelector: "script",
 	});
+
+	// Markdown plugins
+	// - Abbreviations: a line like `*[TSM]: Team Stockholm Marathon` anywhere in a post
+	//   wraps every "TSM" in that post in <abbr title="Team Stockholm Marathon">.
+	// - Figures: an image on its own line becomes <figure>, and its Markdown title becomes
+	//   the <figcaption>: ![What the photo shows](./photo.jpg "Caption under the photo").
+	//   The image transform below still optimizes the <img> inside the figure.
+	eleventyConfig.amendLibrary("md", (mdLib) => mdLib
+		.use(markdownItAbbr)
+		.use(markdownItImageFigures, { figcaption: "title" }));
 
 	// Official plugins
 	eleventyConfig.addPlugin(pluginSyntaxHighlight, {
@@ -120,6 +132,14 @@ export default async function(eleventyConfig) {
 	});
 
 	eleventyConfig.addPlugin(embedInstagram);
+	// Show each Instagram post's caption in the embed. Added as a plugin right after the
+	// Instagram plugin so this transform runs after it has written the blockquote.
+	eleventyConfig.addPlugin((config) => {
+		config.addTransform("instagramCaptions", (content, outputPath) => {
+			if (!outputPath || !outputPath.endsWith(".html")) return content;
+			return content.replaceAll('class="eleventy-plugin-embed-instagram instagram-media"', 'class="eleventy-plugin-embed-instagram instagram-media" data-instgrm-captioned');
+		});
+	});
 	eleventyConfig.addPlugin(embedSpotify, {
 		// Spotify's compact player, see css/index.css
 		height: "152",
@@ -151,6 +171,10 @@ export default async function(eleventyConfig) {
 
 	eleventyConfig.addCollection("elevate", (collectionApi) => {
 		return collectionApi.getFilteredByGlob("content/blog/elevate-with-nordling/{,**/}*.md");
+	});
+
+	eleventyConfig.addCollection("dreambig", (collectionApi) => {
+		return collectionApi.getFilteredByGlob("content/blog/dream-big/{,**/}*.md");
 	});
 
 	eleventyConfig.addCollection("happy", (collectionApi) => {

@@ -29,6 +29,7 @@ Every new feature or user-visible change updates the public changelog in the sam
 
 - `content/` is the Eleventy input folder. `_includes/`, `_data/` and `_config/` sit one level up (see `config.dir` in `eleventy.config.js`).
 - `content/blog/elevate-with-nordling/` holds the current blog. Collection: `elevate`.
+- `content/blog/dream-big/` holds posts imported from the old personal blog Dream BIG (2016 to 2020, a Jekyll site at rasmus-nordling.netlify.app). Collection: `dreambig`.
 - `content/blog/happy-kodar/` holds posts imported from the old dev blog happy kodar (2012 to 2016). Collection: `happy`.
 - Posts get the `posts` tag and the `layouts/post.njk` layout from `content/blog/blog.11tydata.js`. Permalinks are `/blog/<file-slug>/` for both folders.
 - A post is either `my-post.md` or `my-post/index.md` with its images next to it. Images are optimized by `eleventy-img` (avif, webp, original).
@@ -40,11 +41,17 @@ Every new feature or user-visible change updates the public changelog in the sam
 - Front matter: `title`, `description`, `date` (`YYYY-MM-DD`) and `tags`. Every post needs a real `description` (one or two sentences; it becomes the page's meta description, which search engines and link previews show). Never leave a placeholder like `change me`.
 - Use `draft: true` to keep a post out of production builds. It still shows locally with "(draft)" added to the title.
 - Embeds are handled by plugins: paste a bare YouTube, Spotify or Instagram URL on its own line.
+- Abbreviations: add a line like `*[TSM]: Team Stockholm Marathon` (usually at the end of the post). Every TSM in that post then gets the explanation as a tooltip (`markdown-it-abbr`), and the line itself isn't shown.
 - itch.io games use the `itch` shortcode: `{% itch "<game id>", "<game name>" %}`. It adds the iframe's `title` for screen readers. Don't paste raw itch.io iframes.
+- Images: write `![What the photo shows](./photo.jpg "Caption")` on a line of its own, with a blank line before and after. `markdown-it-image-figures` turns it into `<figure>` with the title as `<figcaption>`. The alt text describes the image for screen readers and the caption adds context for everyone, so don't repeat one in the other. Leave the title out when there's no caption. Never put the caption as plain text on the line under the image (it ends up in the same paragraph, not as a caption) and don't hand-write `<figure>` HTML. Images on consecutive lines (one paragraph) stay plain images without a figure.
+- Every image's alt text is unique on the whole site, also in a row of similar photos: describe what sets this one apart.
+- Emphasis: `*italic*` and `**bold**`, never underscores. It's the style most posts already use, and asterisks also work inside a word.
+- Swedish in English text: write å, ä and ö as they are (the site is UTF-8). Wrap Swedish words, phrases and titles of Swedish works in `<span lang="sv">…</span>` so screen readers pronounce them in Swedish, e.g. `<span lang="sv">*Håll Sverige Rent*</span>`. Markdown inside the span still works. Names of people, places, clubs and races don't need it.
 
 ## Style conventions
 
 - **Happy kodar posts** have their own look. `content/blog/happy-kodar/happy-kodar.11tydata.js` sets `happyKodar: true` and the `layouts/happy.njk` layout. `layouts/post.njk`, `postslist.njk` and `blog.njk` check that flag and add `css/happy-kodar.css` plus the banner, badge and footer from `_includes/happy-kodar/`. New happy kodar posts just go in that folder. Keep the style scoped to `.hk-*` classes so the rest of the site is untouched, and keep its colors light in dark mode on purpose.
+- **Dream BIG posts** have their own look too. `content/blog/dream-big/dream-big.11tydata.js` sets `dreamBig: true`. `layouts/post.njk`, `postslist.njk` and `blog.njk` check that flag and add `css/dream-big.css` plus the header and badge from `_includes/dream-big/`. Keep the style scoped to `.db-*` classes, and keep it light in dark mode like happy kodar.
 - **Embeds:** iframes are 16:9 by default (`css/index.css`). Spotify is the exception: it uses the compact 152px player, set both in `eleventy.config.js` (`height: "152"`) and in `css/index.css`. A 16:9 box makes Spotify show the compact player with an empty gap below it. The itch.io widget is also an exception: `.itch-embed iframe` keeps its fixed 167px height and fills the content width.
 - **Third-party assets:** don't copy themes, images, icons or other assets from other sites or templates (including the old Blogger theme). Recreate the feel with our own CSS and SVGs.
 - Formatting follows `.editorconfig`: tabs, LF, final newline, UTF-8.
@@ -57,6 +64,7 @@ Every new feature or user-visible change updates the public changelog in the sam
 - No test framework on purpose: it is a small static site with one maintainer. The build is the check.
 - Before opening a PR, run `pnpm build` and make sure it passes without errors or new warnings.
 - Netlify builds a deploy preview for every PR. For visual changes, open the affected pages there (light and dark mode, and a narrow mobile width) before asking Ras to merge.
+- **Dead links:** when a PR adds or changes content, check the links in the Markdown files that PR touched (`git diff --name-only origin/main...HEAD -- 'content/**/*.md'`), not the whole site. Check external links with a quick request (follow redirects; a 404, 410 or a dead domain counts as dead, a 403 or 429 from a bot block doesn't) and internal links against `_site/` after `pnpm build`. Fix dead links, or point them to the Wayback Machine (`https://web.archive.org/web/<year>/<url>`) when the page is gone, and list what you changed in the PR description. Don't add a link checker to the build: checking every link on every build is slow and flaky.
 - If a mistake slips through more than once, prefer a small build-time check in Eleventy (e.g. a data schema in `_data/eleventyDataSchema.js`) over adding a test framework.
 
 ## Upstream
