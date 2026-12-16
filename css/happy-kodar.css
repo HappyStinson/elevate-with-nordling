@@ -4,7 +4,11 @@
    moonlit dandelions, fireflies in the grass and lantern-orange links.
    Colors are light-dark(day, night). */
 .hk-post {
-	--hk-sky-top: light-dark(#a9d6f0, #0b1530);
+	--hk-sky-top: light-dark(#4589c2, #0b1530);
+	/* By day the sky is a deeper blue behind the title and lightens toward the grass,
+	   so the white title keeps at least 3:1 and the tagline 4.5:1 (WCAG AA) */
+	--hk-sky-middle: light-dark(#5394c8, #1a2b4f);
+	--hk-sky-light: light-dark(#a9d6f0, #22375f);
 	--hk-sky-bottom: light-dark(#d4ecf8, #29406b);
 	--hk-grass-back: light-dark(#b5dc8e, #2c4d2a);
 	--hk-grass: light-dark(#97cc6a, #1f3a1f);
@@ -16,7 +20,7 @@
 	--hk-rust: light-dark(#a83510, #ffa15c);
 	--hk-rust-dark: light-dark(#8f2d10, #f3c08a);
 	--hk-soil: light-dark(#4f3427, #241710);
-	--hk-tagline: light-dark(#3f5d77, #a7bcdc);
+	--hk-tagline: light-dark(#10263c, #a7bcdc);
 	--hk-title-shadow: light-dark(rgba(40, 90, 130, .45), rgba(255, 244, 200, .35));
 	--hk-star: light-dark(transparent, #fff);
 	--hk-moon: light-dark(transparent, #fbf4d6);
@@ -62,7 +66,7 @@ html {
 		radial-gradient(1px 1px at 79% 56%, var(--hk-star), transparent),
 		radial-gradient(1.5px 1.5px at 92% 66%, var(--hk-star), transparent),
 		radial-gradient(1px 1px at 96% 14%, var(--hk-star), transparent),
-		linear-gradient(var(--hk-sky-top), var(--hk-sky-bottom));
+		linear-gradient(var(--hk-sky-top), var(--hk-sky-middle) 4.8rem, var(--hk-sky-light) 8.5rem, var(--hk-sky-bottom));
 }
 /* Fireflies drifting over the grass at night */
 .hk-banner::after {
