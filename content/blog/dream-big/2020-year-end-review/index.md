@@ -313,7 +313,7 @@ Started:
 
 Finished:
 
-- Johan Langer - Musikbranchen - Från dröm till verklighet 🇸🇪 (book on the Swedish music industry)
+- Johan Langer - <span lang="sv">Musikbranchen - Från dröm till verklighet</span> 🇸🇪 (book on the Swedish music industry)
 - Bill Crecelius - A Meditator's Handbook *How to Untie Knots*
 
 ## What I've been watching 📺
@@ -345,7 +345,7 @@ These are the only movies and shows that I saw in 2020.
 - Role Models
 - Snowed-Inn Christmas
 - [A Year and a Half in the Life Of Metallica](https://youtu.be/42_ZT-xx9vQ) 🤘
-- Yrrol - en kolossalt genomtänkt film (I've got ENG Sub if anyone wants to have a movie night...) 😂 🇸🇪
+- <span lang="sv">Yrrol - en kolossalt genomtänkt film</span> (I've got ENG Sub if anyone wants to have a movie night...) 😂 🇸🇪
 
 ### Series
 
@@ -391,14 +391,14 @@ These are the only movies and shows that I saw in 2020.
 - Videos on growing a YouTube channel and editing videos in Final Cut
 - Videos on living in Longyearbyen, Svalbard
 
-På svenska: 🇸🇪
+<span lang="sv">På svenska:</span> 🇸🇪
 
 - Falkenberg Forever (Pilot)
-- Får vi följa med? (Rewatch of the Pilot)
-- Alla mot Alla med Filip och Fredrik S03-04
-- Hitlåtens historia: Broder Daniel - Shoreline
+- <span lang="sv">Får vi följa med?</span> (Rewatch of the Pilot)
+- <span lang="sv">Alla mot Alla med Filip och Fredrik</span> S03-04
+- <span lang="sv">Hitlåtens historia</span>: Broder Daniel - Shoreline
 - Auditions from Swedish Idol
-- Sven-David Sandström: I Bachs fotspår
+- Sven-David Sandström: <span lang="sv">I Bachs fotspår</span>
 
 ## What I've been listening to 🎧
 
@@ -435,20 +435,20 @@ In English:
 - The Zane Lowe Interview Series: Lady Gaga
 - Various interviews with Tobias Forge (Ghost)
 
-På svenska: 🇸🇪
+<span lang="sv">På svenska:</span> 🇸🇪
 
 - Close the Gap
 - Deluxe (Finished in January 😔)
-- Lagom kondition
-- Paul & Marie Rein Låtskrivarpodden
-- Psykologipodden
-- Rikedomspodden
-- Sveriges Radio Musikdokumentär: David Bowie
-- SYNFÄLT FRAMÅT!
+- <span lang="sv">Lagom kondition</span>
+- Paul & Marie Rein <span lang="sv">Låtskrivarpodden</span>
+- <span lang="sv">Psykologipodden</span>
+- <span lang="sv">Rikedomspodden</span>
+- <span lang="sv">Sveriges Radio Musikdokumentär</span>: David Bowie
+- <span lang="sv">SYNFÄLT FRAMÅT!</span>
 
 ### Chainsaws! 🤘
 
-Tack Maako 🤠 for sharing this nugget, haha!
+<span lang="sv">Tack</span> Maako 🤠 for sharing this nugget, haha!
 
 <iframe title="Husqvarna 60 years of chainsaws on SoundCloud" width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/801389979&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
 

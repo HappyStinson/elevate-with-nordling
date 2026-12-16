@@ -71,7 +71,7 @@ One of my many inspirational people is Leo Babauta who among other things got me
 - **Burning Dinner:** Went to the Node in Stockholm for a Spanish tapas dinner with sangria.
 - **Giving money to those who deserve it:** I became a patron to [Angry Foreigner](https://www.patreon.com/EABT) for all his liberating videos. Other organizations that got my money and support was WWF, VISIR, A Non Smoking Generation and Skiftet (The Shift).
 - **Tobacco Endgame:** I have been somewhat active spreading information about Tobacco Endgame and the dangers with tobacco on Facebook, through email and a letter to the editor that got published in Metro. It's a good cause and I will continue to help the organizations and the Swedish government to reach the target of a non smoking Sweden by the year 2025. I became a member of VISIR and helping them realize their goals.
-- **Keep Sweden Clean:** I have been randomly picking litter as I took my walks around Stockholm. I encourage more people to care for the environment and to support *Håll Sverige Rent*.
+- **Keep Sweden Clean:** I have been randomly picking litter as I took my walks around Stockholm. I encourage more people to care for the environment and to support <span lang="sv">*Håll Sverige Rent*</span>.
 - **TTIP:** Went to my first demonstration which was against TTIP and CETA.
 
 December was all about finishing on a high and to bring momentum to the new year.

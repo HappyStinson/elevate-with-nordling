@@ -21,6 +21,7 @@ Inspired by [Robb Knight](https://rknight.me/log/).
 - Fixed embedded Instagram posts so they show at their full height with their frame, instead of squeezed into a 16:9 box
   - Centered them and added the post's caption
 - Sorted the movies and series in [2020 Year End Review](/blog/2020-year-end-review/) alphabetically and removed the IMDb links
+- Marked Swedish words and titles in the English posts as Swedish, so screen readers pronounce them in Swedish
 - Added real captions under photos in all posts, so the text that belongs to a photo sits right under it and screen readers know they go together
   - Rewrote the descriptions of photos for screen readers so every photo has its own description of what it shows, instead of repeating the caption or sharing one with other photos
 
