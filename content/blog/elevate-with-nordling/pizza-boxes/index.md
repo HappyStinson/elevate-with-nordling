@@ -2,6 +2,7 @@
 title: The Pizza Boxes
 description: "A dream from Stockholm: dinner with a friend, a taxi that keeps coming back with small pizza boxes, and a chase by bus through the snow."
 date: 2026-12-19
+aiNote: "I told an AI about this dream. It composed the story from what I told it, translated it from Swedish into English and helped make the illustration."
 tags:
   - Personal
   - Dream Journal
@@ -37,7 +38,7 @@ Andreas called after me not to follow it.
 
 Then, more or less out of nowhere, a bus turned up, and we got on and followed the car. Andreas sat behind me, a bit further back in the bus.
 
-On board, I tried to enter the license plate on my phone and look it up on Biluppgifter. But the phone wouldn't cooperate. The keyboard had suddenly switched to Belgian, and it took ages to get the right letters and numbers.
+On board, I tried to enter the license plate on my phone to look it up in the vehicle register. But the phone wouldn't cooperate. The keyboard had suddenly switched to Belgian, and it took ages to get the right letters and numbers.
 
 In the end I managed to find the car. As soon as I did, I had a strange vision of what was about to happen, playing like a video: the car would skid in the snow and get stuck. That would give us time to catch up.
 
@@ -68,7 +69,3 @@ I had done what I could.
 Then I woke up.
 
 ![A black delivery van has skidded into a stone wall beside an SL bus stop on a snowy night in Stockholm. Its rear doors are open, revealing a large plastic bag packed with small pizza boxes. Red taillights and an orange streetlamp illuminate the winter scene.](./pizza-boxes-van.png)
-
----
-
-*I told an AI about this dream, and it composed the story from what I told it and translated it from Swedish into English. The illustration was drawn the same way.*
