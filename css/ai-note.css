@@ -1,0 +1,33 @@
+/* Shared AI disclosure under a post (_includes/ai-note.njk) */
+.ai-note {
+	--ai-note-background: #f4f1fb;
+	--ai-note-accent: #6b4fbb;
+
+	margin: 3em 0 1em;
+	padding: .75em 1em;
+	border-left: 4px solid var(--ai-note-accent);
+	border-radius: 0 .375em .375em 0;
+	background-color: var(--ai-note-background);
+	font-size: .9em;
+}
+.ai-note p {
+	margin: 0;
+}
+.ai-note .ai-note-label {
+	display: flex;
+	align-items: center;
+	gap: .375em;
+	margin-bottom: .25em;
+	color: var(--ai-note-accent);
+	font-weight: 600;
+	font-size: .85em;
+	text-transform: uppercase;
+	letter-spacing: .05em;
+}
+
+@media (prefers-color-scheme: dark) {
+	.ai-note {
+		--ai-note-background: #1e2a3a;
+		--ai-note-accent: #b6a3f0;
+	}
+}
