@@ -14,7 +14,7 @@ tags:
 I was born here in October 1990.
 
 First we lived in Gustavsberg, then moved to Hammarbyhöjden.
-In 1999 we moved to Haninge, and in 2004 to Dalarö.
+In 1999 we moved to Haninge, and in 2004 to Dalarö. My parents still live there, and I stay with them now and then when I visit.
 
 I left Stockholm twice to study, from 2009 to 2016 and from 2019 to 2023.
 
