@@ -19,7 +19,7 @@
 
 	--text-color: var(--color-gray-90);
 	--text-color-link: light-dark(#082840, #1493fb);
-	--text-color-link-active: light-dark(#5f2b48, #6969f7);
+	--text-color-link-active: light-dark(#5f2b48, #8a8aff);
 	--text-color-link-visited: light-dark(#17050F, #a6a6f8);
 
 	--syntax-tab-size: 2;
