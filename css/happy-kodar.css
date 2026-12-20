@@ -32,7 +32,8 @@
 	--text-color: var(--hk-ink);
 	--text-color-link: var(--hk-rust);
 	--text-color-link-visited: var(--hk-rust-dark);
-	--text-color-link-active: var(--hk-soil);
+	/* Hover: dark soil by day, pale moonlight at night (soil would vanish on the dark card) */
+	--text-color-link-active: light-dark(#4f3427, #ffe2b0);
 
 	/* Stretch from edge to edge of the window, while the text keeps the site's reading width */
 	--hk-gutter: max(1.5rem, (100% - 40rem) / 2);
