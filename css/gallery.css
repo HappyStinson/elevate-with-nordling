@@ -49,6 +49,8 @@
 	background: rgba(0, 0, 0, .88);
 }
 .gallery-dialog figure {
+	/* Horizontal swipes flip photos (gallery.js); vertical scrolling and pinch zoom still work */
+	touch-action: pan-y pinch-zoom;
 	display: flex;
 	flex-direction: column;
 	align-items: center;
