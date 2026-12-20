@@ -28,6 +28,7 @@ Inspired by [Robb Knight](https://rknight.me/log/).
 - Fixed text and links in the Happy kodar and Dream BIG looks that were too faint to read comfortably
   - Links in those posts are now underlined, so they don't rely on color alone
   - Made the happy kodar sky a deeper blue behind the white title, so it's easier to read
+- Fixed the large empty space above the footer on posts
 
 ### 2026-12-19
 

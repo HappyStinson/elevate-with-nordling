@@ -148,6 +148,10 @@ main,
 footer {
 	padding: 1rem;
 }
+/* The padding above is enough space; don't stack the first paragraph's margin on it */
+footer > p:first-child {
+	margin-top: 0;
+}
 main :first-child {
 	margin-top: 0;
 }
@@ -305,6 +309,7 @@ header {
 
 .links-nextprev {
 	display: flex;
+	margin-bottom: 0;
 	justify-content: space-between;
 	gap: .5em 1em;
 	list-style: "";
