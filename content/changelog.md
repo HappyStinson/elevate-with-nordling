@@ -9,7 +9,11 @@ I thought about using Semantic Versioning but since I'm the sole maintainer I'd 
 
 Inspired by [Robb Knight](https://rknight.me/log/).
 
-## 2026-12-16
+## 2026-12-19
+
+- Added a shared "Made with AI" box under posts where AI helped with the writing, translation or images, so it's always clear how a post was made
+
+### 2026-12-16
 
 - Added the posts from my old personal blog Dream BIG (2016 to 2020) to the [blog archive](/blog/#dream-big)
   - Gave them their own look, inspired by the old blog's clean header, thin headings and blue links

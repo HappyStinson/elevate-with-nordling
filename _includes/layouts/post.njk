@@ -14,6 +14,9 @@ layout: layouts/base.njk
 {%- if dreamBig %}
 <style>{% include "css/dream-big.css" %}</style>
 {%- endif %}
+{%- if aiNote %}
+<style>{% include "css/ai-note.css" %}</style>
+{%- endif %}
 
 <article class="post{% if happyKodar %} hk-post{% endif %}{% if dreamBig %} db-post{% endif %}">
 {%- if dreamBig %}
@@ -44,6 +47,10 @@ layout: layouts/base.njk
 </ul>
 
 {{ content | safe }}
+
+{%- if aiNote %}
+{% include "ai-note.njk" %}
+{%- endif %}
 
 {%- if happyKodar %}
 </div>
