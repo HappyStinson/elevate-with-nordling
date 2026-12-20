@@ -17,6 +17,7 @@ Inspired by [Robb Knight](https://rknight.me/log/).
 - Changed the song in [2020 Year End Review](/blog/2020-year-end-review/) from Spotify to the SoundCloud player
   - Added the TAXIMAN music video as a player right under the YouTube highlights heading
 - Reduced the space above the first paragraph in Dream BIG and happy kodar posts, so they match the rest of the blog
+- Moved the tags in Dream BIG and happy kodar posts from the bottom up next to the date and reading time, like in the rest of the blog
 
 ### 2026-12-19
 

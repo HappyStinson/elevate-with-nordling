@@ -144,7 +144,7 @@ h2.hk-banner-name {
 	box-shadow: 1px 2px 6px rgba(0, 0, 0, .3);
 }
 
-/* Dashed line, then who posted it and the labels, like the old blog */
+/* Dashed line, then who posted it, like the old blog */
 .hk-post-footer {
 	margin-top: 2em;
 	padding: 1em 0 0;
