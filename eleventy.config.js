@@ -4,6 +4,7 @@ import pluginSyntaxHighlight from "@11ty/eleventy-plugin-syntaxhighlight";
 import pluginNavigation from "@11ty/eleventy-navigation";
 import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
 import markdownItAbbr from "markdown-it-abbr";
+import markdownItFootnote from "markdown-it-footnote";
 import markdownItImageFigures from "markdown-it-image-figures";
 
 import pluginFilters from "./_config/filters.js";
@@ -68,8 +69,11 @@ export default async function(eleventyConfig) {
 	// - Figures: an image on its own line becomes <figure>, and its Markdown title becomes
 	//   the <figcaption>: ![What the photo shows](./photo.jpg "Caption under the photo").
 	//   The image transform below still optimizes the <img> inside the figure.
+	// - Footnotes: `[^1]` in the text and `[^1]: The note` on a line of its own. The notes
+	//   are listed at the end of the post with links back to where they were referenced.
 	eleventyConfig.amendLibrary("md", (mdLib) => mdLib
 		.use(markdownItAbbr)
+		.use(markdownItFootnote)
 		.use(markdownItImageFigures, { figcaption: "title" }));
 
 	// Official plugins
