@@ -84,7 +84,7 @@ I've mostly struggled with Ear Training and Guitar Performance this year and und
 ![Musition screen saying the licence expired 12 days ago](./musition-procrastination.png "A reminder that I should keep on top of my music studies.")
 
 
-{% soundcloud "https://soundcloud.com/lee-fiddyment/drifting-away", "Drifting Away by RedStone" %}
+https://soundcloud.com/lee-fiddyment/drifting-away
 
 
 You deserve a reading break for making it here. Allow yourself to *Drift away* to the single while browsing some of our photos. 📷  
@@ -357,8 +357,9 @@ These are the only movies and shows that I saw in 2020.
 
 ### YouTube highlights
 
+https://youtu.be/u0JSFkmWqsM
+
 - Music Videos ❤️
-  - [Sakuran Zensen - TAXIMAN](https://youtu.be/u0JSFkmWqsM)
   - [Shania Twain - No One Needs To Know](https://youtu.be/681Y-UQ0LWI)
   - [Esperanza Spalding - Move Many (joints)](https://youtu.be/hirurODtA1k)
 - Running 👟

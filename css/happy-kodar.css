@@ -127,7 +127,8 @@ h2.hk-banner-name {
 }
 .hk-card .post-metadata {
 	color: var(--hk-muted);
-	margin-bottom: 1em;
+	/* The first paragraph's own margin is enough space, like the rest of the site */
+	margin-bottom: 0;
 }
 .hk-card p,
 .hk-card li {

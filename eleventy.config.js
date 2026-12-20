@@ -12,6 +12,7 @@ import metadata from "./_data/metadata.js";
 import embedYouTube  from "eleventy-plugin-youtube-embed";
 import embedInstagram from "eleventy-plugin-embed-instagram";
 import embedSpotify from "eleventy-plugin-embed-spotify";
+import embedSoundCloud from "eleventy-plugin-embed-soundcloud";
 import emoji from "eleventy-plugin-emoji";
 import readerBar from "eleventy-plugin-reader-bar";
 import timeToRead from "eleventy-plugin-time-to-read";
@@ -145,6 +146,16 @@ export default async function(eleventyConfig) {
 		height: "152",
 	});
 
+	// SoundCloud: paste a bare soundcloud.com URL on its own line. The plugin asks SoundCloud
+	// for the track's title at build time (for the iframe's title) and uses the compact
+	// 166px player (`small`), sized in css/index.css.
+	eleventyConfig.addPlugin(embedSoundCloud, {
+		small: true,
+		embedClass: "soundcloud-embed",
+		show_comments: false,
+		show_playcount: false,
+	});
+
 	eleventyConfig.addPlugin(emoji);
 	eleventyConfig.addPlugin(readerBar);
 	eleventyConfig.addPlugin(timeToRead);
@@ -169,14 +180,6 @@ export default async function(eleventyConfig) {
 	// The blank lines let Markdown still turn the images inside into <img>. See css/gallery.css.
 	eleventyConfig.addPairedShortcode("gallery", (content) => {
 		return `<div class="gallery">\n\n${content.trim()}\n\n</div>`;
-	});
-
-	// SoundCloud player: {% soundcloud "https://soundcloud.com/artist/track", "Track name" %}
-	// Uses the compact 166px player. The title names the iframe for screen readers. Sized in css/index.css.
-	eleventyConfig.addShortcode("soundcloud", (url, title) => {
-		const escape = (value) => String(value).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
-		const src = `https://w.soundcloud.com/player/?url=${encodeURIComponent(url)}&color=%23ff5500&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=false`;
-		return `<div class="soundcloud-embed"><iframe src="${escape(src)}" title="${escape(title)} on SoundCloud" width="100%" height="166" allow="autoplay" loading="lazy"></iframe></div>`;
 	});
 
 	eleventyConfig.addShortcode("currentBuildDate", () => {

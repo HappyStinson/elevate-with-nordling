@@ -93,7 +93,8 @@ h2.db-site-title {
 	font-weight: 400;
 }
 .db-post .post-metadata {
-	margin-bottom: 2rem;
+	/* The first paragraph's own margin is enough space, like the rest of the site */
+	margin-bottom: 0;
 	color: var(--db-grey);
 	font-size: .875rem;
 }

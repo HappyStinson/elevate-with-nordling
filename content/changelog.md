@@ -13,7 +13,10 @@ Inspired by [Robb Knight](https://rknight.me/log/).
 
 - Added photo galleries to posts with many photos in a row, like [Who Do I Think I Am?](/blog/who-do-i-think-i-am/)
   - Click a photo to see it large, and use the arrow keys or swipe on a phone to flip through
+  - Centered the thumbnails, and four photos show as a 2×2 grid
 - Changed the song in [2020 Year End Review](/blog/2020-year-end-review/) from Spotify to the SoundCloud player
+  - Added the TAXIMAN music video as a player right under the YouTube highlights heading
+- Reduced the space above the first paragraph in Dream BIG and happy kodar posts, so they match the rest of the blog
 
 ### 2026-12-19
 
