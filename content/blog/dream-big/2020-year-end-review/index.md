@@ -5,6 +5,7 @@ date: 2020-12-31
 tags:
   - Year in Review
   - Life Reflections
+  - Anniversaries
 ---
 
 Another year has come to an end and 2020 has been challenging for a lot of people all over the planet.

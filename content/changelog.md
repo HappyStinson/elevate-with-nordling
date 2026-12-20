@@ -18,6 +18,7 @@ Inspired by [Robb Knight](https://rknight.me/log/).
   - Added the TAXIMAN music video as a player right under the YouTube highlights heading
 - Reduced the space above the first paragraph in Dream BIG and happy kodar posts, so they match the rest of the blog
 - Moved the tags in Dream BIG and happy kodar posts from the bottom up next to the date and reading time, like in the rest of the blog
+- Added the tag [Anniversaries](/tags/anniversaries/) to posts about anniversaries
 
 ### 2026-12-19
 

@@ -7,6 +7,7 @@ tags:
   - Happier Trifecta
   - Longevity
   - Nordling.xyz
+  - Anniversaries
 ---
 
 ## Introduction
