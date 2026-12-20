@@ -171,6 +171,14 @@ export default async function(eleventyConfig) {
 		return `<div class="gallery">\n\n${content.trim()}\n\n</div>`;
 	});
 
+	// SoundCloud player: {% soundcloud "https://soundcloud.com/artist/track", "Track name" %}
+	// Uses the compact 166px player. The title names the iframe for screen readers. Sized in css/index.css.
+	eleventyConfig.addShortcode("soundcloud", (url, title) => {
+		const escape = (value) => String(value).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+		const src = `https://w.soundcloud.com/player/?url=${encodeURIComponent(url)}&color=%23ff5500&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=false`;
+		return `<div class="soundcloud-embed"><iframe src="${escape(src)}" title="${escape(title)} on SoundCloud" width="100%" height="166" allow="autoplay" loading="lazy"></iframe></div>`;
+	});
+
 	eleventyConfig.addShortcode("currentBuildDate", () => {
 		return (new Date()).toISOString();
 	});

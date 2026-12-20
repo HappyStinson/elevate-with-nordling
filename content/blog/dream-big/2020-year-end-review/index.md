@@ -84,7 +84,7 @@ I've mostly struggled with Ear Training and Guitar Performance this year and und
 ![Musition screen saying the licence expired 12 days ago](./musition-procrastination.png "A reminder that I should keep on top of my music studies.")
 
 
-https://open.spotify.com/track/04UqowHBcNRsEB1KQVVzS2
+{% soundcloud "https://soundcloud.com/lee-fiddyment/drifting-away", "Drifting Away by RedStone" %}
 
 
 You deserve a reading break for making it here. Allow yourself to *Drift away* to the single while browsing some of our photos. 📷  

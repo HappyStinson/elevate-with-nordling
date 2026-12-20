@@ -13,6 +13,7 @@ Inspired by [Robb Knight](https://rknight.me/log/).
 
 - Added photo galleries to posts with many photos in a row, like [Who Do I Think I Am?](/blog/who-do-i-think-i-am/)
   - Click a photo to see it large, and use the arrow keys or swipe on a phone to flip through
+- Changed the song in [2020 Year End Review](/blog/2020-year-end-review/) from Spotify to the SoundCloud player
 
 ### 2026-12-19
 
