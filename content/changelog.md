@@ -9,18 +9,17 @@ I thought about using Semantic Versioning but since I'm the sole maintainer I'd 
 
 Inspired by [Robb Knight](https://rknight.me/log/).
 
-## 2026-12-16
+## 2026-12-20
 
-- Added the posts from my old personal blog Dream BIG (2016 to 2020) to the [blog archive](/blog/#dream-big)
-  - Gave them their own look, inspired by the old blog's clean header, thin headings and blue links
-  - Marked Dream BIG posts with a badge in post lists
-  - Left out the five happy kodar translations, which are already in the archive
 - Added photo galleries to posts with many photos in a row, like [Who Do I Think I Am?](/blog/who-do-i-think-i-am/)
-  - Click a photo to see it large, and use the arrow keys to flip through
-- Added explanations to abbreviations, shown when you hover them, like TSM in [2016 Year End Review](/blog/2016-year-end-review/)
-- Fixed embedded Instagram posts so they show at their full height with their frame, instead of squeezed into a 16:9 box
-  - Centered them and added the post's caption
-- Sorted the movies and series in [2020 Year End Review](/blog/2020-year-end-review/) alphabetically and removed the IMDb links
+  - Click a photo to see it large, and use the arrow keys or swipe on a phone to flip through
+  - Centered the thumbnails, and four photos show as a 2×2 grid
+- Changed the song in [2020 Year End Review](/blog/2020-year-end-review/) from Spotify to the SoundCloud player
+  - Added the TAXIMAN music video as a player right under the YouTube highlights heading
+- Reduced the space above the first paragraph in Dream BIG and happy kodar posts, so they match the rest of the blog
+- Moved the tags in Dream BIG and happy kodar posts from the bottom up next to the date and reading time, like in the rest of the blog
+- Added the tag [Anniversaries](/tags/anniversaries/) to posts about anniversaries
+- Renamed the tag Happier Trifecta to [Design Your Year](/tags/design-your-year/), the new name of Gretchen Rubin's program, and updated the links to it
 - Added a theme toggle in the header, so you can pick light or dark mode or follow your device's setting
   - The new theme grows out of the toggle in a circle when you switch
 - Added dark versions of the old blogs' looks
@@ -28,6 +27,25 @@ Inspired by [Robb Knight](https://rknight.me/log/).
   - [Dream BIG](/blog/#dream-big) gets dark paper, soft white type and sky-blue links
 - Fixed text and links in the Happy kodar and Dream BIG looks that were too faint to read comfortably
   - Links in those posts are now underlined, so they don't rely on color alone
+  - Made the happy kodar sky a deeper blue behind the white title, so it's easier to read
+
+### 2026-12-19
+
+- Added a shared "Made with AI" box under posts where AI helped with the writing, translation or images, so it's always clear how a post was made
+
+### 2026-12-16
+
+- Added the posts from my old personal blog Dream BIG (2016 to 2020) to the [blog archive](/blog/#dream-big)
+  - Gave them their own look, inspired by the old blog's clean header, thin headings and blue links
+  - Marked Dream BIG posts with a badge in post lists
+  - Left out the five happy kodar translations, which are already in the archive
+- Added explanations to abbreviations, shown when you hover them, like TSM in [2016 Year End Review](/blog/2016-year-end-review/)
+- Fixed embedded Instagram posts so they show at their full height with their frame, instead of squeezed into a 16:9 box
+  - Centered them and added the post's caption
+- Sorted the movies and series in [2020 Year End Review](/blog/2020-year-end-review/) alphabetically and removed the IMDb links
+- Marked Swedish words and titles in the English posts as Swedish, so screen readers pronounce them in Swedish
+- Added real captions under photos in all posts, so the text that belongs to a photo sits right under it and screen readers know they go together
+  - Rewrote the descriptions of photos for screen readers so every photo has its own description of what it shows, instead of repeating the caption or sharing one with other photos
 
 ### 2026-12-13
 

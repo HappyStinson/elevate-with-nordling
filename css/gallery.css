@@ -1,17 +1,36 @@
-/* Image gallery: {% gallery %} … {% endgallery %} around a run of images.
+/* Image gallery: the "gallery" paired shortcode (see eleventy.config.js) around a run of images.
    Shows them as a grid of thumbnails; a click opens the photo large (see gallery.js). */
+/* Rows of up to three thumbnails (two on narrow screens). A row that isn't full,
+   like a pair of photos, is centered instead of hugging the left edge. */
 .gallery {
-	display: grid;
-	grid-template-columns: repeat(auto-fill, minmax(min(10rem, 100%), 1fr));
-	gap: .5rem;
+	--gallery-columns: 3;
+	--gallery-gap: .5rem;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: var(--gallery-gap);
 	margin: 1.5em 0;
 }
 .gallery > p {
 	display: contents;
 }
-.gallery picture,
-.gallery a {
+.gallery > p > *,
+.gallery > :not(p) {
 	display: block;
+	flex: 0 0 calc((100% - (var(--gallery-columns) - 1) * var(--gallery-gap)) / var(--gallery-columns));
+	min-width: 0;
+}
+/* Exactly four photos read better as two rows of two than as three plus one */
+.gallery:has(> p > :nth-child(4):last-child) {
+	--gallery-columns: 2;
+	padding-inline: 12%;
+}
+@media (max-width: 30em) {
+	.gallery,
+	.gallery:has(> p > :nth-child(4):last-child) {
+		--gallery-columns: 2;
+		padding-inline: 0;
+	}
 }
 .gallery img,
 .post .gallery img {
@@ -49,6 +68,8 @@
 	background: rgba(0, 0, 0, .88);
 }
 .gallery-dialog figure {
+	/* Horizontal swipes flip photos (gallery.js); vertical scrolling and pinch zoom still work */
+	touch-action: pan-y pinch-zoom;
 	display: flex;
 	flex-direction: column;
 	align-items: center;

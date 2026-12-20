@@ -1,4 +1,5 @@
-// Opens a photo from a .gallery large in a <dialog>, with previous/next and Escape to close.
+// Opens a photo from a .gallery large in a <dialog>, with previous/next (buttons, arrow keys
+// or a swipe) and Escape to close.
 // Images wrapped in a link (e.g. to Instagram) keep their link.
 (() => {
 	const galleries = document.querySelectorAll(".gallery");
@@ -47,6 +48,30 @@
 			});
 		}
 	}
+
+	// Swipe left or right on touch screens to flip photos. A swipe is a mostly
+	// horizontal move of at least 40px; the click that follows it is ignored.
+	let startX = 0, startY = 0, swiped = false;
+	dialog.addEventListener("touchstart", (e) => {
+		if (e.touches.length !== 1) return;
+		startX = e.touches[0].clientX;
+		startY = e.touches[0].clientY;
+		swiped = false;
+	}, { passive: true });
+	dialog.addEventListener("touchend", (e) => {
+		if (photos.length < 2 || e.changedTouches.length !== 1) return;
+		const dx = e.changedTouches[0].clientX - startX;
+		const dy = e.changedTouches[0].clientY - startY;
+		if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+		swiped = true;
+		show(dx < 0 ? index + 1 : index - 1);
+	});
+	dialog.addEventListener("click", (e) => {
+		if (swiped) {
+			e.stopImmediatePropagation();
+			swiped = false;
+		}
+	}, { capture: true });
 
 	dialog.querySelector(".gallery-close").addEventListener("click", () => dialog.close());
 	dialog.querySelector(".gallery-prev").addEventListener("click", () => show(index - 1));

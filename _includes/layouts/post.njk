@@ -14,6 +14,9 @@ layout: layouts/base.njk
 {%- if dreamBig %}
 <style>{% include "css/dream-big.css" %}</style>
 {%- endif %}
+{%- if aiNote %}
+<style>{% include "css/ai-note.css" %}</style>
+{%- endif %}
 
 <article class="post{% if happyKodar %} hk-post{% endif %}{% if dreamBig %} db-post{% endif %}">
 {%- if dreamBig %}
@@ -35,15 +38,17 @@ layout: layouts/base.njk
 	<li><time datetime="{{ page.date | htmlDateString }}">{{ page.date | readableDate }}</time></li>
 	{%- endif %}
 	<li>About {{ content | timeToRead }} to read</li>
-	{%- if not happyKodar and not dreamBig %}
 	{%- for tag in tags | filterTagList %}
 	{%- set tagUrl %}/tags/{{ tag | slugify }}/{% endset %}
-	<li><a href="{{ tagUrl }}" class="post-tag">{{ tag }}</a>{%- if not loop.last %}, {% endif %}</li>
+	<li class="post-metadata-tag"><a href="{{ tagUrl }}" class="post-tag">{{ tag }}</a>{%- if not loop.last %}, {% endif %}</li>
 	{%- endfor %}
-	{%- endif %}
 </ul>
 
 {{ content | safe }}
+
+{%- if aiNote %}
+{% include "ai-note.njk" %}
+{%- endif %}
 
 {%- if happyKodar %}
 </div>
@@ -52,14 +57,6 @@ layout: layouts/base.njk
 {%- if dreamBig %}
 <footer class="db-footer">
 	<p class="db-footer-name">Dream BIG</p>
-	{%- set dbTags = tags | filterTagList %}
-	{%- if dbTags.length %}
-	<p>Tagged:
-		{%- for tag in dbTags %}
-		<a href="/tags/{{ tag | slugify }}/">{{ tag }}</a>{%- if not loop.last %},{% endif %}
-		{%- endfor %}
-	</p>
-	{%- endif %}
 	<p>Originally published on <a href="https://rasmus-nordling.netlify.app/">Dream BIG</a>, my personal blog from 2016 to 2020.</p>
 </footer>
 {%- endif %}

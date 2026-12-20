@@ -10,16 +10,15 @@ Hi,
 
 I know it's been a long time. I haven't been at my best these last couple of months and had to prioritize the things that's more important.
 
-Anyway the aim with this blog is to challenge the world and myself, go outside of my comfort zone and achieve those big life goals that I have (and you hopefully have yours).<!--more-->
+Anyway the aim with this blog is to challenge the world and myself, go outside of my comfort zone and achieve those big life goals that I have (and you hopefully have yours).
 
 ## Week 20 May 15 - 18
 
 ### Travel
 
-I spent the weekend in Berlin on my very first Knowabunga with [tretton37](https://tretton37.com/). It was nice to get together and meet colleges from the other offices. Before we flew back to Sweden I took the U-Bahn to Alexanderplatz and went up the [_Fernsehturm_](https://en.wikipedia.org/wiki/Fernsehturm_Berlin) to get a 360 view of the city. 🙂
+I spent the weekend in Berlin on my very first Knowabunga with [tretton37](https://tretton37.com/). It was nice to get together and meet colleges from the other offices. Before we flew back to Sweden I took the U-Bahn to Alexanderplatz and went up the [*Fernsehturm*](https://en.wikipedia.org/wiki/Fernsehturm_Berlin) to get a 360 view of the city. 🙂
 
-![Berlin Fernsehturm](./fernsehturm-1.jpg)
-Berlin Fernsehturm
+![The Fernsehturm TV tower rising between two office buildings at Alexanderplatz](./fernsehturm-1.jpg "Berlin Fernsehturm")
 
 ### Tobacco Endgame
 
@@ -40,7 +39,9 @@ Yesterday evening was MilSpåret at Djurgården and this time I really pushed fo
 Distance 10K and final time was 50:34 minutes, giving a pace of 5:03 min/km. That's an improvement by 1 minute and 38 seconds. I still chase sub 50 though. 
 It was really hot running in the sun and I had my new clothes that shows I support Swedish running.
 I ordered it from [Intersport](https://www.intersport.se/supporterklubbar/svenska-friidrottsforbundet).
-Next up, ASICS Stockholm Marathon which is happening on June 3! ![Milspåret](./milsparet2017.jpg)
+Next up, ASICS Stockholm Marathon which is happening on June 3!
+
+![Rasmus in a yellow Swedish athletics shirt and race bib 1044 in a sunny park](./milsparet2017.jpg "Milspåret")
 
 ### Other News
 

@@ -10,7 +10,7 @@ tags:
 You can make a lot happen in 365 days but it can be hard to realize the magnitude and get appreciation when you’re busy advancing from one day to the next. So in this post I will reflect on the *stuff* that made my 2017. Things I accomplished, what I learned and how I have changed as a person in the last 12 months.
 
 This last year didn’t involve as much changes as 2016 did and I feel like these last two years have been very similar, only in 2017 it was **more** of everything.
-You can read my [2016 Year End Review here](/blog/2016-year-end-review/).<!--more-->
+You can read my [2016 Year End Review here](/blog/2016-year-end-review/).
 
 ## What Went Well
 
@@ -70,7 +70,7 @@ As an own side project I bought the domain *tobakspodden.se* to be used for a po
 
 **Therapy:** Since September I’ve been seeing a therapist about my procrastination and fear of burning out. I have done a mixture of Cognitive Behaviour Therapy and Mindfulness exercises. We have touched on several topics to improve my life and more of this in an upcoming post perhaps.
 
-**Knowabunga & Leetspeak with tretton37:** I visited Berlin for the first time and had curry wurst, German beer, some ninja adventure and looked at the view from the [Berlin Fernsehturm](https://tv-turm.de/en/homepage/). I’ve also been to my first developer conference, [Leetspeak](https://leetspeak.se/2017/) in Stockholm with talks about _“Build For The Globe!”_.
+**Knowabunga & Leetspeak with tretton37:** I visited Berlin for the first time and had curry wurst, German beer, some ninja adventure and looked at the view from the [Berlin Fernsehturm](https://tv-turm.de/en/homepage/). I’ve also been to my first developer conference, [Leetspeak](https://leetspeak.se/2017/) in Stockholm with talks about *“Build For The Globe!”*.
 
 There's definitely more to say but it's already February and I can't put off this post anymore, maybe I come back and add more stuff in the future. (Post updated on 2018-02-02).
 

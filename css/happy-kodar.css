@@ -182,7 +182,7 @@ h2.hk-banner-name {
 	text-decoration: none;
 }
 /* Links in running text keep a thin underline, so they don't rely on color alone (WCAG 1.4.1) */
-.hk-card :is(p, li, td, blockquote) a[href]:not(.postlist-link),
+.hk-card :is(p, li, td, blockquote):not(.db-site-title, .post-metadata li) a[href]:not(.postlist-link),
 .hk-soil a[href] {
 	text-decoration: underline;
 	text-decoration-thickness: 1px;
@@ -204,7 +204,8 @@ h2.hk-banner-name {
 }
 .hk-card .post-metadata {
 	color: var(--hk-muted);
-	margin-bottom: 1em;
+	/* The first paragraph's own margin is enough space, like the rest of the site */
+	margin-bottom: 0;
 }
 .hk-card p,
 .hk-card li {
@@ -220,7 +221,7 @@ h2.hk-banner-name {
 	box-shadow: 1px 2px 6px light-dark(rgba(0, 0, 0, .3), rgba(0, 0, 0, .6));
 }
 
-/* Dashed line, then who posted it and the labels, like the old blog */
+/* Dashed line, then who posted it, like the old blog */
 .hk-post-footer {
 	margin-top: 2em;
 	padding: 1em 0 0;

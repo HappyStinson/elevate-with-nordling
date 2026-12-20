@@ -4,6 +4,7 @@ import pluginSyntaxHighlight from "@11ty/eleventy-plugin-syntaxhighlight";
 import pluginNavigation from "@11ty/eleventy-navigation";
 import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
 import markdownItAbbr from "markdown-it-abbr";
+import markdownItImageFigures from "markdown-it-image-figures";
 
 import pluginFilters from "./_config/filters.js";
 import metadata from "./_data/metadata.js";
@@ -11,6 +12,7 @@ import metadata from "./_data/metadata.js";
 import embedYouTube  from "eleventy-plugin-youtube-embed";
 import embedInstagram from "eleventy-plugin-embed-instagram";
 import embedSpotify from "eleventy-plugin-embed-spotify";
+import embedSoundCloud from "eleventy-plugin-embed-soundcloud";
 import emoji from "eleventy-plugin-emoji";
 import readerBar from "eleventy-plugin-reader-bar";
 import timeToRead from "eleventy-plugin-time-to-read";
@@ -61,9 +63,15 @@ export default async function(eleventyConfig) {
 		bundleHtmlContentFromSelector: "script",
 	});
 
-	// Abbreviations: a line like `*[TSM]: Team Stockholm Marathon` anywhere in a post
-	// wraps every "TSM" in that post in <abbr title="Team Stockholm Marathon">.
-	eleventyConfig.amendLibrary("md", (mdLib) => mdLib.use(markdownItAbbr));
+	// Markdown plugins
+	// - Abbreviations: a line like `*[TSM]: Team Stockholm Marathon` anywhere in a post
+	//   wraps every "TSM" in that post in <abbr title="Team Stockholm Marathon">.
+	// - Figures: an image on its own line becomes <figure>, and its Markdown title becomes
+	//   the <figcaption>: ![What the photo shows](./photo.jpg "Caption under the photo").
+	//   The image transform below still optimizes the <img> inside the figure.
+	eleventyConfig.amendLibrary("md", (mdLib) => mdLib
+		.use(markdownItAbbr)
+		.use(markdownItImageFigures, { figcaption: "title" }));
 
 	// Official plugins
 	eleventyConfig.addPlugin(pluginSyntaxHighlight, {
@@ -136,6 +144,16 @@ export default async function(eleventyConfig) {
 	eleventyConfig.addPlugin(embedSpotify, {
 		// Spotify's compact player, see css/index.css
 		height: "152",
+	});
+
+	// SoundCloud: paste a bare soundcloud.com URL on its own line. The plugin asks SoundCloud
+	// for the track's title at build time (for the iframe's title) and uses the compact
+	// 166px player (`small`), sized in css/index.css.
+	eleventyConfig.addPlugin(embedSoundCloud, {
+		small: true,
+		embedClass: "soundcloud-embed",
+		show_comments: false,
+		show_playcount: false,
 	});
 
 	eleventyConfig.addPlugin(emoji);

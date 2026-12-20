@@ -79,7 +79,7 @@ h2.db-site-title {
 	text-decoration: none;
 }
 /* Links in running text keep a thin underline, so they don't rely on color alone (WCAG 1.4.1) */
-.db-post :is(p, li, td, blockquote) a[href]:not(.postlist-link) {
+.db-post :is(p, li, td, blockquote):not(.db-site-title, .post-metadata li) a[href]:not(.postlist-link) {
 	text-decoration: underline;
 	text-decoration-thickness: 1px;
 	text-underline-offset: .2em;
@@ -109,13 +109,18 @@ h2.db-site-title {
 	font-weight: 400;
 }
 .db-post .post-metadata {
-	margin-bottom: 2rem;
+	/* The first paragraph's own margin is enough space, like the rest of the site */
+	margin-bottom: 0;
 	color: var(--db-grey);
 	font-size: .875rem;
 }
 .db-post .post-metadata li + li::before {
 	content: "•";
 	margin-right: .5em;
+}
+/* Tags are separated by commas, so only the first one gets a bullet */
+.db-post .post-metadata .post-metadata-tag + .post-metadata-tag::before {
+	content: none;
 }
 .db-post .post-metadata time {
 	margin-right: 0;
@@ -139,6 +144,13 @@ h2.db-site-title {
 .db-post img {
 	display: block;
 	margin: 1.5em 0;
+}
+.db-post figure img {
+	margin: 0;
+}
+.db-post figcaption {
+	color: var(--db-grey);
+	opacity: 1;
 }
 
 /* Abbreviations with an explanation on hover */

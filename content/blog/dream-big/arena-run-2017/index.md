@@ -13,7 +13,7 @@ Yesterday I ran the obstacle course [Arena Run](https://arenarun.se).
 
 What is Arena Run?
 
-> "Arena Run is an obstacle run where you run, crawl, jump in, under, over and through obstacles in a unique arena environment. It gives you the opportunity to challenge yourself as an individual or as part of a team. The race has a total distance of 5K within the arena premises and you run up and down stairs, in-between bars, through tunnels, stands and corridors, and out on the pitch." - arenarun.se<!--more-->
+> "Arena Run is an obstacle run where you run, crawl, jump in, under, over and through obstacles in a unique arena environment. It gives you the opportunity to challenge yourself as an individual or as part of a team. The race has a total distance of 5K within the arena premises and you run up and down stairs, in-between bars, through tunnels, stands and corridors, and out on the pitch." - arenarun.se
 
 I've been off my running practice for a few weeks because of a stubborn cold but I didn't wanna miss this event that I've been so excited for.
 
@@ -33,21 +33,15 @@ Among the twenty different obstacles, I'll only mention a few:
 I paced my running with my sister so we could finish together.
 
 A reminder for coming events will be to have colorful clothing so the supporters actually can see you among the crowd.
-I will keep this positive feeling of accomplishment and bring it to _Stockholm Tunnel Run Citybanan_ which is in 34 days.
+I will keep this positive feeling of accomplishment and bring it to *Stockholm Tunnel Run Citybanan* which is in 34 days.
 
 Oh and BTW I didn't got picked for the ASICS FrontRunner team but at the same time I got a nice hat from TSM for attending every training session in January so I'm still happy that I at least applied. You win some and you lose some. 🙂
 
-![siblings-with-medals](./siblings-with-medals.jpg)
+![Rasmus and his sister holding up their Arena Run medals and race bibs](./siblings-with-medals.jpg "This year's first medal and the biggest one to date.")
 
-This year's first medal and the biggest one to date.
+![The race course laid out on the floor of an indoor stadium, seen from the stands](./arena-run.jpg "Friends Arena in Stockholm.")
 
-![arena](./arena-run.jpg)
-
-Friends Arena in Stockholm.
-
-![Gift from TSM](./gift-from-tsm.jpg)
-
-Gift from TSM 👌
+![A turquoise ASICS Stockholm Marathon beanie on a letter from TSM Running](./gift-from-tsm.jpg "Gift from TSM 👌")
 
 Take care! 🙂
 
