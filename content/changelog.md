@@ -9,7 +9,12 @@ I thought about using Semantic Versioning but since I'm the sole maintainer I'd 
 
 Inspired by [Robb Knight](https://rknight.me/log/).
 
-## 2026-12-19
+## 2026-12-20
+
+- Added two posts from the early days of nordling.xyz to the [blog](/blog/): [Places I've Lived](/blog/places-ive-lived/) (2023) and [January 2024](/blog/january-2024/), my first post on this domain
+- Added footnotes to posts, listed at the end of the post with links back to the text
+
+### 2026-12-19
 
 - Added a shared "Made with AI" box under posts where AI helped with the writing, translation or images, so it's always clear how a post was made
 

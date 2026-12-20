@@ -53,3 +53,12 @@ figcaption {
 	color: var(--text-color);
 	opacity: .8;
 }
+
+/* Footnotes (markdown-it-footnote) */
+.footnotes {
+	font-size: 0.9em;
+}
+.footnote-ref a,
+.footnote-backref {
+	text-decoration: none;
+}
