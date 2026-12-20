@@ -6,6 +6,7 @@ tags:
   - Personal Development
   - Happier Trifecta
   - Nordling.xyz
+  - Anniversaries
 ---
 
 ## Introduction
