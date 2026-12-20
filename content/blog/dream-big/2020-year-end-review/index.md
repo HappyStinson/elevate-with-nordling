@@ -5,6 +5,7 @@ date: 2020-12-31
 tags:
   - Year in Review
   - Life Reflections
+  - Anniversaries
 ---
 
 Another year has come to an end and 2020 has been challenging for a lot of people all over the planet.
@@ -42,9 +43,10 @@ I collaborated with producer [9/10](https://open.spotify.com/artist/01rj0l4H7V9L
 
 ![Whiteboard with chords and song structure for Supermassive Black Hole, under the heading Ensemble II 1970s Disco](./ensemble-tri2.jpg "For Ensemble in trimester 2 me and Sarah rearranged popular songs into disco style.")
 
+{% gallery %}
 ![Screenshot of iOS music apps](./music-apps.png)
-
 ![Screenshot of App Store and Zoom](./zoom.jpg)
+{% endgallery %}
 
 I then had my scheduled break between June - September where I focused on my personal growth and joined *RedStone* as a guitarist. We worked on and performed original songs, drove to Old Petrie Town for a photoshoot, and recorded the single *Drifting Away*.
 
@@ -57,9 +59,10 @@ Junktion recorded the single *Righteous Brother* (that I wrote) with producer St
 
 I enjoyed attending masterclasses in Guitar (Simon Gardner), Vocals (Emma Wilson and Shamus Kirkpatrick), Songwriting (Loic Valmy), and to perform with my talented mates several times at [the zoo](https://thezoo.com.au/) during the trimesters.
 
+{% gallery %}
 ![Junktion performing at the zoo in Brisbane mid-trimester](./junktion-zoo-perf1.jpg)
-
 ![Junktion performing at the zoo in Brisbane end of trimester](./junktion-zoo-perf2.jpg)
+{% endgallery %}
 
 Some assessments:
 
@@ -82,7 +85,7 @@ I've mostly struggled with Ear Training and Guitar Performance this year and und
 ![Musition screen saying the licence expired 12 days ago](./musition-procrastination.png "A reminder that I should keep on top of my music studies.")
 
 
-https://open.spotify.com/track/04UqowHBcNRsEB1KQVVzS2
+https://soundcloud.com/lee-fiddyment/drifting-away
 
 
 You deserve a reading break for making it here. Allow yourself to *Drift away* to the single while browsing some of our photos. 📷  
@@ -237,9 +240,10 @@ With **Raymont College:** 🏘❤️
 
 https://www.instagram.com/p/CC7vCQYpy04/
 
+{% gallery %}
 ![Action photo from Scooby-Doo attraction at Movie World](./movieworld-scoobydoo.jpg)
-
 ![Action photo from Wild West Falls attraction at Movie World](./movieworld-wildwestfalls.jpg)
+{% endgallery %}
 
 **Spiritual Encounters:**
 
@@ -280,9 +284,10 @@ I have been to a couple of new **Meetups** this year:
 
 I turned 29... No wait, that was last year. I turned 3️⃣0️⃣ in October.
 
+{% gallery %}
 ![Rasmus turning 30](./cake-30.jpg)
-
 ![Rasmus transformation in 2020](./transformation-2020.png)
+{% endgallery %}
 
 ## What I've been practicing 🎸
 
@@ -353,8 +358,9 @@ These are the only movies and shows that I saw in 2020.
 
 ### YouTube highlights
 
+https://youtu.be/u0JSFkmWqsM
+
 - Music Videos ❤️
-  - [Sakuran Zensen - TAXIMAN](https://youtu.be/u0JSFkmWqsM)
   - [Shania Twain - No One Needs To Know](https://youtu.be/681Y-UQ0LWI)
   - [Esperanza Spalding - Move Many (joints)](https://youtu.be/hirurODtA1k)
 - Running 👟
@@ -412,9 +418,10 @@ Here's another 80+ songs that became the *soundtrack of my life* in 2020.
 https://open.spotify.com/playlist/5ncrgupvC12lqegW5s2cGA
 
 
+{% gallery %}
 ![Meme of a grey-bearded man in a suit: I don't always ask Siri for favours, but when I do...](./siri-meme.jpg)
-
 ![iPhone screenshot of Ghost song Ritual playing](./siri-ritual.jpg)
+{% endgallery %}
 
 ### Podcasts
 
@@ -470,9 +477,10 @@ Here's some of my other expenses this year:
 - Aloe Vera Juice at Hanaromart in Toowong
 - [Icebug Outrun RB9X](https://icebug.com/outrun-rb9x) running shoes and [Garmin FĒNIX® 6](https://discover.garmin.com/en-US/fenix-6/) to replace my Forerunner 735 XT multisport watch
 
+{% gallery %}
 ![A pair of new Icebug and worn Saucony running shoes](./icebug-outrun-2020.jpg)
-
 ![Garmin FĒNIX® 6 and Forerunner 735 XT](./garmins.jpg)
+{% endgallery %}
 
 - A one-of-a-kind Frankencaster for 300 AUD
 
@@ -511,11 +519,11 @@ Lucky you, I decided to make a summary at the end.
 - Ran 661 km
 - Raised money for the Polished man Campaign and painted my nail blue. My campaign only received one donation from my mate Chris G
 
+{% gallery %}
 ![Animals in Brisbane](./animals-brisbane-2020.jpg)
-
 ![Panorama view from Kayes Rocks in Brisbane](./panorama-kayes-rocks.jpg)
-
 ![Rasmus as Disco](./ras-disco.jpg)
+{% endgallery %}
 
 Okay that is everything. Did you bother to read it all? LEGEND! Peace Out! ☮️✌️
 

@@ -60,8 +60,10 @@ One of my many inspirational people is Leo Babauta who among other things got me
 - **Trampoline:** Everybody likes bouncing on the trampoline and I spent 2 hours at [BOUNCE](https://www.youtube.com/watch?v=5x2b5-Esf5Q) in Stockholm. It's a different kind of workout and I will be back with more friends for some bouncing joy!
 - **Photoshoot:** Spent a day with Mathias as his model for some shots. [More photos by Mathias](https://www.facebook.com/MathiasAPhotography/).
 
+{% gallery %}
 ![Me at the photoshoot first pose](./rasmus-model-mathias-andersson-2016-1.jpg)
 ![Me at the photoshoot second pose](./rasmus-model-mathias-andersson-2016-2.jpg)
+{% endgallery %}
 
 ## Spiritual
 

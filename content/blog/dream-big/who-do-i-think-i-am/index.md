@@ -13,6 +13,7 @@ The Private-Eye Game is all about snooping around your own house or room as if y
 
 I took some pictures, thought hard about it and then answered the questions below.
 
+{% gallery %}
 ![An open drawer with a tickler file of folders, with a form and a magazine page on top](./tickler-file.jpg)
 ![A TV bench shelf full of video games and DVDs under a VCR](./video-games.jpg)
 ![An open wardrobe with shirts on hangers and folded T-shirts in wire baskets](./wardrobe.jpg)
@@ -26,6 +27,7 @@ I took some pictures, thought hard about it and then answered the questions belo
 ![Medals and pendants hanging on hooks on a white wall](./wall-decorations.jpg)
 ![Two tall black CD towers full of CDs by a window](./cd-collection.jpg)
 ![A bookshelf with books on training, Swedish music and video games, and two green dumbbells](./bookshelf.jpg)
+{% endgallery %}
 
 *Would you say that the person who lives here is organized or scatterbrained?*
 

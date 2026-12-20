@@ -51,6 +51,9 @@ importers:
       cross-env:
         specifier: ^10.1.0
         version: 10.1.0
+      eleventy-plugin-embed-soundcloud:
+        specifier: ^1.2.11
+        version: 1.2.11
       luxon:
         specifier: ^3.7.2
         version: 3.7.2
@@ -437,6 +440,9 @@ packages:
 
   eleventy-plugin-embed-instagram@1.3.1:
     resolution: {integrity: sha512-9/Rn7AtAUaN8jJNNQFn6mPWsL8xutC5WNDBuY+vro04iZivX9PqGBIpaDL5Mi31QSo0TuZV6seY9IJnPuPx0qQ==}
+
+  eleventy-plugin-embed-soundcloud@1.2.11:
+    resolution: {integrity: sha512-d2lH52OBg3Ow5p1K7+Grqyta5nN/wFpmGJFphBmdYqIttAG/IXfXMr84WU5W9gRH9eLVQqFdVLUqnIcsJKzUFA==}
 
   eleventy-plugin-embed-spotify@1.3.0:
     resolution: {integrity: sha512-waVUtW5PO9aKYQEjnvHG4P5bPyKj+SSUBuDtqfF2K+j7dGItmEDD4DP7CmBz6lkn/LlJGmJ7uT4Mr6L4jAP4bg==}
@@ -1239,6 +1245,12 @@ snapshots:
   ee-first@1.1.1: {}
 
   eleventy-plugin-embed-instagram@1.3.1: {}
+
+  eleventy-plugin-embed-soundcloud@1.2.11:
+    dependencies:
+      '@11ty/eleventy-fetch': 5.1.3
+    transitivePeerDependencies:
+      - supports-color
 
   eleventy-plugin-embed-spotify@1.3.0: {}
 

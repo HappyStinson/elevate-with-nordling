@@ -111,6 +111,13 @@ iframe.instagram-media {
   height: 152px;
 }
 
+/* SoundCloud's compact player has a fixed height too (the soundcloud shortcode) */
+.soundcloud-embed iframe {
+  aspect-ratio: auto;
+  height: 166px;
+  border: 0;
+}
+
 /* The itch.io widget has a fixed height, so it can't scale like a video.
    Its width follows the content column. */
 .itch-embed iframe {

@@ -4,13 +4,14 @@ description: "Explore my '24 for 24' list of goals for 2024, focusing on persona
 date: 2024-01-01
 tags:
   - Personal Development
-  - Happier Trifecta
+  - Design Your Year
   - Nordling.xyz
+  - Anniversaries
 ---
 
 ## Introduction
 
-I got the idea of writing a '24 for 24' list from [Gretchen Rubin](https://gretchenrubin.com/podcast/463-revealed-our-24-for-24-lists-of-24-big-and-small-things-we-want-to-accomplish-in-2024/ "Listen to Gretchen Rubin discuss her 24 for 2024 list on episode 463 of the Happier Podcast") as part of the [Happier Trifecta](https://gretchenrubin.com/getting-started-the-24-for-2024-trifecta/ "Explore resources for starting your 24 for 2024 journey with the Happier Trifecta").
+I got the idea of writing a '24 for 24' list from [Gretchen Rubin](https://gretchenrubin.com/podcast/463-revealed-our-24-for-24-lists-of-24-big-and-small-things-we-want-to-accomplish-in-2024/) as part of the [Happier Trifecta](https://gretchenrubin.com/design-your-year/) (now called Design Your Year).
 
 This year's trifecta is:
 - Write a list of 24 things, big or small, you'd like to get done this year.

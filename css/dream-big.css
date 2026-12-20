@@ -93,13 +93,18 @@ h2.db-site-title {
 	font-weight: 400;
 }
 .db-post .post-metadata {
-	margin-bottom: 2rem;
+	/* The first paragraph's own margin is enough space, like the rest of the site */
+	margin-bottom: 0;
 	color: var(--db-grey);
 	font-size: .875rem;
 }
 .db-post .post-metadata li + li::before {
 	content: "•";
 	margin-right: .5em;
+}
+/* Tags are separated by commas, so only the first one gets a bullet */
+.db-post .post-metadata .post-metadata-tag + .post-metadata-tag::before {
+	content: none;
 }
 .db-post .post-metadata time {
 	margin-right: 0;

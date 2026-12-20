@@ -9,7 +9,19 @@ I thought about using Semantic Versioning but since I'm the sole maintainer I'd 
 
 Inspired by [Robb Knight](https://rknight.me/log/).
 
-## 2026-12-19
+## 2026-12-20
+
+- Added photo galleries to posts with many photos in a row, like [Who Do I Think I Am?](/blog/who-do-i-think-i-am/)
+  - Click a photo to see it large, and use the arrow keys or swipe on a phone to flip through
+  - Centered the thumbnails, and four photos show as a 2×2 grid
+- Changed the song in [2020 Year End Review](/blog/2020-year-end-review/) from Spotify to the SoundCloud player
+  - Added the TAXIMAN music video as a player right under the YouTube highlights heading
+- Reduced the space above the first paragraph in Dream BIG and happy kodar posts, so they match the rest of the blog
+- Moved the tags in Dream BIG and happy kodar posts from the bottom up next to the date and reading time, like in the rest of the blog
+- Added the tag [Anniversaries](/tags/anniversaries/) to posts about anniversaries
+- Renamed the tag Happier Trifecta to [Design Your Year](/tags/design-your-year/), the new name of Gretchen Rubin's program, and updated the links to it
+
+### 2026-12-19
 
 - Added a shared "Made with AI" box under posts where AI helped with the writing, translation or images, so it's always clear how a post was made
 
