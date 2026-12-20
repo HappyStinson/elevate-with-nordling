@@ -33,6 +33,9 @@ layout: layouts/base.njk
 	{%- elif not happyKodar %}
 	<li><time datetime="{{ page.date | htmlDateString }}">{{ page.date | readableDate }}</time></li>
 	{%- endif %}
+	{%- if updated %}
+	<li>Updated <time datetime="{{ updated | htmlDateString }}">{{ updated | readableDate }}</time></li>
+	{%- endif %}
 	<li>About {{ content | timeToRead }} to read</li>
 	{%- if not happyKodar and not dreamBig %}
 	{%- for tag in tags | filterTagList %}

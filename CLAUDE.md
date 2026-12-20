@@ -40,6 +40,7 @@ Every new feature or user-visible change updates the public changelog in the sam
 
 - Front matter: `title`, `description`, `date` (`YYYY-MM-DD`) and `tags`. Every post needs a real `description` (one or two sentences; it becomes the page's meta description, which search engines and link previews show). Never leave a placeholder like `change me`.
 - When AI helped with a post (writing, translation, images), add `aiNote: "…"` to the front matter: one or two sentences in first person on how. `layouts/post.njk` shows it in a shared "Made with AI" box under the post (`_includes/ai-note.njk`, `css/ai-note.css`). Don't write the disclosure into the post text itself.
+- When a post gets a meaningful change after it was published (new or rewritten content, not a typo fix), add `updated: YYYY-MM-DD` to the front matter. `layouts/post.njk` shows "Updated <date>" in the post metadata with a `<time datetime>`. Keep `date` as the original publish date.
 - Use `draft: true` to keep a post out of production builds. It still shows locally with "(draft)" added to the title.
 - Embeds are handled by plugins: paste a bare YouTube, Spotify or Instagram URL on its own line.
 - Footnotes: `[^1]` in the text and `[^1]: The note` on a line of its own (`markdown-it-footnote`). The notes are listed at the end of the post, wherever the definitions sit.
