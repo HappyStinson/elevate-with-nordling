@@ -7,6 +7,7 @@ tags:
   - Music
   - Personal
 ---
+
 **Hello World!** Welcome to my new place on the internet. It's early Feb '24 and after months of procrastinating, today I bought the domain *nordling.xyz* and this is the address I'll use when sharing what's on my mind.
 
 This is the first blog post I publish in a very long time... Apologize in advance if some of the things doesn't make sense right now.
