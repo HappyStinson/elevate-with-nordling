@@ -20,6 +20,14 @@ Inspired by [Robb Knight](https://rknight.me/log/).
 - Moved the tags in Dream BIG and happy kodar posts from the bottom up next to the date and reading time, like in the rest of the blog
 - Added the tag [Anniversaries](/tags/anniversaries/) to posts about anniversaries
 - Renamed the tag Happier Trifecta to [Design Your Year](/tags/design-your-year/), the new name of Gretchen Rubin's program, and updated the links to it
+- Added a theme toggle in the header, so you can pick light or dark mode or follow your device's setting
+  - The new theme grows out of the toggle in a circle when you switch
+- Added dark versions of the old blogs' looks
+  - [Happy kodar](/blog/#happy-kodar) turns into the same meadow at night, with stars, a full moon, moonlit dandelions and fireflies
+  - [Dream BIG](/blog/#dream-big) gets dark paper, soft white type and sky-blue links
+- Fixed text and links in the Happy kodar and Dream BIG looks that were too faint to read comfortably
+  - Links in those posts are now underlined, so they don't rely on color alone
+  - Made the happy kodar sky a deeper blue behind the white title, so it's easier to read
 - Fixed the large empty space above the footer on posts
 
 ### 2026-12-19
