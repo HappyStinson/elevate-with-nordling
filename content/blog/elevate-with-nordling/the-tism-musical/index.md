@@ -34,6 +34,8 @@ I started with my five favorite songs to see if I could build a story out of the
 4. **I Might Be a Cunt, but I'm Not a Fucking Cunt.** Close to the end, probably with Greg singing.
 5. **The Last Australian Guitar Hero.** The finale, if the star dies. It has a barman, a star (the same person as Greg?), a roadie and a narrator.
 
+https://www.youtube.com/watch?v=5W8JdhCwdlA
+
 ## The Runners-Up
 
 - **(He'll Never Be An) Ol' Man River**, if I want one more classic. It could be tricky to pull off.
@@ -57,3 +59,5 @@ The dream is alive, but it's buried under the thickest ice sheet you can imagine
 My energy dropped, the stress at work took over, and then other (more realistic?) projects caught my interest. Now the fall is over, and nothing ever came of West End Stockholm.
 
 It has made me think about how I can finish more projects. By making them smaller. How small can I make it and still be happy with it?
+
+/ Rasmus
