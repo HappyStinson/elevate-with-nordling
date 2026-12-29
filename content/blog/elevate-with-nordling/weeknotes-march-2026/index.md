@@ -61,7 +61,9 @@ How can I be more social? Ask people I meet and click with if they want to join 
 
 **Focus:** I tried [Strict Focused YouTube](https://chromewebstore.google.com/detail/strict-focused-youtube/behjadmmpafnpaeijfoioegdpcbpbhij), a browser extension that hides related videos. But maybe it was too strict? The comments were buggy, the video was blurred (lol) and I had to type "quality content" to start a TED Talk.
 
-**Writing:** I'm back to the verse of the day after a few weeks off track. I also spent a day organizing my thoughts around <span lang="sv">*Kodfabriken*</span> (The Code Factory), one of my book projects, and wrote about 3,750 words of a first draft. A good writathon, in other words.
+**Bible studies:** I'm back to the verse of the day after a few weeks off track.
+
+**Writing:** I spent a day organizing my thoughts around <span lang="sv">*Kodfabriken*</span> (The Code Factory), one of my book projects, and wrote about 3,750 words of a first draft. A good writathon, in other words.
 
 ## Week 1850 (March 23-29)
 
