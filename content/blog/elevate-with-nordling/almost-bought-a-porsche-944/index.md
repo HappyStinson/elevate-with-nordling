@@ -67,3 +67,5 @@ In November I did buy something, a motorcycle. It's a Suzuki SFV650 Gladius, and
 I have no active plans to buy a 944 as my first car. A Miata gives you more smiles per mile, and I think that's a better investment in happiness.
 
 It's too early for me to give anyone advice about race cars. But keep your cool and read up. And ask your wise dad and a friend.
+
+/ Rasmus
