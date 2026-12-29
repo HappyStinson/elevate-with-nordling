@@ -40,3 +40,5 @@ It turned out I couldn't be bothered to care that much about this. But mise-en-p
 I also figured that once I got the new computer, Homebrew wouldn't be a problem for many years. So maybe I'd just skip MacPorts?
 
 In November 2026 I bought a new MacBook, and I no longer have any problems installing updates with Homebrew. It was a short-lived experiment with MacPorts.
+
+/ Rasmus
