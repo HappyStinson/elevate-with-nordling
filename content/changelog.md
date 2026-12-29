@@ -9,7 +9,15 @@ I thought about using Semantic Versioning but since I'm the sole maintainer I'd 
 
 Inspired by [Robb Knight](https://rknight.me/log/).
 
-## 2026-12-20
+## 2026-12-29
+
+- Added 12 posts from November 2025 to October 2026, translated from my Swedish notes and drafts
+  - Trains and trips: [Killing Time at Malmö Central](/blog/killing-time-at-malmo-central/) and [Look Out the Window](/blog/look-out-the-window/)
+  - Life: [The First Snow](/blog/the-first-snow/), [Workaholic](/blog/workaholic/), [Year of the Horse](/blog/year-of-the-horse/), [Learning to Say No](/blog/learning-to-say-no/) and [They Know Something I Don't](/blog/they-know-something-i-dont/)
+  - Music and outings: [The Dahmers at Nalen Klubb](/blog/the-dahmers-at-nalen/), [Taylor Swift Is My Latest Obsession](/blog/taylor-swift-obsession/) and [Open House Stockholm 2026](/blog/open-house-stockholm-2026/)
+  - Digital tools: [Done Beepin'](/blog/done-beepin/) and [Quick Notes vs. Photos](/blog/quick-notes-vs-photos/)
+
+### 2026-12-20
 
 - Added photo galleries to posts with many photos in a row, like [Who Do I Think I Am?](/blog/who-do-i-think-i-am/)
   - Click a photo to see it large, and use the arrow keys or swipe on a phone to flip through
