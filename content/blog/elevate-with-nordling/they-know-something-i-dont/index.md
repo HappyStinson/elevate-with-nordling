@@ -25,3 +25,5 @@ So I've landed in a feeling of joy and harmony that Rasmus from 2019 chose to pr
 I get a similar feeling when I hear people who just got a large sum of money say that they're going on a trip, or doing something else with their loved ones.
 
 So I've gone from thinking "I know something they don't" to "they know something I don't".
+
+/ Rasmus
