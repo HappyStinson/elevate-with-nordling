@@ -56,6 +56,8 @@ I also had lunch and several beers with Jimmy and Micke at a tavern by Mariatorg
 
 **Song of the week:** *Venus in the Zinnia* by Aldous Harding.
 
+https://youtube.com/watch?v=g1DiJEEpulE
+
 **Bingeworthy:** Basically every adaptation of Agatha Christie's *And Then There Were None*.
 
 **Things I learned:** There are several games based on Agatha Christie's books.
