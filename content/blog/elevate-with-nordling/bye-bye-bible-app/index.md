@@ -26,3 +26,5 @@ I still have no plans to install the app again. Now in Q4 I have [Pray As You Go
 I'm waiting for January 1, when I plan to start over with TBR.
 
 https://www.youtube.com/watch?v=VGLPf6CfS3A
+
+/ Rasmus
