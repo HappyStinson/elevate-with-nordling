@@ -68,6 +68,8 @@ I started doing Homework for Life, where you write down a moment worth telling f
 
 **Song of the week:** <span lang="sv">*Fiskarna i haven*</span>.
 
+https://youtube.com/watch?v=WXLd_Q8--V4
+
 **Bingeworthy:** Nah. Mostly junk?
 
 **Things I learned:** At an old job, an ergonomist told us that standing up while you work is good, and that sitting down is as bad as smoking. But now I heard Agnes Wold, a Swedish professor, say on a show that too much standing is bad for you too. So you should vary your position at the desk.
