@@ -51,7 +51,7 @@ How do I feel about Vasaloppet, the 90 km ski race in March, and how has the tra
 
 Some final thoughts on the direction for the rest of the year. I'm not completely done reflecting, but I'm going to follow my intuition more. It tells me that [the Happier Trifecta](/blog/happier-trifecta-2025/) didn't work for me, so this year I'll try a simpler version, MAKKWD:
 
-- **Mantras**: Remind yourself of your direction in life.
+- **[Mantras](/blog/mantras-2026/)**: Remind yourself of your direction in life.
 - **Anniversaries**: Celebrate the people and things that mean something to you.
 - **Konquer**: Set up concrete and meaningful projects.
 - **Knowledge Pursuit**: Consume healthy media that challenges your understanding.

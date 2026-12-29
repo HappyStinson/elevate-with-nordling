@@ -11,11 +11,13 @@ Inspired by [Robb Knight](https://rknight.me/log/).
 
 ## 2026-12-29
 
-- Added 12 posts from November 2025 to October 2026, translated from my Swedish notes and drafts
-  - Trains and trips: [Killing Time at Malmö Central](/blog/killing-time-at-malmo-central/) and [Look Out the Window](/blog/look-out-the-window/)
-  - Life: [The First Snow](/blog/the-first-snow/), [Workaholic](/blog/workaholic/), [Year of the Horse](/blog/year-of-the-horse/), [Learning to Say No](/blog/learning-to-say-no/) and [They Know Something I Don't](/blog/they-know-something-i-dont/)
-  - Music and outings: [The Dahmers at Nalen Klubb](/blog/the-dahmers-at-nalen/), [Taylor Swift Is My Latest Obsession](/blog/taylor-swift-obsession/) and [Open House Stockholm 2026](/blog/open-house-stockholm-2026/)
-  - Digital tools: [Done Beepin'](/blog/done-beepin/) and [Quick Notes vs. Photos](/blog/quick-notes-vs-photos/)
+- Added 28 posts from November 2025 to December 2026, most of them translated from my Swedish notes and drafts
+  - Weeknotes, a new kind of post about how my weeks have been: [March](/blog/weeknotes-march-2026/), [April](/blog/weeknotes-april-2026/), [May to July](/blog/weeknotes-may-to-july-2026/), [September and October](/blog/weeknotes-september-and-october-2026/) and [November and December](/blog/weeknotes-november-and-december-2026/)
+  - Trains and trips: [Killing Time at Malmö Central](/blog/killing-time-at-malmo-central/), [Look Out the Window](/blog/look-out-the-window/) and [Älmhult and Back](/blog/almhult-and-back/)
+  - Life: [The First Snow](/blog/the-first-snow/), [Workaholic](/blog/workaholic/), [Year of the Horse](/blog/year-of-the-horse/), [32 Mantras for the Year of the Fire Horse](/blog/mantras-2026/), [Learning to Say No](/blog/learning-to-say-no/), [Vasaloppet Nerves](/blog/vasaloppet-nerves/), [What Makes Me Happy](/blog/what-makes-me-happy/), [It Feels Like Life Is Running Away from Me](/blog/life-is-running-away/), [They Know Something I Don't](/blog/they-know-something-i-dont/) and [I Almost Bought a Porsche 944 Race Car](/blog/almost-bought-a-porsche-944/)
+  - Music and outings: [The Dahmers at Nalen Klubb](/blog/the-dahmers-at-nalen/), [10 Reasons Why the 80s Were the Best Decade in Music](/blog/best-of-the-80s/), [Taylor Swift Is My Latest Obsession](/blog/taylor-swift-obsession/), [Open House Stockholm 2026](/blog/open-house-stockholm-2026/), [My Taste in Music from A to Z](/blog/my-taste-in-music/) and [I Want to Write a TISM Musical](/blog/the-tism-musical/)
+  - Digital tools: [Done Beepin'](/blog/done-beepin/), [Quick Notes vs. Photos](/blog/quick-notes-vs-photos/), [Bye Bye, Bible App](/blog/bye-bye-bible-app/) and [My Short-Lived Experiment with MacPorts](/blog/macports-experiment/)
+- Changed the "Made with AI" box so it also says when something was censored in a post, and why
 
 ### 2026-12-20
 

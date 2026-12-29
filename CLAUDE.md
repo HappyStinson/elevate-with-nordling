@@ -38,6 +38,7 @@ Every new feature or user-visible change updates the public changelog in the sam
 
 ## Writing posts
 
+- To turn a text from Ras (usually in Swedish) into a post in English, use the `translate-post` skill in `.claude/skills/translate-post/`. Its `voice.md` describes how Ras writes. Follow it for any English text in Ras's name, and update it when Ras corrects the tone.
 - Front matter: `title`, `description`, `date` (`YYYY-MM-DD`) and `tags`. Every post needs a real `description` (one or two sentences; it becomes the page's meta description, which search engines and link previews show). Never leave a placeholder like `change me`.
 - When AI helped with a post (writing, translation, images), add `aiNote: "…"` to the front matter: one or two sentences in first person on how. `layouts/post.njk` shows it in a shared "Made with AI" box under the post (`_includes/ai-note.njk`, `css/ai-note.css`). Don't write the disclosure into the post text itself.
 - Use `draft: true` to keep a post out of production builds. It still shows locally with "(draft)" added to the title.
