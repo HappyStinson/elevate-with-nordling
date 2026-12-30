@@ -1,6 +1,6 @@
 ---
 title: The Resurrection
-description: change me
+description: "Back after exactly one year away: a short update on why the coding urge got buried and an idea for a game about horoscopes."
 date: 2013-03-07
 tags:
   - Game Development

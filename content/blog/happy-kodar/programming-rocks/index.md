@@ -1,6 +1,6 @@
 ---
 title: C++ Rocks!
-description: change me
+description: "Getting to know C++11 through the C++ Rocks! website and its articles on CMake and compilers, on a sunny Saturday indoors."
 date: 2013-04-06
 tags:
   - C++

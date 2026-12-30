@@ -4,35 +4,31 @@
 	--font-family-monospace: Consolas, Menlo, Monaco, Andale Mono WT, Andale Mono, Lucida Console, Lucida Sans Typewriter, DejaVu Sans Mono, Bitstream Vera Sans Mono, Liberation Mono, Nimbus Mono L, Courier New, Courier, monospace;
 }
 
-/* Theme colors */
+/* Theme colors
+   Each color is written as light-dark(light, dark). The browser picks one from
+   the page's color-scheme: by default it follows the device setting, and the
+   theme toggle in the header can pin it to light or dark (see theme.js). */
 :root {
+	color-scheme: light dark;
+
 	--color-gray-20: #e0e0e0;
 	--color-gray-50: #C0C0C0;
-	--color-gray-90: #333;
+	--color-gray-90: light-dark(#333, #dad8d8);
 
-	--background-color: #fff;
+	--background-color: light-dark(#fff, #15202b);
 
 	--text-color: var(--color-gray-90);
-	--text-color-link: #082840;
-	--text-color-link-active: #5f2b48;
-	--text-color-link-visited: #17050F;
+	--text-color-link: light-dark(#082840, #1493fb);
+	--text-color-link-active: light-dark(#5f2b48, #8a8aff);
+	--text-color-link-visited: light-dark(#17050F, #a6a6f8);
 
 	--syntax-tab-size: 2;
 }
-
-@media (prefers-color-scheme: dark) {
-	:root {
-		--color-gray-20: #e0e0e0;
-		--color-gray-50: #C0C0C0;
-		--color-gray-90: #dad8d8;
-
-		/* --text-color is assigned to --color-gray-_ above */
-		--text-color-link: #1493fb;
-		--text-color-link-active: #6969f7;
-		--text-color-link-visited: #a6a6f8;
-
-		--background-color: #15202b;
-	}
+:root[data-theme="light"] {
+	color-scheme: light;
+}
+:root[data-theme="dark"] {
+	color-scheme: dark;
 }
 
 
@@ -84,12 +80,46 @@ img[src$=".svg"] {
   max-width: none;
 }
 video,
-iframe {
+iframe:not(.instagram-media) {
   width: 100%;
   height: auto;
 }
-iframe {
+iframe:not(.instagram-media) {
   aspect-ratio: 16/9;
+}
+/* Instagram's embed script replaces the post with an iframe and sets its full
+   height in the iframe's height attribute. Leave it alone, so the whole post
+   and its frame show instead of a squeezed 16:9 box. */
+iframe.instagram-media {
+  max-width: 100%;
+}
+/* Center Instagram posts in the content column. Instagram's script sets its own
+   inline margins on the iframe, so this needs !important. */
+.instagram-media {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+/* Spotify picks its player layout from the iframe's height. Squeezed to 16:9 it
+   switches to the compact player but keeps the box tall, leaving an empty gap.
+   Use the compact player's own height instead (set in eleventy.config.js too). */
+.eleventy-plugin-embed-spotify iframe {
+  aspect-ratio: auto;
+  height: 152px;
+}
+
+/* SoundCloud's compact player has a fixed height too (the soundcloud shortcode) */
+.soundcloud-embed iframe {
+  aspect-ratio: auto;
+  height: 166px;
+  border: 0;
+}
+
+/* The itch.io widget has a fixed height, so it can't scale like a video.
+   Its width follows the content column. */
+.itch-embed iframe {
+  aspect-ratio: auto;
+  height: 167px;
+  border: 0;
 }
 
 p:last-child {

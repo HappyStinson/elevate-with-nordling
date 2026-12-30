@@ -1,6 +1,6 @@
 ---
 title: "CODENAME: BLEACH"
-description: change me
+description: "Starting a cross-platform C++ project named after Nirvana's debut album, with notes from a book on building apps for Mac, Linux and Windows."
 date: 2013-04-05
 tags:
   - Book

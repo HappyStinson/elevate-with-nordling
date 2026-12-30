@@ -37,3 +37,19 @@
 .links-nextprev-next {
 	text-align: right;
 }
+
+/* Figures from Markdown images (markdown-it-image-figures in eleventy.config.js).
+   An image on its own line becomes a figure; its Markdown title becomes the caption. */
+figure {
+	margin: 1.5em 0;
+}
+figure img {
+	display: block;
+}
+figcaption {
+	margin-top: .5em;
+	font-size: .875em;
+	font-style: italic;
+	color: var(--text-color);
+	opacity: .8;
+}

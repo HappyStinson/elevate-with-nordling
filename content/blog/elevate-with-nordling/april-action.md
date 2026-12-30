@@ -38,7 +38,7 @@ Some of the items mentioned below are part of my [25 for 2025 list](/blog/happie
 - Created a new version of my consulting CV.
 - Got inspired to learn about Swedish inventions.
 - Completed my Confidence plan in the [Balance app](https://www.balanceapp.com/referral-social) and got the “20 plans” achievement (use the link and try it yourself).
-- Enjoyed U2’s classic album The Joshua Tree and Anders Hansen’s new TV show on AI, Smartare än Hjärnan.
+- Enjoyed U2’s classic album The Joshua Tree and Anders Hansen’s new TV show on AI, <span lang="sv">Smartare än Hjärnan</span>.
 - Celebrated Easter with my family and Maundy Thursday mass at church.
 - Found a new tool for web development, Volta, to handle multiple Node.js versions (even old dogs can learn new tricks).
 - The new Ghost album Skeletá and other bangers. See music video and Spotify playlist further down.

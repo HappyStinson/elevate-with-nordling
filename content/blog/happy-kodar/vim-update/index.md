@@ -1,6 +1,6 @@
 ---
 title: Vim Update
-description: change me
+description: "A Saturday update about trying the YouCompleteMe plugin for Vim, falling for the minimalist CrunchBang Linux, and Macklemore's Thrift Shop."
 date: 2013-04-20
 tags:
   - Linux

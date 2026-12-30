@@ -1,0 +1,74 @@
+/* Theme toggle in the header: a sun, a moon, or a half-lit circle for "auto" */
+.theme-toggle {
+	display: inline-grid;
+	place-items: center;
+	width: 2.25rem;
+	height: 2.25rem;
+	padding: 0;
+	border: 1px solid var(--color-gray-20);
+	border-radius: 50%;
+	background: none;
+	color: var(--text-color);
+	cursor: pointer;
+}
+.theme-toggle[hidden] {
+	display: none;
+}
+.theme-toggle:hover {
+	border-color: currentColor;
+}
+.theme-toggle:focus-visible {
+	outline: 2px solid var(--text-color-link);
+	outline-offset: 2px;
+}
+.theme-icon {
+	width: 1.25rem;
+	height: 1.25rem;
+	overflow: visible;
+}
+.theme-icon * {
+	transform-box: view-box;
+	transform-origin: 12px 12px;
+	transition: transform .5s cubic-bezier(.4, 0, .2, 1), opacity .3s;
+}
+
+/* Auto: half-lit circle */
+:root:not([data-theme]) .theme-icon-core,
+:root:not([data-theme]) .theme-icon-rays {
+	opacity: 0;
+	transform: scale(.5);
+}
+:root:not([data-theme]) .theme-icon-bite {
+	transform: translate(10px, -10px);
+}
+:root[data-theme] .theme-icon-auto {
+	opacity: 0;
+	transform: rotate(-90deg) scale(.5);
+}
+
+/* Light: a small sun with rays */
+:root[data-theme="light"] .theme-icon-core {
+	transform: scale(.55);
+}
+:root[data-theme="light"] .theme-icon-bite {
+	transform: translate(10px, -10px);
+}
+
+/* Dark: the rays tuck in and the sun becomes a crescent moon */
+:root[data-theme="dark"] .theme-icon-rays {
+	opacity: 0;
+	transform: rotate(45deg) scale(.4);
+}
+
+/* Let the new theme grow out of the toggle instead of the usual crossfade */
+.theme-switching::view-transition-old(root),
+.theme-switching::view-transition-new(root) {
+	animation: none;
+	mix-blend-mode: normal;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.theme-icon * {
+		transition: none;
+	}
+}

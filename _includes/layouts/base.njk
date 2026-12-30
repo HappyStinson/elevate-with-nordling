@@ -8,15 +8,21 @@
 		<link rel="alternate" href="/feed/feed.xml" type="application/atom+xml" title="{{ metadata.title }}">
 
 		<meta name="generator" content="{{ eleventy.generator }}">
+		<meta name="color-scheme" content="light dark">
+
+		{#- Pin the reader's chosen theme before anything is painted #}
+		<script>{% include "theme/theme-init.js" %}</script>
 
 		{#- Add the contents of a file to the bundle #}
 		<style>{% include "css/index.css" %}</style>
+		<style>{% include "css/theme-toggle.css" %}</style>
 
 		{#- Render the CSS bundle using inlined CSS (for the fastest site performance in production) #}
 		<style>{% getBundle "css" %}</style>
 
 		{#- Add the heading-anchors web component to the JavaScript bundle #}
 		<script type="module">{% include "node_modules/@zachleat/heading-anchors/heading-anchors.js" %}</script>
+		<script type="module">{% include "theme/theme.js" %}</script>
 	</head>
 	<body>
 		<a href="#main" id="skip-link" class="visually-hidden">Skip to main content</a>
@@ -33,6 +39,8 @@
 					{%- endfor %}
 					</ul>
 				</nav>
+
+				{% include "theme/theme-toggle.njk" %}
 			</header>
 
 			<main id="main">

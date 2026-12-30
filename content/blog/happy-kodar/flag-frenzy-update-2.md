@@ -1,6 +1,6 @@
 ---
 title: "Flag Frenzy Development Update: Improvements and Future Plans"
-description: change me
+description: "What changed in Flag Frenzy v0.4, from hold-to-hoist controls to a countdown timer, plus questions for beta testers and a new high score to beat."
 date: 2014-07-24
 tags:
   - Game Development

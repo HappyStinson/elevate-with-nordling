@@ -121,7 +121,7 @@ I completed 3 small text-based Python projects as part of my ongoing learning. T
 
 ### Watched
 
-This week, I watched *Skilda Världar* (90's nostalgia—a milestone in Swedish TV history. Guilty pleasure, but mostly a time-waster). I also watched some table tennis finals—this time at the HiQ office. It had more impact on me than I expected; I even dreamed that I was in Japan playing soccer for the national team at the Olympics. lol.
+This week, I watched <span lang="sv">*Skilda Världar*</span> (90's nostalgia—a milestone in Swedish TV history. Guilty pleasure, but mostly a time-waster). I also watched some table tennis finals—this time at the HiQ office. It had more impact on me than I expected; I even dreamed that I was in Japan playing soccer for the national team at the Olympics. lol.
 
 ### Listened to
 

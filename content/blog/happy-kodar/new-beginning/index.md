@@ -1,6 +1,6 @@
 ---
 title: A New Beginning
-description: change me
+description: "Late-night reflections on changing the blog's name and focus toward open source, Linux and Makefiles, with two name suggestions."
 date: 2013-04-03
 tags:
   - Linux

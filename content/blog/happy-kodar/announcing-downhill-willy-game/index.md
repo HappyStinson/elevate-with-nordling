@@ -1,6 +1,6 @@
 ---
 title: "Recap of BOSSJam: Developing a LÖVE Game in 48 Hours"
-description: change me
+description: "A recap of BOSSJam, where we built Downhill Willy in 48 hours: a LÖVE game in Lua about a skiing whale dodging obstacles down a hill."
 date: 2014-07-15
 tags:
   - Game Development
@@ -42,9 +42,7 @@ https://www.youtube.com/watch?v=TyWreu4zX1c
 
 You can download the game and play it on Windows, macOS, and Linux.
 
-**ITCH EMBED** eller det er okej? title for accesibility kanske.
-
-<iframe frameborder="0" src="https://itch.io/embed/52605" width="552" height="167"></iframe>
+{% itch "52605", "Downhill Willy" %}
 
 ## Other Entries
 

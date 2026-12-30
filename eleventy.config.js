@@ -3,6 +3,8 @@ import { feedPlugin } from "@11ty/eleventy-plugin-rss";
 import pluginSyntaxHighlight from "@11ty/eleventy-plugin-syntaxhighlight";
 import pluginNavigation from "@11ty/eleventy-navigation";
 import { eleventyImageTransformPlugin } from "@11ty/eleventy-img";
+import markdownItAbbr from "markdown-it-abbr";
+import markdownItImageFigures from "markdown-it-image-figures";
 
 import pluginFilters from "./_config/filters.js";
 import metadata from "./_data/metadata.js";
@@ -10,6 +12,7 @@ import metadata from "./_data/metadata.js";
 import embedYouTube  from "eleventy-plugin-youtube-embed";
 import embedInstagram from "eleventy-plugin-embed-instagram";
 import embedSpotify from "eleventy-plugin-embed-spotify";
+import embedSoundCloud from "eleventy-plugin-embed-soundcloud";
 import emoji from "eleventy-plugin-emoji";
 import readerBar from "eleventy-plugin-reader-bar";
 import timeToRead from "eleventy-plugin-time-to-read";
@@ -59,6 +62,16 @@ export default async function(eleventyConfig) {
 		// supported selectors: https://www.npmjs.com/package/posthtml-match-helper
 		bundleHtmlContentFromSelector: "script",
 	});
+
+	// Markdown plugins
+	// - Abbreviations: a line like `*[TSM]: Team Stockholm Marathon` anywhere in a post
+	//   wraps every "TSM" in that post in <abbr title="Team Stockholm Marathon">.
+	// - Figures: an image on its own line becomes <figure>, and its Markdown title becomes
+	//   the <figcaption>: ![What the photo shows](./photo.jpg "Caption under the photo").
+	//   The image transform below still optimizes the <img> inside the figure.
+	eleventyConfig.amendLibrary("md", (mdLib) => mdLib
+		.use(markdownItAbbr)
+		.use(markdownItImageFigures, { figcaption: "title" }));
 
 	// Official plugins
 	eleventyConfig.addPlugin(pluginSyntaxHighlight, {
@@ -120,7 +133,28 @@ export default async function(eleventyConfig) {
 	});
 
 	eleventyConfig.addPlugin(embedInstagram);
-	eleventyConfig.addPlugin(embedSpotify);
+	// Show each Instagram post's caption in the embed. Added as a plugin right after the
+	// Instagram plugin so this transform runs after it has written the blockquote.
+	eleventyConfig.addPlugin((config) => {
+		config.addTransform("instagramCaptions", (content, outputPath) => {
+			if (!outputPath || !outputPath.endsWith(".html")) return content;
+			return content.replaceAll('class="eleventy-plugin-embed-instagram instagram-media"', 'class="eleventy-plugin-embed-instagram instagram-media" data-instgrm-captioned');
+		});
+	});
+	eleventyConfig.addPlugin(embedSpotify, {
+		// Spotify's compact player, see css/index.css
+		height: "152",
+	});
+
+	// SoundCloud: paste a bare soundcloud.com URL on its own line. The plugin asks SoundCloud
+	// for the track's title at build time (for the iframe's title) and uses the compact
+	// 166px player (`small`), sized in css/index.css.
+	eleventyConfig.addPlugin(embedSoundCloud, {
+		small: true,
+		embedClass: "soundcloud-embed",
+		show_comments: false,
+		show_playcount: false,
+	});
 
 	eleventyConfig.addPlugin(emoji);
 	eleventyConfig.addPlugin(readerBar);
@@ -135,12 +169,29 @@ export default async function(eleventyConfig) {
 		// selector: "h1,h2,h3,h4,h5,h6", // default
 	});
 
+	// itch.io game widget: {% itch "52605", "Downhill Willy" %}
+	// The title names the iframe for screen readers. Sized in css/index.css.
+	eleventyConfig.addShortcode("itch", (id, title) => {
+		const escape = (value) => String(value).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+		return `<div class="itch-embed"><iframe src="https://itch.io/embed/${encodeURIComponent(id)}" title="${escape(title)} on itch.io" width="552" height="167" loading="lazy"></iframe></div>`;
+	});
+
+	// Image gallery: wrap a run of Markdown images in {% gallery %} … {% endgallery %}.
+	// The blank lines let Markdown still turn the images inside into <img>. See css/gallery.css.
+	eleventyConfig.addPairedShortcode("gallery", (content) => {
+		return `<div class="gallery">\n\n${content.trim()}\n\n</div>`;
+	});
+
 	eleventyConfig.addShortcode("currentBuildDate", () => {
 		return (new Date()).toISOString();
 	});
 
 	eleventyConfig.addCollection("elevate", (collectionApi) => {
 		return collectionApi.getFilteredByGlob("content/blog/elevate-with-nordling/{,**/}*.md");
+	});
+
+	eleventyConfig.addCollection("dreambig", (collectionApi) => {
+		return collectionApi.getFilteredByGlob("content/blog/dream-big/{,**/}*.md");
 	});
 
 	eleventyConfig.addCollection("happy", (collectionApi) => {

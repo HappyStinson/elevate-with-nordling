@@ -23,7 +23,7 @@ Starting in 2024 I'm now writing on a new website adress *nordling.xyz* and upda
 - **Site Generator**: [Eleventy](https://www.11ty.dev/)
 - **Template Engine**: [Nunjucks](https://mozilla.github.io/nunjucks/)
 - **Theme**: [eleventy-base-blog](https://github.com/11ty/eleventy-base-blog)
-- **Domain**: _nordling.xyz_ (registered with [Porkbun](https://porkbun.com/))
+- **Domain**: *nordling.xyz* (registered with [Porkbun](https://porkbun.com/))
 - **Hosting**: [Netlify](https://netlify.com/)
 - **Source Code**: [GitHub](https://github.com/HappyStinson/nordling.xyz)
 

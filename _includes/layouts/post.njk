@@ -4,19 +4,63 @@ layout: layouts/base.njk
 <style>{% include "css/post.css" %}</style>
 <style>{% include "node_modules/prismjs/themes/prism-okaidia.css" %}</style>
 <style>{% include "css/prism-diff.css" %}</style>
+{%- if "class=\"gallery\"" in content %}
+<style>{% include "css/gallery.css" %}</style>
+<script>{% include "gallery/gallery.js" %}</script>
+{%- endif %}
+{%- if happyKodar %}
+<style>{% include "css/happy-kodar.css" %}</style>
+{%- endif %}
+{%- if dreamBig %}
+<style>{% include "css/dream-big.css" %}</style>
+{%- endif %}
+{%- if aiNote %}
+<style>{% include "css/ai-note.css" %}</style>
+{%- endif %}
+
+<article class="post{% if happyKodar %} hk-post{% endif %}{% if dreamBig %} db-post{% endif %}">
+{%- if dreamBig %}
+{% include "dream-big/header.njk" %}
+{%- endif %}
+{%- if happyKodar %}
+{% include "happy-kodar/banner.njk" %}
+<p class="hk-date"><time datetime="{{ page.date | htmlDateString }}">{{ page.date | readableDate("cccc, LLLL d, yyyy") }}</time></p>
+<div class="hk-card">
+{%- endif %}
 
 <h1>{{ title }}</h1>
 
 <ul class="post-metadata">
+	{%- if dreamBig %}
+	<li><time datetime="{{ page.date | htmlDateString }}">{{ page.date | readableDate("LLL d, yyyy") }}</time></li>
+	<li>{{ metadata.author.name }}</li>
+	{%- elif not happyKodar %}
 	<li><time datetime="{{ page.date | htmlDateString }}">{{ page.date | readableDate }}</time></li>
+	{%- endif %}
 	<li>About {{ content | timeToRead }} to read</li>
 	{%- for tag in tags | filterTagList %}
 	{%- set tagUrl %}/tags/{{ tag | slugify }}/{% endset %}
-	<li><a href="{{ tagUrl }}" class="post-tag">{{ tag }}</a>{%- if not loop.last %}, {% endif %}</li>
+	<li class="post-metadata-tag"><a href="{{ tagUrl }}" class="post-tag">{{ tag }}</a>{%- if not loop.last %}, {% endif %}</li>
 	{%- endfor %}
 </ul>
 
 {{ content | safe }}
+
+{%- if aiNote %}
+{% include "ai-note.njk" %}
+{%- endif %}
+
+{%- if happyKodar %}
+</div>
+<p class="hk-soil">Originally published on <a href="https://happykodar.blogspot.com/">happy kodar</a>, the old dev blog of Happy Stinson.</p>
+{%- endif %}
+{%- if dreamBig %}
+<footer class="db-footer">
+	<p class="db-footer-name">Dream BIG</p>
+	<p>Originally published on <a href="https://rasmus-nordling.netlify.app/">Dream BIG</a>, my personal blog from 2016 to 2020.</p>
+</footer>
+{%- endif %}
+</article>
 
 {% readerBar %}
 
