@@ -864,7 +864,7 @@
       "originYear": 2016,
       "anniversaryOf": "start",
       "category": "Personal",
-      "note": "I merged all my school assignments into a monorepo and upgraded the console apps to .NET 11. The course is also where I became friends with Atanas.",
+      "note": "I merged all my school assignments into a monorepo and upgraded the console apps to .NET 11.",
       "celebrated": true,
       "links": [
         {
@@ -872,6 +872,14 @@
           "url": "https://github.com/HappyStinson/lexicon"
         }
       ]
+    },
+    {
+      "name": "My friendship with Atanas",
+      "originYear": 2016,
+      "anniversaryOf": "we met at Lexicon",
+      "category": "Personal",
+      "note": "Among other things, we celebrated with a day at Skansen and by joining the Norwegians in the May 17 parade.",
+      "celebrated": true
     },
     {
       "name": "The Bible in a Year",
