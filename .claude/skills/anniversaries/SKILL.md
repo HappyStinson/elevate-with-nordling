@@ -32,7 +32,8 @@ Ras keeps a messy list in Obsidian through the year: mostly Swedish, grouped by 
 7. **Keep private things out.** The page is public. Leave out reminders and questions ("See it at the cinema?", "Do I have this record?"), amounts of money and other private details.
 8. **Clean the links.** Remove tracking parameters, and skip links that need a login, are ads or offers that expire, or are only loosely related.
 9. **Celebrated:** only mark what the notes or a published post clearly say Ras did. Everyday use of something doesn't count by itself. Search the weeknotes for more.
-10. **Ask once, in one message:** a short numbered list of all entries where Ras can answer with the numbers celebrated, plus the notes you left out and anything that looked wrong. Ras answers from the phone, so keep it short.
+10. **Be consistent.** Similar entries in the same category look the same: the same name pattern, the same `anniversaryOf` wording and the same category. Before adding an entry, look at how its closest neighbors are written and copy that. When everything is in, read the whole list category by category, not in file order, and fix whatever stands out.
+11. **Ask once, in one message:** a short numbered list of all entries where Ras can answer with the numbers celebrated, plus the notes you left out and anything that looked wrong. Ras answers from the phone, so keep it short.
 
 ## Before pushing
 
