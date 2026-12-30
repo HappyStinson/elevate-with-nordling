@@ -77,8 +77,7 @@
       "name": "Sofia Church",
       "originYear": 1906,
       "anniversaryOf": "consecration",
-      "category": "Places",
-      "note": "Go to a church service?"
+      "category": "Places"
     },
     {
       "name": "Blåsarsymfonikerna",
@@ -114,8 +113,7 @@
       "name": "Södergården, Götgatan 37",
       "originYear": 1926,
       "anniversaryOf": "opening",
-      "category": "Places",
-      "note": "Celebrate at Kulturnatten?"
+      "category": "Places"
     },
     {
       "name": "The first Michelin star",
@@ -304,7 +302,6 @@
       "originYear": 1966,
       "anniversaryOf": "birth",
       "category": "People",
-      "note": "See the film at the cinema?",
       "links": [
         {
           "label": "Carola film",
@@ -316,8 +313,7 @@
       "name": "AC/DC, Dirty Deeds Done Dirt Cheap",
       "originYear": 1976,
       "anniversaryOf": "album release",
-      "category": "Music",
-      "note": "Do I have this record at home?"
+      "category": "Music"
     },
     {
       "name": "Folkoperan",
@@ -343,8 +339,7 @@
       "name": "Jack by Ulf Lundell",
       "originYear": 1976,
       "anniversaryOf": "novel publication",
-      "category": "Books",
-      "note": "Read it?"
+      "category": "Books"
     },
     {
       "name": "Hotel California",
@@ -357,7 +352,6 @@
       "originYear": 1976,
       "anniversaryOf": "film release",
       "category": "Film & TV",
-      "note": "Watch the first film, then the documentary in December. Was it in Swedish cinemas?",
       "links": [
         {
           "label": "I Play Rocky",
@@ -419,8 +413,7 @@
       "name": "Top Gun",
       "originYear": 1986,
       "anniversaryOf": "film release",
-      "category": "Film & TV",
-      "note": "See it at the cinema?"
+      "category": "Film & TV"
     },
     {
       "name": "Mälaren Runt",
@@ -529,15 +522,13 @@
       "name": "J. Lindeberg",
       "originYear": 1996,
       "anniversaryOf": "founding",
-      "category": "Fashion",
-      "note": "See if I can find an original piece from when he was still active in the company."
+      "category": "Fashion"
     },
     {
       "name": "Sabrina the Teenage Witch",
       "originYear": 1996,
       "anniversaryOf": "film and pilot premiere",
-      "category": "Film & TV",
-      "note": "Watch the film and pilot?"
+      "category": "Film & TV"
     },
     {
       "name": "Junibacken",
@@ -563,8 +554,7 @@
       "name": "Load by Metallica",
       "originYear": 1996,
       "anniversaryOf": "album release",
-      "category": "Music",
-      "note": "Time to listen to this Banger again. 🤘"
+      "category": "Music"
     },
     {
       "name": "The Score by Fugees",
@@ -704,8 +694,7 @@
       "name": "Johnossi",
       "originYear": 2006,
       "anniversaryOf": "debut album release",
-      "category": "Music",
-      "note": "Revisit the album."
+      "category": "Music"
     },
     {
       "name": "Nordic Game Jam",
