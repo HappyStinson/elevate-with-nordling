@@ -25,7 +25,8 @@ Starting in 2024 I'm now writing on a new website adress *nordling.xyz* and upda
 - **Theme**: [eleventy-base-blog](https://github.com/11ty/eleventy-base-blog)
 - **Domain**: *nordling.xyz* (registered with [Porkbun](https://porkbun.com/))
 - **Hosting**: [Netlify](https://netlify.com/)
-- **Source Code**: [GitHub](https://github.com/HappyStinson/nordling.xyz)
+- **Source Code**: [elevate-with-nordling on GitHub](https://github.com/HappyStinson/elevate-with-nordling)
+- **Claude Skills**: [My skills](https://github.com/HappyStinson/elevate-with-nordling/tree/main/.claude/skills), the instructions Claude follows when it helps me with the site
 
 ## Gear
 

@@ -13,6 +13,8 @@ Inspired by [Robb Knight](https://rknight.me/log/).
 
 - Added a page for [Anniversaries](/anniversaries/): music, places, people and other things with a milestone year, and which of them I celebrated
   - Each year gets its own page and stays available as an archive, starting with [2026](/anniversaries/2026/)
+- Added links to the [source code](https://github.com/HappyStinson/elevate-with-nordling) and my [Claude skills](https://github.com/HappyStinson/elevate-with-nordling/tree/main/.claude/skills) in the footer, so they're easy to find
+- Fixed the source code link on the [About](/about/) page, which went to the repo of an older version of the site
 - Upgraded Eleventy to [v3.2](https://github.com/11ty/buildawesome/releases/tag/v3.2.0), which fixes security warnings in its dependencies and has fewer of them
 
 ### 2026-12-29
