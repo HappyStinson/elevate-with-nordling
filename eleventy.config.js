@@ -13,6 +13,7 @@ import metadata from "./_data/metadata.js";
 import embedYouTube  from "eleventy-plugin-youtube-embed";
 import embedInstagram from "eleventy-plugin-embed-instagram";
 import embedSpotify from "eleventy-plugin-embed-spotify";
+import embedSoundCloud from "eleventy-plugin-embed-soundcloud";
 import emoji from "eleventy-plugin-emoji";
 import readerBar from "eleventy-plugin-reader-bar";
 import timeToRead from "eleventy-plugin-time-to-read";
@@ -91,7 +92,7 @@ export default async function(eleventyConfig) {
 		templateData: {
 			eleventyNavigation: {
 				key: "Feed",
-				order: 4
+				order: 5
 			}
 		},
 		collection: {
@@ -149,6 +150,16 @@ export default async function(eleventyConfig) {
 		height: "152",
 	});
 
+	// SoundCloud: paste a bare soundcloud.com URL on its own line. The plugin asks SoundCloud
+	// for the track's title at build time (for the iframe's title) and uses the compact
+	// 166px player (`small`), sized in css/index.css.
+	eleventyConfig.addPlugin(embedSoundCloud, {
+		small: true,
+		embedClass: "soundcloud-embed",
+		show_comments: false,
+		show_playcount: false,
+	});
+
 	eleventyConfig.addPlugin(emoji);
 	eleventyConfig.addPlugin(readerBar);
 	eleventyConfig.addPlugin(timeToRead);
@@ -169,9 +180,18 @@ export default async function(eleventyConfig) {
 		return `<div class="itch-embed"><iframe src="https://itch.io/embed/${encodeURIComponent(id)}" title="${escape(title)} on itch.io" width="552" height="167" loading="lazy"></iframe></div>`;
 	});
 
+	// Image gallery: wrap a run of Markdown images in {% gallery %} … {% endgallery %}.
+	// The blank lines let Markdown still turn the images inside into <img>. See css/gallery.css.
+	eleventyConfig.addPairedShortcode("gallery", (content) => {
+		return `<div class="gallery">\n\n${content.trim()}\n\n</div>`;
+	});
+
 	eleventyConfig.addShortcode("currentBuildDate", () => {
 		return (new Date()).toISOString();
 	});
+
+	// The year in the footer's copyright line
+	eleventyConfig.addShortcode("currentYear", () => String(new Date().getFullYear()));
 
 	eleventyConfig.addCollection("elevate", (collectionApi) => {
 		return collectionApi.getFilteredByGlob("content/blog/elevate-with-nordling/{,**/}*.md");

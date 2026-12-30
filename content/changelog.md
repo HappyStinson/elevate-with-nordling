@@ -9,11 +9,50 @@ I thought about using Semantic Versioning but since I'm the sole maintainer I'd 
 
 Inspired by [Robb Knight](https://rknight.me/log/).
 
-## 2026-12-20
+## 2026-12-31
 
 - Added two posts from the early days of nordling.xyz to the [blog](/blog/): [Places I've Lived](/blog/places-ive-lived/) (2023) and [Weeknotes: January 2024](/blog/weeknotes-january-2024/), my first post on this domain
 - Added footnotes to posts, listed at the end of the post with links back to the text
 - Added an "Updated" date to posts that have changed since they were first published, like [Places I've Lived](/blog/places-ive-lived/)
+
+### 2026-12-30
+
+- Added a page for [Anniversaries](/anniversaries/): music, places, people and other things with a milestone year, and which of them I celebrated
+  - Each year gets its own page and stays available as an archive, starting with [2026](/anniversaries/2026/)
+- Added links to the [source code](https://github.com/HappyStinson/elevate-with-nordling) and my [Claude skills](https://github.com/HappyStinson/elevate-with-nordling/tree/main/.claude/skills) in the footer, so they're easy to find
+- Fixed the source code link on the [About](/about/) page, which went to the repo of an older version of the site
+- Upgraded Eleventy to [v3.2](https://github.com/11ty/buildawesome/releases/tag/v3.2.0), which fixes security warnings in its dependencies and has fewer of them
+- Fixed the large empty space above the footer on posts
+
+### 2026-12-29
+
+- Added 28 posts from November 2025 to December 2026, most of them translated from my Swedish notes and drafts
+  - Weeknotes, a new kind of post about how my weeks have been: [March](/blog/weeknotes-march-2026/), [April](/blog/weeknotes-april-2026/), [May to July](/blog/weeknotes-may-to-july-2026/), [September and October](/blog/weeknotes-september-and-october-2026/) and [November and December](/blog/weeknotes-november-and-december-2026/)
+  - Trains and trips: [Killing Time at Malmö Central](/blog/killing-time-at-malmo-central/), [Look Out the Window](/blog/look-out-the-window/) and [Älmhult and Back](/blog/almhult-and-back/)
+  - Life: [The First Snow](/blog/the-first-snow/), [Workaholic](/blog/workaholic/), [Year of the Horse](/blog/year-of-the-horse/), [32 Mantras for the Year of the Fire Horse](/blog/mantras-2026/), [Learning to Say No](/blog/learning-to-say-no/), [Vasaloppet Nerves](/blog/vasaloppet-nerves/), [What Makes Me Happy](/blog/what-makes-me-happy/), [It Feels Like Life Is Running Away from Me](/blog/life-is-running-away/), [They Know Something I Don't](/blog/they-know-something-i-dont/) and [I Almost Bought a Porsche 944 Race Car](/blog/almost-bought-a-porsche-944/)
+  - Music and outings: [The Dahmers at Nalen Klubb](/blog/the-dahmers-at-nalen/), [10 Reasons Why the 80s Were the Best Decade in Music](/blog/best-of-the-80s/), [Taylor Swift Is My Latest Obsession](/blog/taylor-swift-obsession/), [Open House Stockholm 2026](/blog/open-house-stockholm-2026/), [My Taste in Music from A to Z](/blog/my-taste-in-music/) and [I Want to Write a TISM Musical](/blog/the-tism-musical/)
+  - Digital tools: [Done Beepin'](/blog/done-beepin/), [Quick Notes vs. Photos](/blog/quick-notes-vs-photos/), [Bye Bye, Bible App](/blog/bye-bye-bible-app/) and [My Short-Lived Experiment with MacPorts](/blog/macports-experiment/)
+- Changed the "Made with AI" box so it also says when something was censored in a post, and why
+
+### 2026-12-20
+
+- Added photo galleries to posts with many photos in a row, like [Who Do I Think I Am?](/blog/who-do-i-think-i-am/)
+  - Click a photo to see it large, and use the arrow keys or swipe on a phone to flip through
+  - Centered the thumbnails, and four photos show as a 2×2 grid
+- Changed the song in [2020 Year End Review](/blog/2020-year-end-review/) from Spotify to the SoundCloud player
+  - Added the TAXIMAN music video as a player right under the YouTube highlights heading
+- Reduced the space above the first paragraph in Dream BIG and happy kodar posts, so they match the rest of the blog
+- Moved the tags in Dream BIG and happy kodar posts from the bottom up next to the date and reading time, like in the rest of the blog
+- Added the tag [Anniversaries](/tags/anniversaries/) to posts about anniversaries
+- Renamed the tag Happier Trifecta to [Design Your Year](/tags/design-your-year/), the new name of Gretchen Rubin's program, and updated the links to it
+- Added a theme toggle in the header, so you can pick light or dark mode or follow your device's setting
+  - The new theme grows out of the toggle in a circle when you switch
+- Added dark versions of the old blogs' looks
+  - [Happy kodar](/blog/#happy-kodar) turns into the same meadow at night, with stars, a full moon, moonlit dandelions and fireflies
+  - [Dream BIG](/blog/#dream-big) gets dark paper, soft white type and sky-blue links
+- Fixed text and links in the Happy kodar and Dream BIG looks that were too faint to read comfortably
+  - Links in those posts are now underlined, so they don't rely on color alone
+  - Made the happy kodar sky a deeper blue behind the white title, so it's easier to read
 
 ### 2026-12-19
 

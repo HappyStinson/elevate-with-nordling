@@ -7,12 +7,4 @@ layout: layouts/post.njk
 
 <footer class="hk-post-footer">
 	<p>Posted by Happy</p>
-	{%- set hkTags = tags | filterTagList %}
-	{%- if hkTags.length %}
-	<p>Labels:
-		{%- for tag in hkTags %}
-		<a href="/tags/{{ tag | slugify }}/">{{ tag }}</a>{%- if not loop.last %},{% endif %}
-		{%- endfor %}
-	</p>
-	{%- endif %}
 </footer>

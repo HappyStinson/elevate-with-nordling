@@ -1,0 +1,32 @@
+---
+title: Anniversaries
+description: A year-by-year collection of anniversaries and milestones worth celebrating.
+eleventyNavigation:
+  key: "Anniversaries"
+  order: 3
+---
+<h1>Anniversaries</h1>
+
+<p>Things from music, culture, places, people, and everyday life that have a milestone year. These are the ones I celebrated. Each year has its own page with the full list.</p>
+
+{% set anniversaryYear = anniversaries.years | getLatestAnniversaryYear(anniversaries.currentYear) %}
+
+{% if anniversaryYear %}
+<section aria-labelledby="latest-anniversaries">
+	<h2 id="latest-anniversaries">{% if anniversaryYear.year == anniversaries.currentYear %}This year: {% endif %}{{ anniversaryYear.year }}</h2>
+	{% include "anniversary-summary.njk" %}
+	<p><a href="/anniversaries/{{ anniversaryYear.year }}/">See all {{ anniversaryYear.entries | length }} anniversaries in {{ anniversaryYear.year }}</a></p>
+
+	{% set celebratedOnly = true %}
+	{% include "anniversary-list.njk" %}
+</section>
+{% endif %}
+
+<section aria-labelledby="anniversary-archive">
+	<h2 id="anniversary-archive">Year archive</h2>
+	<ul>
+		{% for archiveYear in anniversaries.years %}
+			<li><a href="/anniversaries/{{ archiveYear.year }}/">{{ archiveYear.year }}</a></li>
+		{% endfor %}
+	</ul>
+</section>

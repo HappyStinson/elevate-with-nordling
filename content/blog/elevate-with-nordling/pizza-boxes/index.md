@@ -10,7 +10,7 @@ tags:
 
 *A dream from Stockholm*
 
-I had arranged to meet Robin in Stockholm for dinner. We were in one of the posher parts of the city, somewhere I didn't really feel at home. I sat down by the side of the road to try to find a good place. There were lots of people about and it was fairly cramped, but along the road a man had laid out a table. We could sit down and start eating.
+I had arranged to meet my friend Robin in Stockholm for dinner. We were in one of the posher parts of the city, somewhere I didn't really feel at home. I sat down by the side of the road to try to find a good place. There were lots of people about and it was fairly cramped, but along the road a man had laid out a table. We could sit down and start eating.
 
 Robin didn't seem very happy with the food and asked if we couldn't go to Bromma instead. I explained that it was on the other side of town.
 

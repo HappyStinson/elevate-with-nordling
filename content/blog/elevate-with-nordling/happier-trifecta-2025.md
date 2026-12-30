@@ -4,14 +4,15 @@ description: "Explore my '25 for 25' list of goals for 2025, focusing on persona
 date: 2025-02-23
 tags:
   - Personal Development
-  - Happier Trifecta
+  - Design Your Year
   - Longevity
   - Nordling.xyz
+  - Anniversaries
 ---
 
 ## Introduction
 
-I got the idea of writing a "25 for 2025" list from Gretchen Rubin as part of the [Happier Trifecta](https://gretchenrubin.com/design-your-year-2025/ "Design Your Year 2025"). This trifecta offers different strategies to boost happiness and build habits throughout the year. There’s no one-size-fits-all solution to being happier—these tools allow you to find what works best for you. Whether you feel energized by the clean slate of January 1, prefer to start your aims when it suits you, or need a boost to keep up your resolutions, you can use these strategies at any time. The best time to start is always now.
+I got the idea of writing a "25 for 2025" list from Gretchen Rubin as part of the [Happier Trifecta](https://gretchenrubin.com/design-your-year/) (now called Design Your Year). This trifecta offers different strategies to boost happiness and build habits throughout the year. There’s no one-size-fits-all solution to being happier—these tools allow you to find what works best for you. Whether you feel energized by the clean slate of January 1, prefer to start your aims when it suits you, or need a boost to keep up your resolutions, you can use these strategies at any time. The best time to start is always now.
 
 (January was a bit hectic for me, so I left it until February 23rd to compile this list.)
 

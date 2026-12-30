@@ -1,0 +1,17 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: anniversaries.years
+  size: 1
+  alias: anniversaryYear
+  addAllPagesToCollections: true
+permalink: "/anniversaries/{{ anniversaryYear.year }}/index.html"
+eleventyComputed:
+  title: "Anniversaries in {{ anniversaryYear.year }}"
+  description: "Anniversaries and milestones in {{ anniversaryYear.year }}, and which of them I celebrated."
+---
+<p><a href="/anniversaries/">← All anniversary years</a></p>
+<h1>Anniversaries in {{ anniversaryYear.year }}</h1>
+
+{% include "anniversary-summary.njk" %}
+{% include "anniversary-list.njk" %}

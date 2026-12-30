@@ -46,8 +46,8 @@
 	margin-right: .75em;
 	padding: 0 .5em;
 	border-radius: 1em;
-	background-color: #cbe7b0;
-	color: #3d5f1f;
+	background-color: light-dark(#cbe7b0, #1f3a1f);
+	color: light-dark(#3d5f1f, #b5da8a);
 	font-family: Georgia, "Times New Roman", serif;
 	font-size: .8125em;
 	line-height: 1.6;
@@ -69,9 +69,9 @@
 	align-items: center;
 	margin-right: .75em;
 	padding: 0 .5em;
-	border-left: 3px solid #424242;
-	background-color: #f3f3f3;
-	color: #424242;
+	border-left: 3px solid light-dark(#424242, #6aa9ff);
+	background-color: light-dark(#f3f3f3, #20232a);
+	color: light-dark(#424242, #d6d6d6);
 	font-size: .8125em;
 	font-weight: 300;
 	letter-spacing: -.25px;
