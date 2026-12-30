@@ -11,7 +11,7 @@ Inspired by [Robb Knight](https://rknight.me/log/).
 
 ## 2026-12-20
 
-- Added two posts from the early days of nordling.xyz to the [blog](/blog/): [Places I've Lived](/blog/places-ive-lived/) (2023) and [January 2024](/blog/january-2024/), my first post on this domain
+- Added two posts from the early days of nordling.xyz to the [blog](/blog/): [Places I've Lived](/blog/places-ive-lived/) (2023) and [Weeknotes: January 2024](/blog/weeknotes-january-2024/), my first post on this domain
 - Added footnotes to posts, listed at the end of the post with links back to the text
 - Added an "Updated" date to posts that have changed since they were first published, like [Places I've Lived](/blog/places-ive-lived/)
 
