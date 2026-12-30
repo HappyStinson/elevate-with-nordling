@@ -252,6 +252,7 @@
       "originYear": 1956,
       "anniversaryOf": "launch",
       "category": "Food & drink",
+      "note": "I bought the anniversary bottle for my collection.",
       "celebrated": true,
       "links": [
         {
@@ -323,11 +324,11 @@
       "category": "Places"
     },
     {
-      "name": "Dancing Queen",
+      "name": "Arrival by ABBA",
       "originYear": 1976,
-      "anniversaryOf": "single release",
+      "anniversaryOf": "album release",
       "category": "Music",
-      "note": "Also on the album Arrival, released the same year."
+      "note": "The album with Dancing Queen."
     },
     {
       "name": "Klöverbladet",
@@ -353,13 +354,7 @@
       "name": "Rocky",
       "originYear": 1976,
       "anniversaryOf": "film release",
-      "category": "Film & TV",
-      "links": [
-        {
-          "label": "I Play Rocky",
-          "url": "https://en.wikipedia.org/wiki/I_Play_Rocky"
-        }
-      ]
+      "category": "Film & TV"
     },
     {
       "name": "The Year Was 1976 (Året var 1976)",
@@ -383,7 +378,7 @@
       "name": "Öhlins",
       "originYear": 1976,
       "anniversaryOf": "founding",
-      "category": "Vehicles"
+      "category": "Brands"
     },
     {
       "name": "Europe, The Final Countdown",
@@ -764,7 +759,8 @@
       "name": "Let's Dance (Swedish TV series)",
       "originYear": 2006,
       "anniversaryOf": "first broadcast",
-      "category": "Film & TV"
+      "category": "Film & TV",
+      "note": "Sweden's version of Dancing with the Stars."
     },
     {
       "name": "Stadium Arcadium by Red Hot Chili Peppers",
@@ -868,7 +864,14 @@
       "originYear": 2016,
       "anniversaryOf": "start",
       "category": "Personal",
-      "note": "I also became friends with Atanas."
+      "note": "I merged all my school assignments into a monorepo and upgraded the console apps to .NET 11. The course is also where I became friends with Atanas.",
+      "celebrated": true,
+      "links": [
+        {
+          "label": "The assignments on GitHub",
+          "url": "https://github.com/HappyStinson/lexicon"
+        }
+      ]
     },
     {
       "name": "The Bible in a Year",
