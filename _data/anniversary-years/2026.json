@@ -1,0 +1,909 @@
+{
+  "entries": [
+    {
+      "name": "Saint Francis of Assisi",
+      "originYear": 1226,
+      "anniversaryOf": "death",
+      "category": "People",
+      "date": "October 4 (feast day)"
+    },
+    {
+      "name": "The Royal Court Orchestra (Kungliga Hovkapellet)",
+      "originYear": 1526,
+      "anniversaryOf": "founding",
+      "category": "Music"
+    },
+    {
+      "name": "Le nozze di Figaro",
+      "originYear": 1786,
+      "anniversaryOf": "premiere",
+      "category": "Operas",
+      "note": "My first opera. I watched it at home.",
+      "celebrated": true,
+      "links": [
+        {
+          "label": "I mentioned it in Workaholic",
+          "url": "https://nordling.xyz/blog/workaholic/"
+        }
+      ]
+    },
+    {
+      "name": "Holland Kroon",
+      "originYear": 1831,
+      "anniversaryOf": "founding",
+      "category": "Food & drink",
+      "note": "I ate their Edam cheese at Christmas. Yummy!",
+      "celebrated": true
+    },
+    {
+      "name": "Underberg",
+      "originYear": 1846,
+      "anniversaryOf": "founding",
+      "category": "Food & drink"
+    },
+    {
+      "name": "Gotland Folk High School (Gotlands folkhögskola)",
+      "originYear": 1876,
+      "anniversaryOf": "founding",
+      "category": "Education"
+    },
+    {
+      "name": "Gustav Mahler completes his Symphony No. 3",
+      "originYear": 1896,
+      "anniversaryOf": "completion",
+      "category": "Music"
+    },
+    {
+      "name": "Royal Stockholm Philharmonic Orchestra (Kungliga Filharmonikerna)",
+      "originYear": 1901,
+      "anniversaryOf": "the first plans",
+      "category": "Music",
+      "note": "Founded in 1902, but celebrating 125 years during the 2026/27 season."
+    },
+    {
+      "name": "Stockholm Sailing Club (Stockholms Segelklubb)",
+      "originYear": 1901,
+      "anniversaryOf": "founding",
+      "category": "Organizations",
+      "date": "August 25",
+      "note": "I noticed the celebration too late; it clashed with my Budapest trip."
+    },
+    {
+      "name": "Flygt",
+      "originYear": 1901,
+      "anniversaryOf": "founding",
+      "category": "Brands",
+      "celebrated": true
+    },
+    {
+      "name": "Dmitri Shostakovich",
+      "originYear": 1906,
+      "anniversaryOf": "birth",
+      "category": "People"
+    },
+    {
+      "name": "Sofia Church",
+      "originYear": 1906,
+      "anniversaryOf": "consecration",
+      "category": "Places"
+    },
+    {
+      "name": "Blåsarsymfonikerna",
+      "originYear": 1906,
+      "anniversaryOf": "founding",
+      "category": "Music",
+      "links": [
+        {
+          "label": "About the orchestra",
+          "url": "https://blasarsymfonikerna.se/om-oss/"
+        }
+      ]
+    },
+    {
+      "name": "Stockholm Concert Hall (Konserthuset)",
+      "originYear": 1926,
+      "anniversaryOf": "opening",
+      "category": "Places",
+      "note": "I was at the anniversary concert in April.",
+      "celebrated": true,
+      "links": [
+        {
+          "label": "Centenary",
+          "url": "https://www.konserthuset.se/konserthuset-100-ar/"
+        },
+        {
+          "label": "Welcome to the centenarian",
+          "url": "https://www.konserthuset.se/konserthuset-100-ar/valkommen-till-100-aringen"
+        }
+      ]
+    },
+    {
+      "name": "Södergården, Götgatan 37",
+      "originYear": 1926,
+      "anniversaryOf": "opening",
+      "category": "Places"
+    },
+    {
+      "name": "The first Michelin star",
+      "originYear": 1926,
+      "anniversaryOf": "award",
+      "category": "Food & drink"
+    },
+    {
+      "name": "Ducati",
+      "originYear": 1926,
+      "anniversaryOf": "founding",
+      "category": "Brands",
+      "links": [
+        {
+          "label": "Ducati centenary",
+          "url": "https://www.ducati.com/us/en/ducati100"
+        },
+        {
+          "label": "Ducati's history and centenary plans",
+          "url": "https://motorbikemad.com/blogs/press/ducati-turns-100-in-2026-the-full-history-and-centenary-plans-at-misano"
+        }
+      ]
+    },
+    {
+      "name": "Swedish Air Force (Flygvapnet)",
+      "originYear": 1926,
+      "anniversaryOf": "founding",
+      "category": "Organizations",
+      "links": [
+        {
+          "label": "Swedish Armed Forces article",
+          "url": "https://www.forsvarsmakten.se/aktuellt/nyheter/flygvapnet-firar-100-ar/"
+        }
+      ]
+    },
+    {
+      "name": "Mel Brooks",
+      "originYear": 1926,
+      "anniversaryOf": "birth",
+      "category": "People"
+    },
+    {
+      "name": "David Attenborough",
+      "originYear": 1926,
+      "anniversaryOf": "birth",
+      "category": "People"
+    },
+    {
+      "name": "Lisa Elmqvist",
+      "originYear": 1926,
+      "anniversaryOf": "founding",
+      "category": "Food & drink"
+    },
+    {
+      "name": "Lyckoslanten",
+      "originYear": 1926,
+      "anniversaryOf": "first issue",
+      "category": "Publications",
+      "date": "October 30",
+      "links": [
+        {
+          "label": "About Lyckoslanten",
+          "url": "https://en.wikipedia.org/wiki/Lyckoslanten"
+        }
+      ]
+    },
+    {
+      "name": "Confiserie Thijs",
+      "originYear": 1931,
+      "anniversaryOf": "founding",
+      "category": "Food & drink",
+      "note": "Belgian candy. I ate their licorice lollipops, which came in my Advent calendar.",
+      "celebrated": true
+    },
+    {
+      "name": "UNICA (Union Internationale du Cinéma)",
+      "originYear": 1931,
+      "anniversaryOf": "the first international competition",
+      "category": "Organizations",
+      "note": "A competition for amateur film. The organization itself was founded in 1937."
+    },
+    {
+      "name": "The Phantom",
+      "originYear": 1936,
+      "anniversaryOf": "first comic strip",
+      "category": "Books",
+      "note": "Known as Fantomen in Sweden. The film from 1996 has an anniversary too."
+    },
+    {
+      "name": "Steven Spielberg",
+      "originYear": 1946,
+      "anniversaryOf": "birth",
+      "category": "People",
+      "date": "December 18"
+    },
+    {
+      "name": "Sven-Ingvars",
+      "originYear": 1956,
+      "anniversaryOf": "formation",
+      "category": "Music"
+    },
+    {
+      "name": "Ted Gärdestad",
+      "originYear": 1956,
+      "anniversaryOf": "birth",
+      "category": "People",
+      "links": [
+        {
+          "label": "Tribute concert",
+          "url": "https://www.berwaldhallen.se/konsert/en-hyllningskonsert-till-ted-gardestad-70-ar"
+        }
+      ]
+    },
+    {
+      "name": "Ving",
+      "originYear": 1956,
+      "anniversaryOf": "founding",
+      "category": "Brands"
+    },
+    {
+      "name": "Alfa Romeo Club Svezia",
+      "originYear": 1956,
+      "anniversaryOf": "founding",
+      "category": "Organizations",
+      "note": "Dad and I celebrated the club at Gärdet in Stockholm, and a photo of us ended up in Klöverbladet. So now it's immortalized.",
+      "celebrated": true
+    },
+    {
+      "name": "Felix ketchup",
+      "originYear": 1956,
+      "anniversaryOf": "launch",
+      "category": "Food & drink",
+      "note": "I bought the anniversary bottle for my collection.",
+      "celebrated": true,
+      "links": [
+        {
+          "label": "Felix ketchup's 70th anniversary",
+          "url": "https://www.felix.se/felix-ketchup-70ar/"
+        }
+      ]
+    },
+    {
+      "name": "Eurovision Song Contest",
+      "originYear": 1956,
+      "anniversaryOf": "first contest",
+      "category": "Music",
+      "links": [
+        {
+          "label": "70th anniversary celebration",
+          "url": "https://www.eurovision.com/stories/eurovision-marks-70th-anniversary-with-global-celebration/"
+        }
+      ]
+    },
+    {
+      "name": "Hägges",
+      "originYear": 1956,
+      "anniversaryOf": "founding",
+      "category": "Food & drink",
+      "note": "Swedish fika tradition and innovation. I ate their muffins that tasted like soft gingerbread.",
+      "celebrated": true
+    },
+    {
+      "name": "Kalaspuffar",
+      "originYear": 1966,
+      "anniversaryOf": "launch",
+      "category": "Food & drink",
+      "links": [
+        {
+          "label": "Kalaspuffar",
+          "url": "https://www.kalaspuffar.se/"
+        }
+      ]
+    },
+    {
+      "name": "Bamse",
+      "originYear": 1966,
+      "anniversaryOf": "first publication",
+      "category": "Books"
+    },
+    {
+      "name": "Carola",
+      "originYear": 1966,
+      "anniversaryOf": "birth",
+      "category": "People",
+      "links": [
+        {
+          "label": "Carola film",
+          "url": "https://triart.se/film/carola"
+        }
+      ]
+    },
+    {
+      "name": "Dirty Deeds Done Dirt Cheap by AC/DC",
+      "originYear": 1976,
+      "anniversaryOf": "album release",
+      "category": "Music"
+    },
+    {
+      "name": "Folkoperan",
+      "originYear": 1976,
+      "anniversaryOf": "founding",
+      "category": "Places"
+    },
+    {
+      "name": "Arrival by ABBA",
+      "originYear": 1976,
+      "anniversaryOf": "album release",
+      "category": "Music",
+      "note": "The album with Dancing Queen."
+    },
+    {
+      "name": "Klöverbladet",
+      "originYear": 1976,
+      "anniversaryOf": "first issue",
+      "category": "Publications",
+      "note": "A photo of me and Dad from the Alfa Romeo Club Svezia celebration ended up in it.",
+      "celebrated": true
+    },
+    {
+      "name": "Jack by Ulf Lundell",
+      "originYear": 1976,
+      "anniversaryOf": "novel publication",
+      "category": "Books"
+    },
+    {
+      "name": "Hotel California by Eagles",
+      "originYear": 1976,
+      "anniversaryOf": "album release",
+      "category": "Music"
+    },
+    {
+      "name": "Rocky",
+      "originYear": 1976,
+      "anniversaryOf": "film release",
+      "category": "Film & TV"
+    },
+    {
+      "name": "Turnstiles by Billy Joel",
+      "originYear": 1976,
+      "anniversaryOf": "album release",
+      "category": "Music"
+    },
+    {
+      "name": "Öhlins",
+      "originYear": 1976,
+      "anniversaryOf": "founding",
+      "category": "Brands"
+    },
+    {
+      "name": "The Final Countdown by Europe",
+      "originYear": 1986,
+      "anniversaryOf": "single release",
+      "category": "Music"
+    },
+    {
+      "name": "Canelloni, Macaroni by Lasse Holm",
+      "originYear": 1986,
+      "anniversaryOf": "single release",
+      "category": "Music",
+      "celebrated": true
+    },
+    {
+      "name": "The Legend of Zelda",
+      "originYear": 1986,
+      "anniversaryOf": "first game release",
+      "category": "Games",
+      "note": "A 40th anniversary worth celebrating in Hyrule style.",
+      "links": [
+        {
+          "label": "40th anniversary ideas",
+          "url": "https://www.creativebloq.com/entertainment/celebrate-the-legend-of-zeldas-40th-anniversary-with-these-heroic-goodies"
+        }
+      ]
+    },
+    {
+      "name": "Top Gun",
+      "originYear": 1986,
+      "anniversaryOf": "film release",
+      "category": "Film & TV"
+    },
+    {
+      "name": "Mälaren Runt",
+      "originYear": 1986,
+      "anniversaryOf": "first event",
+      "category": "Sport"
+    },
+    {
+      "name": "Igor Sport Söder",
+      "originYear": 1986,
+      "anniversaryOf": "founding",
+      "category": "Brands"
+    },
+    {
+      "name": "Macken",
+      "originYear": 1986,
+      "anniversaryOf": "TV premiere",
+      "category": "Film & TV",
+      "links": [
+        {
+          "label": "Macken",
+          "url": "https://sv.wikipedia.org/wiki/Macken"
+        }
+      ]
+    },
+    {
+      "name": "OGAE Song Contest",
+      "originYear": 1986,
+      "anniversaryOf": "first contest",
+      "category": "Music",
+      "note": "OGAE's oldest song contest.",
+      "links": [
+        {
+          "label": "OGAE Song Contest 2026",
+          "url": "https://melodifestivalklubben.se/ogae-song-contest-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Sången dom spelar när filmen är slut by Peter LeMarc",
+      "originYear": 1991,
+      "anniversaryOf": "album release",
+      "category": "Music",
+      "note": "Listened to it. Little Willie John is the best song.",
+      "celebrated": true
+    },
+    {
+      "name": "Lean Into It by Mr. Big",
+      "originYear": 1991,
+      "anniversaryOf": "album release",
+      "category": "Music",
+      "note": "Listened to it on December 20. The best song is still To Be With You, but I discovered another banger: Green-Tinted Sixties Mind.",
+      "celebrated": true
+    },
+    {
+      "name": "Nevermind by Nirvana",
+      "originYear": 1991,
+      "anniversaryOf": "album release",
+      "category": "Music",
+      "note": "One of my favorites from my youth, and I never get tired of it. I own it on CD.",
+      "celebrated": true
+    },
+    {
+      "name": "Robin Hood: Prince of Thieves",
+      "originYear": 1991,
+      "anniversaryOf": "film release",
+      "category": "Film & TV",
+      "note": "The one with Kevin Costner. One of two Robin Hood films that year."
+    },
+    {
+      "name": "Robin Hood",
+      "originYear": 1991,
+      "anniversaryOf": "film release",
+      "category": "Film & TV",
+      "note": "The one with Patrick Bergin. One of two Robin Hood films that year."
+    },
+    {
+      "name": "Kingpin",
+      "originYear": 1996,
+      "anniversaryOf": "film release",
+      "category": "Film & TV"
+    },
+    {
+      "name": "Scream",
+      "originYear": 1996,
+      "anniversaryOf": "film release",
+      "category": "Film & TV",
+      "note": "I watched all seven movies since I liked them a lot.",
+      "celebrated": true
+    },
+    {
+      "name": "Redline Recordings",
+      "originYear": 1996,
+      "anniversaryOf": "founding",
+      "category": "Music",
+      "note": "A biography, Mejor Futuro, about the Salazar Brothers behind Redline Recordings and the studio was published by Natur & Kultur on November 6."
+    },
+    {
+      "name": "Pärsons",
+      "originYear": 1996,
+      "anniversaryOf": "founding",
+      "category": "Food & drink",
+      "note": "I ate their smoked turkey on my sandwiches.",
+      "celebrated": true
+    },
+    {
+      "name": "J. Lindeberg",
+      "originYear": 1996,
+      "anniversaryOf": "founding",
+      "category": "Brands"
+    },
+    {
+      "name": "Sabrina the Teenage Witch",
+      "originYear": 1996,
+      "anniversaryOf": "film and pilot premiere",
+      "category": "Film & TV"
+    },
+    {
+      "name": "Junibacken",
+      "originYear": 1996,
+      "anniversaryOf": "opening",
+      "category": "Places",
+      "links": [
+        {
+          "label": "Junibacken anniversary",
+          "url": "https://www.junibacken.se/upplevelse/jubileum/"
+        }
+      ]
+    },
+    {
+      "name": "Sanna Nielsen",
+      "originYear": 1996,
+      "anniversaryOf": "artist debut",
+      "category": "Music",
+      "note": "I saw her anniversary concert at Konserthuset. Really good!",
+      "celebrated": true
+    },
+    {
+      "name": "Load by Metallica",
+      "originYear": 1996,
+      "anniversaryOf": "album release",
+      "category": "Music"
+    },
+    {
+      "name": "The Score by Fugees",
+      "originYear": 1996,
+      "anniversaryOf": "album release",
+      "category": "Music"
+    },
+    {
+      "name": "Spice by Spice Girls",
+      "originYear": 1996,
+      "anniversaryOf": "album release",
+      "category": "Music"
+    },
+    {
+      "name": "Fargo",
+      "originYear": 1996,
+      "anniversaryOf": "film release",
+      "category": "Film & TV"
+    },
+    {
+      "name": "Trainspotting",
+      "originYear": 1996,
+      "anniversaryOf": "film release",
+      "category": "Film & TV"
+    },
+    {
+      "name": "Allerum Präst",
+      "originYear": 1996,
+      "anniversaryOf": "launch",
+      "category": "Food & drink"
+    },
+    {
+      "name": "Marsvinsholms Herrgård",
+      "originYear": 1996,
+      "anniversaryOf": "launch",
+      "category": "Food & drink",
+      "note": "A cheese from the same makers as Allerum Präst."
+    },
+    {
+      "name": "The Phantom (film)",
+      "originYear": 1996,
+      "anniversaryOf": "film release",
+      "category": "Film & TV"
+    },
+    {
+      "name": "William Shakespeare's Romeo + Juliet",
+      "originYear": 1996,
+      "anniversaryOf": "film release",
+      "category": "Film & TV",
+      "note": "Baz Luhrmann's film. I'm celebrating in 2027 by watching it in concert!",
+      "links": [
+        {
+          "label": "Romeo + Juliet in concert",
+          "url": "https://www.romeoandjulietinconcert.com/"
+        }
+      ]
+    },
+    {
+      "name": "Sen kväll med Luuk",
+      "originYear": 1996,
+      "anniversaryOf": "TV premiere",
+      "category": "Film & TV",
+      "note": "TV4 made a new programme about it."
+    },
+    {
+      "name": "Usling by Sinn Fenn",
+      "originYear": 1996,
+      "anniversaryOf": "album release",
+      "category": "Music"
+    },
+    {
+      "name": "Hey Man by Mr. Big",
+      "originYear": 1996,
+      "anniversaryOf": "album release",
+      "category": "Music"
+    },
+    {
+      "name": "Uppdrag granskning",
+      "originYear": 2001,
+      "anniversaryOf": "TV premiere",
+      "category": "Film & TV",
+      "links": [
+        {
+          "label": "25 years of Uppdrag granskning",
+          "url": "https://www.svtplay.se/video/edPymxQ/uppdrag-granskning-25-ar/1-25-ar-av-dalig-stamning"
+        }
+      ]
+    },
+    {
+      "name": "Jernhusen",
+      "originYear": 2001,
+      "anniversaryOf": "founding",
+      "category": "Brands",
+      "note": "I used the discount booklet to eat at Taco Bar.",
+      "celebrated": true
+    },
+    {
+      "name": "Wikipedia",
+      "originYear": 2001,
+      "anniversaryOf": "launch",
+      "category": "Websites",
+      "links": [
+        {
+          "label": "Wikipedia 25",
+          "url": "https://wikimediafoundation.org/wikipedia25"
+        },
+        {
+          "label": "Wikipedia mascot",
+          "url": "https://wikimediafoundation.org/wikipedia25/wikipedia-mascot"
+        }
+      ]
+    },
+    {
+      "name": "Harry Potter and the Philosopher's Stone",
+      "originYear": 2001,
+      "anniversaryOf": "film release",
+      "category": "Film & TV",
+      "links": [
+        {
+          "label": "25 years of film magic",
+          "url": "https://www.harrypotter.com/news/celebrate-25-years-of-harry-potter-and-the-philosophers-stone-film-magic"
+        }
+      ]
+    },
+    {
+      "name": "The Fast and the Furious",
+      "originYear": 2001,
+      "anniversaryOf": "film release",
+      "category": "Film & TV",
+      "links": [
+        {
+          "label": "The Fast and the Furious",
+          "url": "https://en.wikipedia.org/wiki/The_Fast_and_the_Furious_(2001_film)"
+        }
+      ]
+    },
+    {
+      "name": "Johnossi by Johnossi",
+      "originYear": 2006,
+      "anniversaryOf": "album release",
+      "category": "Music"
+    },
+    {
+      "name": "Nordic Game Jam",
+      "originYear": 2006,
+      "anniversaryOf": "first event",
+      "category": "Games",
+      "note": "Also 10 years since I went there.",
+      "links": [
+        {
+          "label": "Nordic Game Jam",
+          "url": "https://nordicgamejam.com/"
+        }
+      ]
+    },
+    {
+      "name": "Linux Mint",
+      "originYear": 2006,
+      "anniversaryOf": "first release",
+      "category": "Technology"
+    },
+    {
+      "name": "The Devil Wears Prada",
+      "originYear": 2006,
+      "anniversaryOf": "film release",
+      "category": "Film & TV"
+    },
+    {
+      "name": "Lordi wins Eurovision",
+      "originYear": 2006,
+      "anniversaryOf": "Eurovision win",
+      "category": "Music"
+    },
+    {
+      "name": "Daughtry by Daughtry",
+      "originYear": 2006,
+      "anniversaryOf": "album release",
+      "category": "Music"
+    },
+    {
+      "name": "Amida Kolgrill, Folkungagatan",
+      "originYear": 2006,
+      "anniversaryOf": "opening",
+      "category": "Food & drink"
+    },
+    {
+      "name": "The Black Parade by My Chemical Romance",
+      "originYear": 2006,
+      "anniversaryOf": "album release",
+      "category": "Music"
+    },
+    {
+      "name": "Mycket väsen för ingenting by [ingenting]",
+      "originYear": 2006,
+      "anniversaryOf": "album release",
+      "category": "Music",
+      "note": "The indie band [ingenting] released the album on vinyl for the first time and celebrated with a release party at Debaser Strand on December 4."
+    },
+    {
+      "name": "Boten Anna by Basshunter",
+      "originYear": 2006,
+      "anniversaryOf": "single release",
+      "category": "Music"
+    },
+    {
+      "name": "Let's Dance",
+      "originYear": 2006,
+      "anniversaryOf": "TV premiere",
+      "category": "Film & TV",
+      "note": "Sweden's version of Dancing with the Stars."
+    },
+    {
+      "name": "Stadium Arcadium by Red Hot Chili Peppers",
+      "originYear": 2006,
+      "anniversaryOf": "album release",
+      "category": "Music"
+    },
+    {
+      "name": "CSS Naked Day",
+      "originYear": 2006,
+      "anniversaryOf": "first event",
+      "category": "Websites",
+      "date": "April 9",
+      "links": [
+        {
+          "label": "CSS Naked Day (in Swedish)",
+          "url": "https://temadagar.se/css-naked-day/"
+        }
+      ]
+    },
+    {
+      "name": "Uncommon Life by Tony Dungy",
+      "originYear": 2011,
+      "anniversaryOf": "book publication",
+      "category": "Books",
+      "note": "A book I found while walking in Brisbane. I read a page in it whenever I can."
+    },
+    {
+      "name": "Game of Thrones",
+      "originYear": 2011,
+      "anniversaryOf": "TV premiere",
+      "category": "Film & TV",
+      "note": "I watched some episodes for the first time.",
+      "celebrated": true
+    },
+    {
+      "name": "Mamma Mia! The Party",
+      "originYear": 2016,
+      "anniversaryOf": "opening",
+      "category": "Places"
+    },
+    {
+      "name": "Franky's, Vasagatan",
+      "originYear": 2016,
+      "anniversaryOf": "opening",
+      "category": "Food & drink",
+      "note": "🍔"
+    },
+    {
+      "name": "La La Land",
+      "originYear": 2016,
+      "anniversaryOf": "film release",
+      "category": "Film & TV"
+    },
+    {
+      "name": "Sing Street",
+      "originYear": 2016,
+      "anniversaryOf": "film release",
+      "category": "Film & TV"
+    },
+    {
+      "name": "Fleabag",
+      "originYear": 2016,
+      "anniversaryOf": "TV premiere",
+      "category": "Film & TV"
+    },
+    {
+      "name": "Dekonstruktiv Kritik",
+      "originYear": 2016,
+      "anniversaryOf": "podcast launch",
+      "category": "Podcasts",
+      "note": "I sent a donation to support continued deconstruction.",
+      "celebrated": true
+    },
+    {
+      "name": "My Kawasaki GPZ 600",
+      "originYear": 2016,
+      "anniversaryOf": "purchase",
+      "category": "Personal",
+      "note": "I bought it from dad's friend Jonny."
+    },
+    {
+      "name": "ASP.NET Core 1.0",
+      "originYear": 2016,
+      "anniversaryOf": "first release",
+      "category": "Technology",
+      "note": "The first fully cross-platform and modular version."
+    },
+    {
+      "name": "My Trakt account",
+      "originYear": 2016,
+      "anniversaryOf": "sign-up",
+      "category": "Personal"
+    },
+    {
+      "name": "Den tunna tråden by Peter LeMarc",
+      "originYear": 2016,
+      "anniversaryOf": "album release",
+      "category": "Music"
+    },
+    {
+      "name": "Deadpool",
+      "originYear": 2016,
+      "anniversaryOf": "film release",
+      "category": "Film & TV"
+    },
+    {
+      "name": "My course at Lexicon",
+      "originYear": 2016,
+      "anniversaryOf": "start",
+      "category": "Personal",
+      "note": "I merged all my school assignments into a monorepo and upgraded the console apps to .NET 11.",
+      "celebrated": true,
+      "links": [
+        {
+          "label": "The assignments on GitHub",
+          "url": "https://github.com/HappyStinson/lexicon"
+        }
+      ]
+    },
+    {
+      "name": "My friendship with Atanas",
+      "originYear": 2016,
+      "anniversaryOf": "we met at Lexicon",
+      "category": "Personal",
+      "note": "Among other things, we celebrated with a day at Skansen and by joining the Norwegians in the May 17 parade.",
+      "celebrated": true
+    },
+    {
+      "name": "Naked Attraction",
+      "originYear": 2016,
+      "anniversaryOf": "TV premiere",
+      "category": "Film & TV"
+    },
+    {
+      "name": "The Bible in a Year",
+      "originYear": 2021,
+      "anniversaryOf": "podcast launch",
+      "category": "Podcasts"
+    }
+  ],
+  "milestones": [
+    {
+      "name": "Lewis Hamilton and 400 Formula One Grands Prix",
+      "category": "Sport",
+      "note": "Achieved at Interlagos."
+    },
+    {
+      "name": "The 60th O-Ringen",
+      "category": "Sport",
+      "note": "The orienteering event was held in Gothenburg. I've signed up for my first O-Ringen, in Stockholm in 2027."
+    }
+  ]
+}

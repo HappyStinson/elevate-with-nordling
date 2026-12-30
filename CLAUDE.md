@@ -38,6 +38,7 @@ Every new feature or user-visible change updates the public changelog in the sam
 
 ## Writing posts
 
+- To turn a text from Ras (usually in Swedish) into a post in English, use the `translate-post` skill in `.claude/skills/translate-post/`. Its `voice.md` describes how Ras writes. Follow it for any English text in Ras's name, and update it when Ras corrects the tone.
 - Front matter: `title`, `description`, `date` (`YYYY-MM-DD`) and `tags`. Every post needs a real `description` (one or two sentences; it becomes the page's meta description, which search engines and link previews show). Never leave a placeholder like `change me`.
 - When AI helped with a post (writing, translation, images), add `aiNote: "…"` to the front matter: one or two sentences in first person on how. `layouts/post.njk` shows it in a shared "Made with AI" box under the post (`_includes/ai-note.njk`, `css/ai-note.css`). Don't write the disclosure into the post text itself.
 - Use `draft: true` to keep a post out of production builds. It still shows locally with "(draft)" added to the title.
@@ -49,6 +50,10 @@ Every new feature or user-visible change updates the public changelog in the sam
 - Every image's alt text is unique on the whole site, also in a row of similar photos: describe what sets this one apart.
 - Emphasis: `*italic*` and `**bold**`, never underscores. It's the style most posts already use, and asterisks also work inside a word.
 - Swedish in English text: write å, ä and ö as they are (the site is UTF-8). Wrap Swedish words, phrases and titles of Swedish works in `<span lang="sv">…</span>` so screen readers pronounce them in Swedish, e.g. `<span lang="sv">*Håll Sverige Rent*</span>`. Markdown inside the span still works. Names of people, places, clubs and races don't need it.
+
+## Anniversaries
+
+The [Anniversaries](https://nordling.xyz/anniversaries/) page lists things with a milestone year and which of them Ras celebrated. The data is one file per year, `_data/anniversary-years/<YYYY>.json`. Before adding, changing or marking anniversaries, or starting a new year, use the `anniversaries` skill in `.claude/skills/anniversaries/`. It has the fields, the rules and how to turn Ras's messy notes into entries.
 
 ## Style conventions
 

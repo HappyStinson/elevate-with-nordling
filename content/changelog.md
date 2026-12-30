@@ -9,7 +9,25 @@ I thought about using Semantic Versioning but since I'm the sole maintainer I'd 
 
 Inspired by [Robb Knight](https://rknight.me/log/).
 
-## 2026-12-20
+## 2026-12-30
+
+- Added a page for [Anniversaries](/anniversaries/): music, places, people and other things with a milestone year, and which of them I celebrated
+  - Each year gets its own page and stays available as an archive, starting with [2026](/anniversaries/2026/)
+- Added links to the [source code](https://github.com/HappyStinson/elevate-with-nordling) and my [Claude skills](https://github.com/HappyStinson/elevate-with-nordling/tree/main/.claude/skills) in the footer, so they're easy to find
+- Fixed the source code link on the [About](/about/) page, which went to the repo of an older version of the site
+- Upgraded Eleventy to [v3.2](https://github.com/11ty/buildawesome/releases/tag/v3.2.0), which fixes security warnings in its dependencies and has fewer of them
+
+### 2026-12-29
+
+- Added 28 posts from November 2025 to December 2026, most of them translated from my Swedish notes and drafts
+  - Weeknotes, a new kind of post about how my weeks have been: [March](/blog/weeknotes-march-2026/), [April](/blog/weeknotes-april-2026/), [May to July](/blog/weeknotes-may-to-july-2026/), [September and October](/blog/weeknotes-september-and-october-2026/) and [November and December](/blog/weeknotes-november-and-december-2026/)
+  - Trains and trips: [Killing Time at Malmö Central](/blog/killing-time-at-malmo-central/), [Look Out the Window](/blog/look-out-the-window/) and [Älmhult and Back](/blog/almhult-and-back/)
+  - Life: [The First Snow](/blog/the-first-snow/), [Workaholic](/blog/workaholic/), [Year of the Horse](/blog/year-of-the-horse/), [32 Mantras for the Year of the Fire Horse](/blog/mantras-2026/), [Learning to Say No](/blog/learning-to-say-no/), [Vasaloppet Nerves](/blog/vasaloppet-nerves/), [What Makes Me Happy](/blog/what-makes-me-happy/), [It Feels Like Life Is Running Away from Me](/blog/life-is-running-away/), [They Know Something I Don't](/blog/they-know-something-i-dont/) and [I Almost Bought a Porsche 944 Race Car](/blog/almost-bought-a-porsche-944/)
+  - Music and outings: [The Dahmers at Nalen Klubb](/blog/the-dahmers-at-nalen/), [10 Reasons Why the 80s Were the Best Decade in Music](/blog/best-of-the-80s/), [Taylor Swift Is My Latest Obsession](/blog/taylor-swift-obsession/), [Open House Stockholm 2026](/blog/open-house-stockholm-2026/), [My Taste in Music from A to Z](/blog/my-taste-in-music/) and [I Want to Write a TISM Musical](/blog/the-tism-musical/)
+  - Digital tools: [Done Beepin'](/blog/done-beepin/), [Quick Notes vs. Photos](/blog/quick-notes-vs-photos/), [Bye Bye, Bible App](/blog/bye-bye-bible-app/) and [My Short-Lived Experiment with MacPorts](/blog/macports-experiment/)
+- Changed the "Made with AI" box so it also says when something was censored in a post, and why
+
+### 2026-12-20
 
 - Added photo galleries to posts with many photos in a row, like [Who Do I Think I Am?](/blog/who-do-i-think-i-am/)
   - Click a photo to see it large, and use the arrow keys or swipe on a phone to flip through
