@@ -17,7 +17,15 @@
       "name": "Le nozze di Figaro",
       "originYear": 1786,
       "anniversaryOf": "premiere",
-      "category": "Operas"
+      "category": "Operas",
+      "note": "My first opera. I watched it at home.",
+      "celebrated": true,
+      "links": [
+        {
+          "label": "I mentioned it in Workaholic",
+          "url": "https://nordling.xyz/blog/workaholic/"
+        }
+      ]
     },
     {
       "name": "Underberg",
@@ -185,7 +193,8 @@
       "originYear": 1931,
       "anniversaryOf": "founding",
       "category": "Food & drink",
-      "note": "Belgian candy."
+      "note": "Belgian candy. I ate their licorice lollipops, which came in my Advent calendar.",
+      "celebrated": true
     },
     {
       "name": "UNICA (Union Internationale du Cinéma)",
@@ -269,7 +278,8 @@
       "originYear": 1956,
       "anniversaryOf": "founding",
       "category": "Food & drink",
-      "note": "Swedish fika tradition and innovation."
+      "note": "Swedish fika tradition and innovation. I ate their muffins that tasted like soft gingerbread.",
+      "celebrated": true
     },
     {
       "name": "Kalaspuffar",
@@ -512,7 +522,8 @@
       "originYear": 1996,
       "anniversaryOf": "origin",
       "category": "Food & drink",
-      "note": "Not sure, but I must have eaten several packs of smoked turkey this year."
+      "note": "I ate their smoked turkey on my sandwiches.",
+      "celebrated": true
     },
     {
       "name": "J. Lindeberg",
@@ -825,7 +836,9 @@
       "name": "Dekonstruktiv Kritik",
       "originYear": 2016,
       "anniversaryOf": "podcast launch",
-      "category": "Podcasts"
+      "category": "Podcasts",
+      "note": "I sent a donation to support continued deconstruction.",
+      "celebrated": true
     },
     {
       "name": "My Kawasaki GPZ 600",

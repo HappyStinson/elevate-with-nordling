@@ -53,7 +53,7 @@ Every new feature or user-visible change updates the public changelog in the sam
 
 ## Anniversaries
 
-The [Anniversaries](https://nordling.xyz/anniversaries/) page lists things with a milestone year and which of them Ras celebrated. To update it, edit the year's data file. No template changes are needed.
+The [Anniversaries](https://nordling.xyz/anniversaries/) page lists things with a milestone year and which of them Ras celebrated. To update it, edit the year's data file. No template changes are needed. `/anniversaries/` shows only the celebrated ones, and each year page shows the full list.
 
 - **Data:** one file per year, `_data/anniversary-years/<YYYY>.json`, with `entries` and optional `milestones`. `_data/anniversaries.js` reads every file and stops the build with a message if a field is missing, misspelled or has the wrong type.
 - **Entry:** `name`, `originYear` (number), `anniversaryOf` and `category` are required. `date` (text, e.g. `"October 4"`), `note`, `celebrated` and `links` (`label` and `url`) are optional. `anniversaryOf` finishes the sentence "50 years since …", e.g. `"album release"`.

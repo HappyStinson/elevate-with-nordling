@@ -1,6 +1,11 @@
 <style>{% include "css/anniversaries.css" %}</style>
 
-{% for group in anniversaryYear.entries | groupAnniversaries(anniversaryYear.year) %}
+{#- Set celebratedOnly to leave out everything that wasn't celebrated #}
+{% set shownEntries = anniversaryYear.entries %}
+{% if celebratedOnly %}
+	{% set shownEntries = anniversaryYear.entries | selectattr("celebrated") %}
+{% endif %}
+{% for group in shownEntries | groupAnniversaries(anniversaryYear.year) %}
 	<section class="anniversary-group" aria-labelledby="anniversary-{{ anniversaryYear.year }}-{{ group.age }}">
 		<h2 id="anniversary-{{ anniversaryYear.year }}-{{ group.age }}">{{ group.age }} years</h2>
 		<div class="anniversary-grid">
@@ -24,7 +29,7 @@
 	</section>
 {% endfor %}
 
-{% if anniversaryYear.milestones %}
+{% if anniversaryYear.milestones and not celebratedOnly %}
 	<section class="anniversary-group" aria-labelledby="anniversary-{{ anniversaryYear.year }}-milestones">
 		<h2 id="anniversary-{{ anniversaryYear.year }}-milestones">Other milestones</h2>
 		<div class="anniversary-grid">
