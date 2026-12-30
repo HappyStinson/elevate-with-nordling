@@ -60,6 +60,10 @@ export default function(eleventyConfig) {
 
 		return [...groups]
 			.sort(([ageA], [ageB]) => ageB - ageA)
-			.map(([age, groupedEntries]) => ({ age, entries: groupedEntries }));
+			.map(([age, groupedEntries]) => ({
+				age,
+				// Alphabetical, with å, ä and ö last as in Swedish
+				entries: groupedEntries.sort((a, b) => a.name.localeCompare(b.name, "sv"))
+			}));
 	});
 };
