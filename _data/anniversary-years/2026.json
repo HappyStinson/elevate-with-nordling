@@ -34,7 +34,7 @@
       "category": "Food & drink"
     },
     {
-      "name": "Gotland Folk High School",
+      "name": "Gotland Folk High School (Gotlands folkhögskola)",
       "originYear": 1876,
       "anniversaryOf": "founding",
       "category": "Education"
@@ -53,7 +53,7 @@
       "note": "Founded in 1902, but celebrating 125 years during the 2026/27 season."
     },
     {
-      "name": "Stockholm Sailing Club",
+      "name": "Stockholm Sailing Club (Stockholms Segelklubb)",
       "originYear": 1901,
       "anniversaryOf": "founding",
       "category": "Organizations",
@@ -131,7 +131,7 @@
       "name": "Ducati",
       "originYear": 1926,
       "anniversaryOf": "founding",
-      "category": "Vehicles",
+      "category": "Brands",
       "links": [
         {
           "label": "Ducati centenary",
@@ -237,7 +237,7 @@
       "name": "Ving",
       "originYear": 1956,
       "anniversaryOf": "founding",
-      "category": "Organizations"
+      "category": "Brands"
     },
     {
       "name": "Alfa Romeo Club Svezia",
@@ -312,7 +312,7 @@
       ]
     },
     {
-      "name": "AC/DC, Dirty Deeds Done Dirt Cheap",
+      "name": "Dirty Deeds Done Dirt Cheap by AC/DC",
       "originYear": 1976,
       "anniversaryOf": "album release",
       "category": "Music"
@@ -333,7 +333,7 @@
     {
       "name": "Klöverbladet",
       "originYear": 1976,
-      "anniversaryOf": "origin",
+      "anniversaryOf": "first issue",
       "category": "Publications",
       "note": "A photo of me and Dad from the Alfa Romeo Club Svezia celebration ended up in it.",
       "celebrated": true
@@ -345,7 +345,7 @@
       "category": "Books"
     },
     {
-      "name": "Hotel California",
+      "name": "Hotel California by Eagles",
       "originYear": 1976,
       "anniversaryOf": "album release",
       "category": "Music"
@@ -381,7 +381,7 @@
       "category": "Brands"
     },
     {
-      "name": "Europe, The Final Countdown",
+      "name": "The Final Countdown by Europe",
       "originYear": 1986,
       "anniversaryOf": "single release",
       "category": "Music"
@@ -389,7 +389,7 @@
     {
       "name": "Canelloni, Macaroni by Lasse Holm",
       "originYear": 1986,
-      "anniversaryOf": "release",
+      "anniversaryOf": "single release",
       "category": "Music",
       "celebrated": true
     },
@@ -415,14 +415,14 @@
     {
       "name": "Mälaren Runt",
       "originYear": 1986,
-      "anniversaryOf": "origin",
+      "anniversaryOf": "first event",
       "category": "Sport"
     },
     {
       "name": "Igor Sport Söder",
       "originYear": 1986,
-      "anniversaryOf": "origin",
-      "category": "Organizations"
+      "anniversaryOf": "founding",
+      "category": "Brands"
     },
     {
       "name": "Macken",
@@ -503,14 +503,14 @@
     {
       "name": "Redline Recordings",
       "originYear": 1996,
-      "anniversaryOf": "origin",
+      "anniversaryOf": "founding",
       "category": "Music",
       "note": "A biography, Mejor Futuro, about the Salazar Brothers behind Redline Recordings and the studio was published by Natur & Kultur on November 6."
     },
     {
       "name": "Pärsons",
       "originYear": 1996,
-      "anniversaryOf": "origin",
+      "anniversaryOf": "founding",
       "category": "Food & drink",
       "note": "I ate their smoked turkey on my sandwiches.",
       "celebrated": true
@@ -519,7 +519,7 @@
       "name": "J. Lindeberg",
       "originYear": 1996,
       "anniversaryOf": "founding",
-      "category": "Fashion"
+      "category": "Brands"
     },
     {
       "name": "Sabrina the Teenage Witch",
@@ -560,7 +560,7 @@
       "category": "Music"
     },
     {
-      "name": "Spice by the Spice Girls",
+      "name": "Spice by Spice Girls",
       "originYear": 1996,
       "anniversaryOf": "album release",
       "category": "Music"
@@ -580,14 +580,15 @@
     {
       "name": "Allerum Präst",
       "originYear": 1996,
-      "anniversaryOf": "origin",
+      "anniversaryOf": "launch",
       "category": "Food & drink"
     },
     {
-      "name": "Marsvinsholm Manor",
+      "name": "Marsvinsholms Herrgård",
       "originYear": 1996,
-      "anniversaryOf": "origin",
-      "category": "Places"
+      "anniversaryOf": "launch",
+      "category": "Food & drink",
+      "note": "A cheese from the same makers as Allerum Präst."
     },
     {
       "name": "The Phantom (film)",
@@ -630,7 +631,7 @@
     {
       "name": "Uppdrag granskning",
       "originYear": 2001,
-      "anniversaryOf": "first broadcast",
+      "anniversaryOf": "TV premiere",
       "category": "Film & TV",
       "links": [
         {
@@ -643,7 +644,7 @@
       "name": "Jernhusen",
       "originYear": 2001,
       "anniversaryOf": "founding",
-      "category": "Organizations",
+      "category": "Brands",
       "note": "I used the discount booklet to eat at Taco Bar.",
       "celebrated": true
     },
@@ -666,7 +667,7 @@
     {
       "name": "Harry Potter and the Philosopher's Stone",
       "originYear": 2001,
-      "anniversaryOf": "film premiere",
+      "anniversaryOf": "film release",
       "category": "Film & TV",
       "links": [
         {
@@ -688,9 +689,9 @@
       ]
     },
     {
-      "name": "Johnossi",
+      "name": "Johnossi by Johnossi",
       "originYear": 2006,
-      "anniversaryOf": "debut album release",
+      "anniversaryOf": "album release",
       "category": "Music"
     },
     {
@@ -725,9 +726,9 @@
       "category": "Music"
     },
     {
-      "name": "Daughtry",
+      "name": "Daughtry by Daughtry",
       "originYear": 2006,
-      "anniversaryOf": "debut album release",
+      "anniversaryOf": "album release",
       "category": "Music"
     },
     {
@@ -756,9 +757,9 @@
       "category": "Music"
     },
     {
-      "name": "Let's Dance (Swedish TV series)",
+      "name": "Let's Dance",
       "originYear": 2006,
-      "anniversaryOf": "first broadcast",
+      "anniversaryOf": "TV premiere",
       "category": "Film & TV",
       "note": "Sweden's version of Dancing with the Stars."
     },
@@ -804,13 +805,13 @@
     {
       "name": "La La Land",
       "originYear": 2016,
-      "anniversaryOf": "film premiere",
+      "anniversaryOf": "film release",
       "category": "Film & TV"
     },
     {
       "name": "Sing Street",
       "originYear": 2016,
-      "anniversaryOf": "film premiere",
+      "anniversaryOf": "film release",
       "category": "Film & TV"
     },
     {
@@ -884,7 +885,7 @@
     {
       "name": "The Bible in a Year",
       "originYear": 2021,
-      "anniversaryOf": "first release",
+      "anniversaryOf": "podcast launch",
       "category": "Podcasts"
     }
   ],
