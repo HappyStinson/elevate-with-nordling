@@ -127,13 +127,7 @@
       "name": "The first Michelin star",
       "originYear": 1926,
       "anniversaryOf": "award",
-      "category": "Food & drink",
-      "links": [
-        {
-          "label": "Article about the first Michelin star",
-          "url": "https://sr.reco.ebu.io/index.html?page=article&organisation=franceinfo&article_id=7865858&version=VpAn8e5W4pqg6PkfvEBXWu&source=SR&navigation=1&box=e4f0997a-770a-4830-be40-b8ee4c5b6d6a&box_article_organisation=SR&box_article_ide4f0997a-770a-4830-be40-b8ee4c5b6d6a&consent=true"
-        }
-      ]
+      "category": "Food & drink"
     },
     {
       "name": "Ducati",
@@ -365,18 +359,6 @@
       "category": "Film & TV"
     },
     {
-      "name": "The Year Was 1976 (Året var 1976)",
-      "originYear": 1976,
-      "anniversaryOf": "year in review",
-      "category": "Film & TV",
-      "links": [
-        {
-          "label": "Watch on SVT Play",
-          "url": "https://www.svtplay.se/video/jMdmdY9/aret-var-1976"
-        }
-      ]
-    },
-    {
       "name": "Turnstiles by Billy Joel",
       "originYear": 1976,
       "anniversaryOf": "album release",
@@ -478,7 +460,8 @@
       "originYear": 1991,
       "anniversaryOf": "album release",
       "category": "Music",
-      "note": "I own it on CD. One of the 1001 albums you must hear before you die!"
+      "note": "One of my favorites from my youth, and I never get tired of it. I own it on CD.",
+      "celebrated": true
     },
     {
       "name": "Robin Hood: Prince of Thieves",
@@ -798,6 +781,14 @@
       "note": "A book I found while walking in Brisbane. I read a page in it whenever I can."
     },
     {
+      "name": "Game of Thrones",
+      "originYear": 2011,
+      "anniversaryOf": "TV premiere",
+      "category": "Film & TV",
+      "note": "I watched some episodes for the first time.",
+      "celebrated": true
+    },
+    {
       "name": "Mamma Mia! The Party",
       "originYear": 2016,
       "anniversaryOf": "opening",
@@ -889,6 +880,12 @@
       "category": "Personal",
       "note": "Among other things, we celebrated with a day at Skansen and by joining the Norwegians in the May 17 parade.",
       "celebrated": true
+    },
+    {
+      "name": "Naked Attraction",
+      "originYear": 2016,
+      "anniversaryOf": "TV premiere",
+      "category": "Film & TV"
     },
     {
       "name": "The Bible in a Year",
