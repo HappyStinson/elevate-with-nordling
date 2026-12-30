@@ -148,6 +148,10 @@ main,
 footer {
 	padding: 1rem;
 }
+/* The padding above is enough space; don't stack the first paragraph's margin on it */
+footer > p:first-child {
+	margin-top: 0;
+}
 main :first-child {
 	margin-top: 0;
 }
@@ -301,21 +305,6 @@ header {
 }
 .post-metadata time {
 	margin-right: 1em;
-}
-
-.links-nextprev {
-	display: flex;
-	justify-content: space-between;
-	gap: .5em 1em;
-	list-style: "";
-	border-top: 1px dashed var(--color-gray-20);
-	padding: 1em 0;
-}
-.links-nextprev > * {
-	flex-grow: 1;
-}
-.links-nextprev-next {
-	text-align: right;
 }
 
 table {
