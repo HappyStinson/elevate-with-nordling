@@ -1,0 +1,2 @@
+{% set remaining = anniversaryYear.celebrationGoal - anniversaryYear.celebratedCount %}
+<p>In {{ anniversaryYear.year }}, I celebrated {{ anniversaryYear.celebratedCount }} of {{ anniversaryYear.entries | length }} anniversaries. My goal {% if anniversaryYear.year < anniversaries.currentYear %}was{% else %}is{% endif %} to celebrate {{ anniversaryYear.celebrationGoal }}.{% if remaining <= 0 %} Goal achieved!{% elif anniversaryYear.year >= anniversaries.currentYear %} {{ remaining }} more to go.{% endif %}</p>

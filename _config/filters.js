@@ -40,4 +40,30 @@ export default function(eleventyConfig) {
 	eleventyConfig.addFilter("sortAlphabetically", strings =>
 		(strings || []).sort((b, a) => b.localeCompare(a))
 	);
+
+	// The current year, or the most recent one before it until the new year's file is added.
+	// Expects years sorted newest first, see _data/anniversaries.js
+	eleventyConfig.addFilter("getLatestAnniversaryYear", (years, currentYear) =>
+		years.find(({ year }) => year <= currentYear)
+	);
+
+	eleventyConfig.addFilter("groupAnniversaries", (entries, year) => {
+		const groups = new Map();
+
+		for(const entry of entries) {
+			const age = year - entry.originYear;
+			if(!groups.has(age)) {
+				groups.set(age, []);
+			}
+			groups.get(age).push(entry);
+		}
+
+		return [...groups]
+			.sort(([ageA], [ageB]) => ageB - ageA)
+			.map(([age, groupedEntries]) => ({
+				age,
+				// Alphabetical, with å, ä and ö last as in Swedish
+				entries: groupedEntries.sort((a, b) => a.name.localeCompare(b.name, "sv"))
+			}));
+	});
 };

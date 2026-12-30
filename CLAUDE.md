@@ -51,6 +51,10 @@ Every new feature or user-visible change updates the public changelog in the sam
 - Emphasis: `*italic*` and `**bold**`, never underscores. It's the style most posts already use, and asterisks also work inside a word.
 - Swedish in English text: write å, ä and ö as they are (the site is UTF-8). Wrap Swedish words, phrases and titles of Swedish works in `<span lang="sv">…</span>` so screen readers pronounce them in Swedish, e.g. `<span lang="sv">*Håll Sverige Rent*</span>`. Markdown inside the span still works. Names of people, places, clubs and races don't need it.
 
+## Anniversaries
+
+The [Anniversaries](https://nordling.xyz/anniversaries/) page lists things with a milestone year and which of them Ras celebrated. The data is one file per year, `_data/anniversary-years/<YYYY>.json`. Before adding, changing or marking anniversaries, or starting a new year, use the `anniversaries` skill in `.claude/skills/anniversaries/`. It has the fields, the rules and how to turn Ras's messy notes into entries.
+
 ## Style conventions
 
 - **Happy kodar posts** have their own look. `content/blog/happy-kodar/happy-kodar.11tydata.js` sets `happyKodar: true` and the `layouts/happy.njk` layout. `layouts/post.njk`, `postslist.njk` and `blog.njk` check that flag and add `css/happy-kodar.css` plus the banner, badge and footer from `_includes/happy-kodar/`. New happy kodar posts just go in that folder. Keep the style scoped to `.hk-*` classes so the rest of the site is untouched. In dark mode it becomes the same meadow at night (stars, moon, fireflies).
