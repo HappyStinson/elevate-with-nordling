@@ -53,32 +53,7 @@ Every new feature or user-visible change updates the public changelog in the sam
 
 ## Anniversaries
 
-The [Anniversaries](https://nordling.xyz/anniversaries/) page lists things with a milestone year and which of them Ras celebrated. To update it, edit the year's data file. No template changes are needed. `/anniversaries/` shows only the celebrated ones, and each year page shows the full list.
-
-- **Data:** one file per year, `_data/anniversary-years/<YYYY>.json`, with `entries` and optional `milestones`. `_data/anniversaries.js` reads every file and stops the build with a message if a field is missing, misspelled or has the wrong type.
-- **Entry:** `name`, `originYear` (number), `anniversaryOf` and `category` are required. `date` (text, e.g. `"October 4"`), `note`, `celebrated` and `links` (`label` and `url`) are optional. `anniversaryOf` finishes the sentence "50 years since …", e.g. `"album release"`.
-- **Milestone:** something worth noting that isn't a number of years, e.g. a 400th race. Only `name`, `category` and an optional `note`.
-- **Celebrated:** set `"celebrated": true` when Ras has done something for it (listened, watched, visited, eaten), and say what in `note`. Leave the field out otherwise. Only Ras decides what counts, so ask when it's unclear.
-- **Calculated, don't write by hand:** the age, the grouping, the order (oldest first, then alphabetical within each group, so the order in the file doesn't matter), the number celebrated and the goal (the last two digits of the year: 26 in 2026, 27 in 2027).
-- **New year:** add `<YYYY>.json` with `{ "entries": [] }` and fill it in. The year page, the archive link and the start page of the section follow by themselves. Until the file exists, `/anniversaries/` keeps showing the previous year. A file for a coming year can be added early: it gets its own page, but `/anniversaries/` doesn't switch until the first build of the new year.
-- Adding entries or marking them as celebrated doesn't need a changelog entry. A new year does.
-
-### From Ras's notes to the year file
-
-Ras keeps a messy list in Obsidian through the year: mostly Swedish, grouped by age ("50th"), with links, questions, reminders and loose lines mixed in. Turn it into entries like this:
-
-1. **Compare first.** Match the list against the year file, also across languages and spellings (Hovkapellet is "The Royal Court Orchestra"). Add what's missing, and don't add anything twice.
-2. **Sort the loose lines.** Lines above the first age heading are often real anniversaries too. One line can hold several ("comic 1936 and film 1996" is two entries). Skip lines that are only reminders, and tell Ras which ones you skipped.
-3. **Check the year** against a source, preferably the organization's own site. The age in the notes is only a hint.
-   - Some count their first year as number one, or celebrate a season. If the numbers don't add up, pick an `anniversaryOf` that is true for the year (e.g. `"the first plans"`) and explain in `note`.
-   - "The 60th event" isn't 60 years. That's a milestone.
-4. **Name it** so a reader outside Sweden understands: the official spelling, "Album by Artist" for music, and the Swedish name in parentheses when the English one is hard to recognize. If a song and its album have the same year, list the album, unless Ras celebrated the song.
-5. **Pick the most obvious category** among those already used in earlier years. A company is `Brands`, unless a more specific one like `Food & drink` or `Vehicles` says more (Öhlins is `Brands`, Ducati is `Vehicles`). Ras's own life is `Personal`, with one entry for each thing (the course and the friendship that started there are two).
-6. **Write the note** in English in Ras's voice (see `voice.md` in the `translate-post` skill), one to three short sentences: what Ras did, or what a reader needs to know (Let's Dance is Sweden's version of Dancing with the Stars). Entries are sorted alphabetically, so don't refer to "the one above".
-7. **Keep private things out.** The page is public. Leave out reminders and questions ("See it at the cinema?", "Do I have this record?"), amounts of money and other private details.
-8. **Clean the links.** Remove tracking parameters, and skip links that need a login, are ads or offers that expire, or are only loosely related.
-9. **Celebrated:** only mark what the notes or a published post clearly say Ras did. Everyday use of something doesn't count by itself. Search the weeknotes for more.
-10. **Ask once, in one message:** a short numbered list of all entries where Ras can answer with the numbers celebrated, plus the notes you left out and anything that looked wrong. Ras answers from the phone, so keep it short.
+The [Anniversaries](https://nordling.xyz/anniversaries/) page lists things with a milestone year and which of them Ras celebrated. The data is one file per year, `_data/anniversary-years/<YYYY>.json`. Before adding, changing or marking anniversaries, or starting a new year, use the `anniversaries` skill in `.claude/skills/anniversaries/`. It has the fields, the rules and how to turn Ras's messy notes into entries.
 
 ## Style conventions
 
