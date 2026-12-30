@@ -186,6 +186,9 @@ export default async function(eleventyConfig) {
 		return (new Date()).toISOString();
 	});
 
+	// The year in the footer's copyright line
+	eleventyConfig.addShortcode("currentYear", () => String(new Date().getFullYear()));
+
 	eleventyConfig.addCollection("elevate", (collectionApi) => {
 		return collectionApi.getFilteredByGlob("content/blog/elevate-with-nordling/{,**/}*.md");
 	});
