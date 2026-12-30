@@ -16,6 +16,7 @@ Inspired by [Robb Knight](https://rknight.me/log/).
 - Added links to the [source code](https://github.com/HappyStinson/elevate-with-nordling) and my [Claude skills](https://github.com/HappyStinson/elevate-with-nordling/tree/main/.claude/skills) in the footer, so they're easy to find
 - Fixed the source code link on the [About](/about/) page, which went to the repo of an older version of the site
 - Upgraded Eleventy to [v3.2](https://github.com/11ty/buildawesome/releases/tag/v3.2.0), which fixes security warnings in its dependencies and has fewer of them
+- Fixed the large empty space above the footer on posts
 
 ### 2026-12-29
 
@@ -46,7 +47,6 @@ Inspired by [Robb Knight](https://rknight.me/log/).
 - Fixed text and links in the Happy kodar and Dream BIG looks that were too faint to read comfortably
   - Links in those posts are now underlined, so they don't rely on color alone
   - Made the happy kodar sky a deeper blue behind the white title, so it's easier to read
-- Fixed the large empty space above the footer on posts
 
 ### 2026-12-19
 
