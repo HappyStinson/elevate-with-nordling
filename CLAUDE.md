@@ -51,6 +51,19 @@ Every new feature or user-visible change updates the public changelog in the sam
 - Emphasis: `*italic*` and `**bold**`, never underscores. It's the style most posts already use, and asterisks also work inside a word.
 - Swedish in English text: write å, ä and ö as they are (the site is UTF-8). Wrap Swedish words, phrases and titles of Swedish works in `<span lang="sv">…</span>` so screen readers pronounce them in Swedish, e.g. `<span lang="sv">*Håll Sverige Rent*</span>`. Markdown inside the span still works. Names of people, places, clubs and races don't need it.
 
+## Anniversaries
+
+The [Anniversaries](https://nordling.xyz/anniversaries/) page lists things with a milestone year and which of them Ras celebrated. To update it, edit the year's data file. No template changes are needed.
+
+- **Data:** one file per year, `_data/anniversary-years/<YYYY>.json`, with `entries` and optional `milestones`. `_data/anniversaries.js` reads every file and stops the build with a message if a field is missing, misspelled or has the wrong type.
+- **Entry:** `name`, `originYear` (number), `anniversaryOf` and `category` are required. `date` (text, e.g. `"October 4"`), `note`, `celebrated` and `links` (`label` and `url`) are optional. `anniversaryOf` finishes the sentence "50 years since …", e.g. `"album release"`.
+- **Milestone:** something worth noting that isn't a number of years, e.g. a 400th race. Only `name`, `category` and an optional `note`.
+- **Celebrated:** set `"celebrated": true` when Ras has done something for it (listened, watched, visited, eaten), and say what in `note`. Leave the field out otherwise. Only Ras decides what counts, so ask when it's unclear.
+- **Calculated, don't write by hand:** the age, the grouping, the number celebrated and the goal (the last two digits of the year: 26 in 2026, 27 in 2027).
+- **Ras's notes** in Swedish become short entries in English in Ras's voice. The notes are public, so leave out private reminders. Check `originYear` against a source, reuse a category that already exists, and remove tracking parameters from links.
+- **New year:** add `<YYYY>.json` with `{ "entries": [] }` and fill it in. The year page, the archive link and the start page of the section follow by themselves. Until the file exists, `/anniversaries/` keeps showing the previous year. A file for a coming year can be added early: it gets its own page, but `/anniversaries/` doesn't switch until the first build of the new year.
+- Adding entries or marking them as celebrated doesn't need a changelog entry. A new year does.
+
 ## Style conventions
 
 - **Happy kodar posts** have their own look. `content/blog/happy-kodar/happy-kodar.11tydata.js` sets `happyKodar: true` and the `layouts/happy.njk` layout. `layouts/post.njk`, `postslist.njk` and `blog.njk` check that flag and add `css/happy-kodar.css` plus the banner, badge and footer from `_includes/happy-kodar/`. New happy kodar posts just go in that folder. Keep the style scoped to `.hk-*` classes so the rest of the site is untouched. In dark mode it becomes the same meadow at night (stars, moon, fireflies).

@@ -41,8 +41,10 @@ export default function(eleventyConfig) {
 		(strings || []).sort((b, a) => b.localeCompare(a))
 	);
 
-	eleventyConfig.addFilter("getAnniversaryYear", (years, targetYear) =>
-		years.find(({ year }) => year === targetYear)
+	// The current year, or the most recent one before it until the new year's file is added.
+	// Expects years sorted newest first, see _data/anniversaries.js
+	eleventyConfig.addFilter("getLatestAnniversaryYear", (years, currentYear) =>
+		years.find(({ year }) => year <= currentYear)
 	);
 
 	eleventyConfig.addFilter("groupAnniversaries", (entries, year) => {

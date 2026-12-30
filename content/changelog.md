@@ -9,7 +9,12 @@ I thought about using Semantic Versioning but since I'm the sole maintainer I'd 
 
 Inspired by [Robb Knight](https://rknight.me/log/).
 
-## 2026-12-29
+## 2026-12-30
+
+- Added a page for [Anniversaries](/anniversaries/): music, places, people and other things with a milestone year, and which of them I celebrated
+  - Each year gets its own page and stays available as an archive, starting with [2026](/anniversaries/2026/)
+
+### 2026-12-29
 
 - Added 28 posts from November 2025 to December 2026, most of them translated from my Swedish notes and drafts
   - Weeknotes, a new kind of post about how my weeks have been: [March](/blog/weeknotes-march-2026/), [April](/blog/weeknotes-april-2026/), [May to July](/blog/weeknotes-may-to-july-2026/), [September and October](/blog/weeknotes-september-and-october-2026/) and [November and December](/blog/weeknotes-november-and-december-2026/)

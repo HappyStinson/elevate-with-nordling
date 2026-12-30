@@ -5,7 +5,7 @@
       "originYear": 1226,
       "anniversaryOf": "death",
       "category": "People",
-      "date": "October 4"
+      "date": "October 4 (feast day)"
     },
     {
       "name": "The Royal Court Orchestra (Kungliga Hovkapellet)",
@@ -40,8 +40,9 @@
     {
       "name": "Royal Stockholm Philharmonic Orchestra (Kungliga Filharmonikerna)",
       "originYear": 1901,
-      "anniversaryOf": "founding",
-      "category": "Music"
+      "anniversaryOf": "the first plans",
+      "category": "Music",
+      "note": "Founded in 1902, but celebrating 125 years during the 2026/27 season."
     },
     {
       "name": "Stockholm Sailing Club",
@@ -56,7 +57,7 @@
       "originYear": 1901,
       "anniversaryOf": "founding",
       "category": "Brands",
-			"celebrated": true
+      "celebrated": true
     },
     {
       "name": "Dmitri Shostakovich",
@@ -88,6 +89,8 @@
       "originYear": 1926,
       "anniversaryOf": "opening",
       "category": "Places",
+      "note": "I was at the anniversary concert in April.",
+      "celebrated": true,
       "links": [
         {
           "label": "Centenary",
@@ -103,7 +106,8 @@
       "name": "Södergården, Götgatan 37",
       "originYear": 1926,
       "anniversaryOf": "opening",
-      "category": "Places"
+      "category": "Places",
+      "note": "Celebrate at Kulturnatten?"
     },
     {
       "name": "The first Michelin star",
@@ -164,6 +168,47 @@
       "category": "Food & drink"
     },
     {
+      "name": "Lyckoslanten",
+      "originYear": 1926,
+      "anniversaryOf": "first issue",
+      "category": "Publications",
+      "date": "October 30",
+      "links": [
+        {
+          "label": "About Lyckoslanten",
+          "url": "https://en.wikipedia.org/wiki/Lyckoslanten"
+        }
+      ]
+    },
+    {
+      "name": "Confiserie Thijs",
+      "originYear": 1931,
+      "anniversaryOf": "founding",
+      "category": "Food & drink",
+      "note": "Belgian candy."
+    },
+    {
+      "name": "UNICA (Union Internationale du Cinéma)",
+      "originYear": 1931,
+      "anniversaryOf": "the first international competition",
+      "category": "Organizations",
+      "note": "A competition for amateur film. The organization itself was founded in 1937."
+    },
+    {
+      "name": "The Phantom",
+      "originYear": 1936,
+      "anniversaryOf": "first comic strip",
+      "category": "Books",
+      "note": "Known as Fantomen in Sweden. The film from 1996 has an anniversary too."
+    },
+    {
+      "name": "Steven Spielberg",
+      "originYear": 1946,
+      "anniversaryOf": "birth",
+      "category": "People",
+      "date": "December 18"
+    },
+    {
       "name": "Sven-Ingvars",
       "originYear": 1956,
       "anniversaryOf": "formation",
@@ -185,27 +230,21 @@
       "name": "Ving",
       "originYear": 1956,
       "anniversaryOf": "founding",
-      "category": "Organizations",
-      "links": [
-        {
-          "label": "Ving offer",
-          "url": "https://www.ica.se/stammis/partnererbjudanden/alla-erbjudanden/ving/?utm_source=BONUSMEJL&utm_medium=email&utm_id=C000006182&utm_campaign=ICA_Bonus_Buffe%20%20%20%20%20%20%20%20%20%2011334_A000176933_%201&utm_content=banner_motif_b"
-        }
-      ]
+      "category": "Organizations"
     },
     {
       "name": "Alfa Romeo Club Svezia",
       "originYear": 1956,
       "anniversaryOf": "founding",
       "category": "Organizations",
-			"celebrated": true
+      "celebrated": true
     },
     {
       "name": "Felix ketchup",
       "originYear": 1956,
       "anniversaryOf": "launch",
       "category": "Food & drink",
-			"celebrated": true,
+      "celebrated": true,
       "links": [
         {
           "label": "Felix ketchup's 70th anniversary",
@@ -224,6 +263,13 @@
           "url": "https://www.eurovision.com/stories/eurovision-marks-70th-anniversary-with-global-celebration/"
         }
       ]
+    },
+    {
+      "name": "Hägges",
+      "originYear": 1956,
+      "anniversaryOf": "founding",
+      "category": "Food & drink",
+      "note": "Swedish fika tradition and innovation."
     },
     {
       "name": "Kalaspuffar",
@@ -274,20 +320,21 @@
       "originYear": 1976,
       "anniversaryOf": "single release",
       "category": "Music",
-      "note": "Was it released on an album that year too?"
+      "note": "Also on the album Arrival, released the same year."
     },
     {
       "name": "Klöverbladet",
       "originYear": 1976,
       "anniversaryOf": "origin",
       "category": "Publications",
-			"celebrated": true
+      "celebrated": true
     },
     {
       "name": "Jack by Ulf Lundell",
       "originYear": 1976,
       "anniversaryOf": "novel publication",
-      "category": "Books"
+      "category": "Books",
+      "note": "Read it?"
     },
     {
       "name": "Hotel California",
@@ -321,17 +368,29 @@
       ]
     },
     {
+      "name": "Turnstiles by Billy Joel",
+      "originYear": 1976,
+      "anniversaryOf": "album release",
+      "category": "Music"
+    },
+    {
+      "name": "Öhlins",
+      "originYear": 1976,
+      "anniversaryOf": "founding",
+      "category": "Vehicles"
+    },
+    {
       "name": "Europe, The Final Countdown",
       "originYear": 1986,
       "anniversaryOf": "single release",
       "category": "Music"
     },
     {
-      "name": "Canneloni Macaroni",
+      "name": "Canelloni, Macaroni by Lasse Holm",
       "originYear": 1986,
       "anniversaryOf": "release",
       "category": "Music",
-			"celebrated": true
+      "celebrated": true
     },
     {
       "name": "The Legend of Zelda",
@@ -391,6 +450,43 @@
       ]
     },
     {
+      "name": "Sången dom spelar när filmen är slut by Peter LeMarc",
+      "originYear": 1991,
+      "anniversaryOf": "album release",
+      "category": "Music",
+      "note": "Listened to it. Little Willie John is the best song.",
+      "celebrated": true
+    },
+    {
+      "name": "Lean Into It by Mr. Big",
+      "originYear": 1991,
+      "anniversaryOf": "album release",
+      "category": "Music",
+      "note": "Listened to it on December 20. The best song is still To Be With You, but I discovered another banger: Green-Tinted Sixties Mind.",
+      "celebrated": true
+    },
+    {
+      "name": "Nevermind by Nirvana",
+      "originYear": 1991,
+      "anniversaryOf": "album release",
+      "category": "Music",
+      "note": "I own it on CD. One of the 1001 albums you must hear before you die!"
+    },
+    {
+      "name": "Robin Hood: Prince of Thieves",
+      "originYear": 1991,
+      "anniversaryOf": "film release",
+      "category": "Film & TV",
+      "note": "One of two Robin Hood films that year."
+    },
+    {
+      "name": "Robin Hood",
+      "originYear": 1991,
+      "anniversaryOf": "film release",
+      "category": "Film & TV",
+      "note": "The other one, with Patrick Bergin."
+    },
+    {
       "name": "Kingpin",
       "originYear": 1996,
       "anniversaryOf": "film release",
@@ -402,20 +498,21 @@
       "anniversaryOf": "film release",
       "category": "Film & TV",
       "note": "I watched all seven movies since I liked them a lot.",
-			"celebrated": true
+      "celebrated": true
     },
     {
-      "name": "Redline Records",
+      "name": "Redline Recordings",
       "originYear": 1996,
       "anniversaryOf": "origin",
       "category": "Music",
-      "note": "A biography, Mejor Futuro, about the brothers behind Redline Records and the studio is published by Natur & Kultur on November 6."
+      "note": "A biography, Mejor Futuro, about the Salazar Brothers behind Redline Recordings and the studio was published by Natur & Kultur on November 6."
     },
     {
       "name": "Pärsons",
       "originYear": 1996,
       "anniversaryOf": "origin",
-      "category": "Food & drink"
+      "category": "Food & drink",
+      "note": "Not sure, but I must have eaten several packs of smoked turkey this year."
     },
     {
       "name": "J. Lindeberg",
@@ -495,6 +592,44 @@
       "category": "Places"
     },
     {
+      "name": "The Phantom (film)",
+      "originYear": 1996,
+      "anniversaryOf": "film release",
+      "category": "Film & TV"
+    },
+    {
+      "name": "William Shakespeare's Romeo + Juliet",
+      "originYear": 1996,
+      "anniversaryOf": "film release",
+      "category": "Film & TV",
+      "note": "Baz Luhrmann's film. I'm celebrating in 2027 by watching it in concert!",
+      "links": [
+        {
+          "label": "Romeo + Juliet in concert",
+          "url": "https://www.romeoandjulietinconcert.com/"
+        }
+      ]
+    },
+    {
+      "name": "Sen kväll med Luuk",
+      "originYear": 1996,
+      "anniversaryOf": "TV premiere",
+      "category": "Film & TV",
+      "note": "TV4 made a new programme about it."
+    },
+    {
+      "name": "Usling by Sinn Fenn",
+      "originYear": 1996,
+      "anniversaryOf": "album release",
+      "category": "Music"
+    },
+    {
+      "name": "Hey Man by Mr. Big",
+      "originYear": 1996,
+      "anniversaryOf": "album release",
+      "category": "Music"
+    },
+    {
       "name": "Uppdrag granskning",
       "originYear": 2001,
       "anniversaryOf": "first broadcast",
@@ -512,7 +647,7 @@
       "anniversaryOf": "founding",
       "category": "Organizations",
       "note": "I used the discount booklet to eat at Taco Bar.",
-			"celebrated": true
+      "celebrated": true
     },
     {
       "name": "Wikipedia",
@@ -538,7 +673,7 @@
       "links": [
         {
           "label": "25 years of film magic",
-          "url": "https://www.harrypotter.com/news/celebrate-25-years-of-harry-potter-and-the-philosophers-stone-film-magic?utm_source=hp_film_social&utm_medium=YT&utm_campaign=HarryPotter25&utm_content=WWD-25thAnniversaryCampaignAnnounce-1470"
+          "url": "https://www.harrypotter.com/news/celebrate-25-years-of-harry-potter-and-the-philosophers-stone-film-magic"
         }
       ]
     },
@@ -557,9 +692,9 @@
     {
       "name": "Johnossi",
       "originYear": 2006,
-      "anniversaryOf": "formation",
+      "anniversaryOf": "debut album release",
       "category": "Music",
-      "note": "20 years (2006–2026); revisit the album."
+      "note": "Revisit the album."
     },
     {
       "name": "Nordic Game Jam",
@@ -615,7 +750,7 @@
       "originYear": 2006,
       "anniversaryOf": "album release",
       "category": "Music",
-      "note": "The indie band [ingenting] is releasing the album on vinyl for the first time and celebrating with a release party at Debaser Strand on December 4."
+      "note": "The indie band [ingenting] released the album on vinyl for the first time and celebrated with a release party at Debaser Strand on December 4."
     },
     {
       "name": "Boten Anna by Basshunter",
@@ -636,11 +771,24 @@
       "category": "Music"
     },
     {
+      "name": "CSS Naked Day",
+      "originYear": 2006,
+      "anniversaryOf": "first event",
+      "category": "Websites",
+      "date": "April 9",
+      "links": [
+        {
+          "label": "CSS Naked Day (in Swedish)",
+          "url": "https://temadagar.se/css-naked-day/"
+        }
+      ]
+    },
+    {
       "name": "Uncommon Life by Tony Dungy",
       "originYear": 2011,
       "anniversaryOf": "book publication",
       "category": "Books",
-			"note": "A book I found while walking in Brisbane. I read a page in it whenever I can."
+      "note": "A book I found while walking in Brisbane. I read a page in it whenever I can."
     },
     {
       "name": "Mamma Mia! The Party",
@@ -677,7 +825,7 @@
       "name": "Dekonstruktiv Kritik",
       "originYear": 2016,
       "anniversaryOf": "podcast launch",
-      "category": "Podcast"
+      "category": "Podcasts"
     },
     {
       "name": "My Kawasaki GPZ 600",
@@ -685,6 +833,38 @@
       "anniversaryOf": "purchase",
       "category": "Personal",
       "note": "I bought it from dad's friend Jonny."
+    },
+    {
+      "name": "ASP.NET Core 1.0",
+      "originYear": 2016,
+      "anniversaryOf": "first release",
+      "category": "Technology",
+      "note": "The first fully cross-platform and modular version."
+    },
+    {
+      "name": "My Trakt account",
+      "originYear": 2016,
+      "anniversaryOf": "sign-up",
+      "category": "Personal"
+    },
+    {
+      "name": "Den tunna tråden by Peter LeMarc",
+      "originYear": 2016,
+      "anniversaryOf": "album release",
+      "category": "Music"
+    },
+    {
+      "name": "Deadpool",
+      "originYear": 2016,
+      "anniversaryOf": "film release",
+      "category": "Film & TV"
+    },
+    {
+      "name": "My course at Lexicon",
+      "originYear": 2016,
+      "anniversaryOf": "start",
+      "category": "Personal",
+      "note": "I also became friends with Atanas."
     },
     {
       "name": "The Bible in a Year",
