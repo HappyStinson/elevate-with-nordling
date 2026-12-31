@@ -140,16 +140,13 @@ https://open.spotify.com/playlist/2uXzMCReRrcEJAWiQ5v4LD
 
 **How I felt:**
 
-- I got sensitive and shed a tear when grandma was about to leave. It feels like we sense that she doesn't have much time left.
 - Slightly under the weather. It was probably mostly fatigue, and I still managed to work out.
 - A little unmotivated to leave the bed, maybe because it's cold?
-- I've been struggling to fall back asleep after waking up in the middle of the night.
 - Still a bit nervous to ask family and friends for favors.
 
-**Demerits:** *A quality or characteristic deserving of blame or censure; a fault.* There's a lot to say.
+**Demerits:** *A quality or characteristic deserving of blame or censure; a fault.*
 
 - I procrastinated and stayed up late, which left me groggy, and maybe stressed and frustrated.
-- I'm still biting my nails from time to time, when I'm bored or something. I'm aware of it but continue.
 - I have a hard time asking for help. I get stuck at work and waste time trying to solve it myself.
 
 Until you hear from me again.

@@ -18,7 +18,7 @@ In 1999 we moved to Haninge, and in 2004 to Dalarö. My parents still live there
 
 I left Stockholm twice to study, from 2009 to 2016 and from 2019 to 2023.
 
-I moved back to Haninge from Brisbane in March 2023. Since July 2024 I live near Zinkensdamm on Södermalm, in a house built around the idea of *living alone, but not alone*. I have my own place, but share a kitchen, living room, office, small gym and laundry with my neighbors. We decide together at house meetings how to look after it all. It sounds a bit grander than it is, but it's nice to have people around when I want company.
+I moved back to Haninge from Brisbane in March 2023. Since July 2024 I live on Södermalm, in a house built around the idea of *living alone, but not alone*. I have my own place, but share a kitchen, living room, office, small gym and laundry with my neighbors. We decide together at house meetings how to look after it all. It sounds a bit grander than it is, but it's nice to have people around when I want company.
 
 ## Ronneby
 
