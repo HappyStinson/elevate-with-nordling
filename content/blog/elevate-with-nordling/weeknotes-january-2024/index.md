@@ -70,7 +70,7 @@ I bought my first smart LED lights, to add automation and colors to my bedroom c
 
 ## Week 1737 (January 22-28)
 
-I bought a motorcycle helmet, a SHOEI GT-Air II, and unpacked my Dell monitor. I also browsed Blocket for another pair of dumbbells, a MacBook Pro M1 and concert tickets.
+I unpacked my Dell monitor, and browsed Blocket for another pair of dumbbells, a MacBook Pro M1 and concert tickets.
 
 **Eat the frog:** I solved the build issues I introduced to my [robot simulator](https://github.com/HappyStinson/robot-simulator) back in October.
 
@@ -80,9 +80,9 @@ I bought a motorcycle helmet, a SHOEI GT-Air II, and unpacked my Dell monitor. I
 
 ![An orchestra on stage seen from the balcony of a wood-panelled concert hall](./berwaldhallen.jpg "Swedish Radio Symphony Orchestra, inside Berwaldhallen")
 
-**Motorcycles:** The same weekend I went to the motorcycle fair in Älvsjö with dad, and we saw some cool bikes[^6].
-
 https://www.instagram.com/reel/C2kBvwtiQmk/
+
+**Motorcycles:** The same weekend I went to the motorcycle fair in Älvsjö with dad, and we saw some cool bikes[^6]. I also bought a helmet, a SHOEI GT-Air II.
 
 ![A sign titled BMW K1100RS -1995 with a photo of the red, fully faired original above the blue stripped-down rebuild](./bmw-k1100rs.jpg)
 
