@@ -124,7 +124,7 @@ Not everything belongs to a certain week, so here's the rest of January.
 
 **Podcasts:** [*Happier with Gretchen Rubin*](https://gretchenrubin.com/podcasts/), which inspired me to try the [Happier Trifecta](/blog/happier-trifecta-2024/). And [*Sticky Notes*](https://stickynotespodcast.libsyn.com/), the episodes on Brahms' *Violin Concerto* and Bartók's *Concerto for Orchestra*.
 
-**Music:** Martin Frylink released a new song that I listened to repeatedly. Here's more of what I [listened to](https://open.spotify.com/user/eloxie):
+**Music:** Martin Frylink released a new song, *Not Fazed*, that I listened to repeatedly. He's the dude who bought my Hagström Fantomen guitar before I moved home from Australia. The song is in my January playlist, with more of what I [listened to](https://open.spotify.com/user/eloxie):
 
 https://open.spotify.com/playlist/2uXzMCReRrcEJAWiQ5v4LD
 
