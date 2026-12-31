@@ -9,7 +9,13 @@ I thought about using Semantic Versioning but since I'm the sole maintainer I'd 
 
 Inspired by [Robb Knight](https://rknight.me/log/).
 
-## 2026-12-30
+## 2026-12-31
+
+- Added two posts from the early days of nordling.xyz to the [blog](/blog/): [Places I've Lived](/blog/places-ive-lived/) and [Weeknotes: January 2024](/blog/weeknotes-january-2024/)
+- Added footnotes to posts, listed at the end of the post with links back to the text
+- Added an "Updated" date to posts that have changed since they were first published, like [Places I've Lived](/blog/places-ive-lived/)
+
+### 2026-12-30
 
 - Added a page for [Anniversaries](/anniversaries/): music, places, people and other things with a milestone year, and which of them I celebrated
   - Each year gets its own page and stays available as an archive, starting with [2026](/anniversaries/2026/)

@@ -22,7 +22,7 @@ I've found this framework to be similar to the retro meetings I'm used to having
 - Mindful Action: focusing on mindfulness and presence in my actions.
 - Goal-Oriented Action: setting specific, measurable goals and working towards them.
 
-Some of the items mentioned below are part of my [25 for 2025 list](/blog/happier-trifecta-2025). I recommend giving it a read if you want more information and learn about the happier trifecta.
+Some of the items mentioned below are part of my [25 for 2025 list](/blog/happier-trifecta-2025). I recommend giving it a read if you want more information and learn about the Happier Trifecta.
 
 ## Plus +
 
