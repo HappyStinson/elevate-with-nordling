@@ -2,7 +2,7 @@
 title: "Places I've Lived"
 description: "From Dalarö to Ronneby, Karlskrona, Brisbane and back to Stockholm: the places I have lived so far, and why I moved to Australia."
 date: 2024-02-17
-updated: 2026-12-20
+updated: 2026-12-31
 aiNote: "An AI fixed some grammar, polished the text for better readability, and wrote the new part about where I live now from what I told it. The story and the places are my own."
 tags:
   - Personal
@@ -18,7 +18,7 @@ In 1999 we moved to Haninge, and in 2004 to Dalarö. My parents still live there
 
 I left Stockholm twice to study, from 2009 to 2016 and from 2019 to 2023.
 
-I moved back to Haninge from Brisbane in March 2023. Since July 2024 I live on Södermalm, in a house built around the idea of *living alone, but not alone*. I have my own place, but share a kitchen, living room, office, small gym and laundry with my neighbors. We decide together at house meetings how to look after it all. It sounds a bit grander than it is, but it's nice to have people around when I want company.
+I moved back to Haninge from Brisbane in March 2023. Since July 2024 I've lived on Södermalm, in a shared apartment inside a social house. The only part that's all mine is a rented room of 14 square meters. It's my bedroom, home office and songwriting workshop, all in one. Everything else I share: the kitchen and bathroom with my flatmates, and a bigger kitchen and a lounge with the rest of the house. The idea is *living alone, but not alone*.
 
 ## Ronneby
 
