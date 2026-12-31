@@ -52,6 +52,8 @@ I cleared the driveway of fresh snow before mom came home from work.
 
 ## Week 1735 (January 8-14)
 
+On Thursday I went to the first 46elks meetup of the year, where you get together and code. I had geeky discussions with Pål and others.
+
 **Workouts:** I followed along with week 2 of Build Series 2.
 
 **Tech:**
@@ -65,6 +67,10 @@ I cleared the driveway of fresh snow before mom came home from work.
 ## Week 1736 (January 15-21)
 
 I bought my first smart LED lights, to add automation and colors to my bedroom ceiling lamp.
+
+On Friday I played [Cashflow 101](https://boardgamegeek.com/boardgame/6552/cashflow-101) at the Cashflow Club.
+
+![Green, blue, yellow and red Cashflow 101 game money fanned out on a table next to the game sheets](./cashflow-101.jpg "Playing Cashflow 101")
 
 **Gold star:** To price comparison sites such as PriceRunner. Man, I love to bargain.
 
@@ -96,6 +102,8 @@ https://www.instagram.com/reel/C2kBvwtiQmk/
 
 ## Week 1738 (January 29-February 4)
 
+On Monday I met some new friends at Gamestart Connect: Meetup #1.
+
 I prepared this post, obviously, and got ready for great things in February.
 
 ## The whole month
@@ -106,12 +114,7 @@ Not everything belongs to a certain week, so here's the rest of January.
 
 - Cam and Nathan, for our weekly *MasterMind: Goal Setting/Accountability Group* discussions.
 - An after work with the team I joined this month.
-- I played [Cashflow 101](https://boardgamegeek.com/boardgame/6552/cashflow-101) at the Cashflow Club.
-- Geeky discussions with Pål and others at this month's 46elks meetup.
 - A consultant school workshop with my colleagues at HiQ.
-- I met some new friends at Gamestart Connect: Meetup #1.
-
-![Green, blue, yellow and red Cashflow 101 game money fanned out on a table next to the game sheets](./cashflow-101.jpg "Playing Cashflow 101")
 
 **Bingeworthy:** A selection of what I [watched](https://trakt.tv/users/happystinson).
 
