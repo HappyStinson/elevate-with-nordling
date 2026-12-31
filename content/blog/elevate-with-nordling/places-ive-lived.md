@@ -1,9 +1,9 @@
 ---
 title: "Places I've Lived"
 description: "From Dalarö to Ronneby, Karlskrona, Brisbane and back to Stockholm: the places I have lived so far, and why I moved to Australia."
-date: 2023-03-01
+date: 2024-02-17
 updated: 2026-12-20
-aiNote: "An AI fixed some grammar for me and polished the text for better readability. The story and the places are my own."
+aiNote: "An AI fixed some grammar, polished the text for better readability, and wrote the new part about where I live now from what I told it. The story and the places are my own."
 tags:
   - Personal
   - Travel

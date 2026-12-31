@@ -1,6 +1,6 @@
 ---
 title: "Weeknotes: January 2024"
-description: "My first post on nordling.xyz: a few frogs eaten, a new monitor, my first classical concert and a motorcycle fair with dad."
+description: "A new home on nordling.xyz, a few frogs eaten, a new monitor, my first classical concert and a motorcycle fair with dad."
 date: 2024-02-03
 updated: 2026-12-31
 aiNote: "I wrote this post in English in 2024. In 2026 an AI rearranged it to match my other weeknotes, and polished the language."
@@ -13,7 +13,7 @@ tags:
 
 This is the first blog post I've published in a very long time, so I apologize in advance if some things don't make sense right now. There's more in the pipeline, and now that my new website is live (yay) I have no excuse for not sharing stories from my life more regularly.
 
-Let's start with January, week by week. The week numbers are the weeks I've been alive. The [March 2026 notes](/blog/weeknotes-march-2026/) explain how.
+Let's start with January, week by week. I wrote this as a regular look back at the month, and turned it into weeknotes in 2026. The week numbers are the weeks I've been alive. The [March 2026 notes](/blog/weeknotes-march-2026/) explain how.
 
 ## My target for January
 
