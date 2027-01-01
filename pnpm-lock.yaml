@@ -755,8 +755,8 @@ packages:
     resolution: {integrity: sha512-QecJtfLekJbWVo/dMAA+OSwY79wpRmbqS5TeXvXSX+f0c6pW4/SE6inzZ2qkU7oAMCPqIDkZDvd/bQsSFUnKyw==}
     engines: {node: '>=12'}
 
-  posthtml-render@3.0.0:
-    resolution: {integrity: sha512-z+16RoxK3fUPgwaIgH9NGnK1HKY9XIDpydky5eQGgAFVXTCSezalv9U2jQuNV+Z9qV1fDWNzldcw4eK0SSbqKA==}
+  posthtml-render@3.1.3:
+    resolution: {integrity: sha512-vPQMUVTxb+h4AZhomCHF4804nEsR4I6QLfOWDwxq4qb75g97FdOmeKnMYmb6F8iWsZgn2uyCp9ATW08uql5P+A==}
     engines: {node: '>=12'}
 
   posthtml@0.16.7:
@@ -1535,14 +1535,14 @@ snapshots:
     dependencies:
       htmlparser2: 7.2.0
 
-  posthtml-render@3.0.0:
+  posthtml-render@3.1.3:
     dependencies:
       is-json: 2.0.1
 
   posthtml@0.16.7:
     dependencies:
       posthtml-parser: 0.11.0
-      posthtml-render: 3.0.0
+      posthtml-render: 3.1.3
 
   prismjs@1.30.0: {}
 
