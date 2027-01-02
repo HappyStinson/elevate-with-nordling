@@ -7,7 +7,7 @@ description: Turn a text from Ras (usually Swedish) into a formatted English blo
 
 Input: a text from Ras, usually in Swedish, pasted in chat or in a file. Output: a post in English that sounds like Ras wrote it, formatted for this repo, plus an image suggestion.
 
-Read [voice.md](voice.md) before you translate, every time. The front matter, image, embed and Swedish-in-English rules are in "Writing posts" in `CLAUDE.md`. Follow them, they aren't repeated here.
+Read [voice.md](voice.md) before you translate, every time. The slug, front matter, image, embed and Swedish-in-English rules are in "Writing posts" in `CLAUDE.md`. Follow them, they aren't repeated here.
 
 ## 1. Read the source
 
@@ -25,7 +25,7 @@ Read [voice.md](voice.md) before you translate, every time. The front matter, im
 
 ## 3. Format
 
-- Create `content/blog/elevate-with-nordling/<slug>/index.md`. Short English slug in kebab-case, no date. Check that no other post in `content/blog/` has the same slug, since all three blogs share `/blog/<slug>/`.
+- Create `content/blog/elevate-with-nordling/<slug>/index.md`. Pick the slug by the slug rule in "Writing posts" in `CLAUDE.md`. Check that no other post in `content/blog/` has the same slug, since all three blogs share `/blog/<slug>/`.
 - Front matter: `title`, `description`, `date` (today, unless Ras says otherwise), `draft: true`, `aiNote` and `tags`.
 - `aiNote` says truthfully, in first person, what AI did with this post. For a plain translation: `"I wrote this post in Swedish, and an AI translated it into English."` If AI also composed the text from notes, or made the image, say that too. If you left something out on purpose (privacy, other people, work, links), end the note with a sentence that starts with "Censored" and gives the reason and the kind of thing, without giving away the content ("Censored for my friends' privacy: details about their money, jobs and dating."). Tell Ras exactly what it was.
 - Tags: one to four, reused from the existing ones (`grep -rhA15 '^tags:' content/blog --include=*.md | grep '^ *- ' | sort | uniq -c | sort -rn`). Suggest a new tag only when nothing fits and there will be more posts like it. Don't use `Nordling.xyz` unless the post is about the site.
